@@ -1,25 +1,35 @@
 {
-  "fecha": "2026-11-21",
-  "fecha_larga": "Sábado 21 de noviembre de 2026",
+  "fecha": "2026-11-22",
+  "fecha_larga": "Domingo 22 de noviembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Santilli debutará en el Senado en una semana de alto voltaje para Milei",
-          "resumen": "El jefe de Gabinete dará su primer informe de gestión el 25 de noviembre, con 1.659 preguntas de los bloques, en medio del debate del Presupuesto y las internas del Gobierno.",
-          "fuente": "elDiarioAR",
-          "url": "https://www.eldiarioar.com/politica/santilli-debutara-senado-semana-alto-voltaje-milei-paso-presupuesto-internas-gobierno_1_13678417.html",
+          "titulo": "Diego Santilli es el nuevo jefe de Gabinete y retiene Interior tras la salida de Adorni",
+          "resumen": "Milei designó a Santilli como cuarto jefe de Gabinete, 24 horas después de la renuncia de Manuel Adorni.",
+          "fuente": "Perfil",
+          "url": "https://www.perfil.com/noticias/politica/javier-milei-eligio-a-diego-santilli-como-nuevo-jefe-de-gabinete-quien-es-y-que-cambios-prepara-en-el-gobierno.phtml",
           "fuentes_extra": [
-            "Infobae"
+            "Yahoo Noticias",
+            "Crítica Sur"
           ]
         },
         {
-          "titulo": "El Gobierno define en el Senado la estrategia por el Presupuesto",
-          "resumen": "La Casa Rosada ordena su táctica legislativa para avanzar con el Presupuesto 2027, con Milei y Bullrich como piezas clave de la negociación.",
-          "fuente": "El Litoral",
-          "url": "https://www.ellitoral.com/politica/presupuesto-senado-estrategia-gobierno-casarosada-milei-bullrich_0_XmN2YrnI2I.html",
+          "titulo": "Semana clave: Karina Milei vuelve a convocar a la Mesa Política para definir prioridades",
+          "resumen": "La Casa Rosada define qué proyectos impulsa, con Presupuesto 2027 y suspensión de las PASO en agenda.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/11/21/semana-clave-karina-milei-volvio-a-convocar-a-la-mesa-politica-y-se-definen-los-proyectos-que-va-a-priorizar-la-casa-rosada/",
           "fuentes_extra": []
+        },
+        {
+          "titulo": "Santilli dejó su eventual candidatura bonaerense en manos de Milei",
+          "resumen": "\"Voy a estar donde el Presidente me necesite\", dijo, de cara a un posible armado en 2027.",
+          "fuente": "La Gaceta",
+          "url": "https://www.lagaceta.com.ar/nota/1163541/politica/santilli-dejo-candidatura-buenos-aires-manos-milei-voy-estar-donde-presidente-me-necesite.html",
+          "fuentes_extra": [
+            "Diario Panorama"
+          ]
         }
       ]
     },
@@ -27,22 +37,26 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Qué pasará con el dólar en 2027: el número que proyecta el Gobierno en el Presupuesto",
-          "resumen": "El proyecto oficial estima un dólar mayorista promedio de $1.728 y de $1.847,6 para diciembre de 2027, con 18% de inflación y 4% de crecimiento.",
-          "fuente": "Cadena 3",
-          "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/que-pasara-con-el-dolar-en-2027-el-numero-que-proyecta-el-gobierno-en-el-presupuesto_594730",
-          "fuentes_extra": [
-            "La Gaceta",
-            "BAE Negocios"
-          ]
+          "titulo": "El riesgo país saltó a 910 puntos y el dólar roza los $1.600",
+          "resumen": "El indicador subió 6,6% el jueves y acumula un alza del 58,3% en 2026; el MEP cerró en $1.637.",
+          "fuente": "Perfil",
+          "url": "https://www.perfil.com/noticias/amp/cordoba/el-dolar-en-cordoba-roza-los-1.600-a-cuanto-cerro-este-jueves-19-de-noviembre-a2ZRL4X80RcR.phtml",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Cuánto podría valer el dólar a fines de 2027: la proyección oficial y la del mercado",
-          "resumen": "El mercado proyecta un dólar más alto que el cálculo oficial: el REM del BCRA lo ubica en torno a $2.015 para diciembre de 2027, frente a los $1.847 del Presupuesto.",
-          "fuente": "El Liberal",
-          "url": "https://www.elliberal.com.ar/nota/91766/2026/09/cuanto-podria-valer-el-dolar-a-fines-de-2027--la-proyeccion-oficial-y-la-del-mercado",
+          "titulo": "La inflación de octubre aumentó más de lo esperado en Argentina",
+          "resumen": "El dato superó las proyecciones privadas que rondaban el 2% mensual.",
+          "fuente": "La República",
+          "url": "https://www.larepublica.co/globoeconomia/la-inflacion-en-argentina-aumento-mas-de-lo-esperado-en-octubre-4525625",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Inflación en pesos controlada en el 2%, pero la suba de precios en dólares es enorme",
+          "resumen": "Una canasta ligada al IPC se encareció 25,6% medida en dólares en un año, con el oficial subiendo apenas 6%.",
+          "fuente": "Perfil",
+          "url": "https://www.perfil.com/mas-perfil/la-inflacion-en-pesos-esta-controlada-en-el-2-pero-la-evolucion-de-precios-en-dolares-de-la-argentina-es-enorme-aJzmD0f7HPkE",
           "fuentes_extra": [
-            "Infobae"
+            "Prensa Latina"
           ]
         }
       ]
@@ -51,23 +65,27 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Xi, Trump y Putin abordan Ucrania y el desarme nuclear en una reunión inédita",
-          "resumen": "Primer encuentro trilateral de los tres líderes, al margen de APEC en Shenzhen: coincidieron en que una guerra nuclear no tiene vencedores, aunque sin acuerdos concretos sobre Ucrania.",
+          "titulo": "COP31 en Antalya sigue sin acuerdo tras casi 13 días estancada por los hidrocarburos",
+          "resumen": "La UE rechazó el último borrador de la presidencia turca en la plenaria de clausura.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/agencias/2026/11/19/xi-trump-y-putin-abordan-ucrania-y-el-desarme-nuclear-en-una-reunion-inedita/",
+          "url": "https://www.infobae.com/america/agencias/2026/11/22/temas-del-dia-de-efe-internacional-del-domingo-22-de-noviembre-1200-gmt/",
           "fuentes_extra": [
-            "El Mostrador",
-            "La Jornada"
+            "EFE"
           ]
         },
         {
-          "titulo": "Sheinbaum cierra su gira por China tras una ráfaga de reuniones bilaterales en APEC",
-          "resumen": "México selló acuerdos de cooperación tecnológica, energética y ambiental con China, se reunió con Xi y con Trump, y consiguió la sede de APEC 2028.",
-          "fuente": "Mexico News Daily",
-          "url": "https://mexiconewsdaily.com/politics/sheinbaum-leaves-china-apec-bilateral-meetings/",
-          "fuentes_extra": [
-            "Publimetro"
-          ]
+          "titulo": "Escalada en Medio Oriente: ataque iraní en Baréin y violencia de colonos en Cisjordania",
+          "resumen": "Qatar condenó el ataque contra una instalación civil cerca de Manama en una jornada de tensión regional.",
+          "fuente": "El Destape",
+          "url": "https://www.eldestapeweb.com/internacionales/guerra-iran-estados-unidos-israel-yemen-vivo-ultimas-noticias-hoy-domingo-22-noviembre-conflicto-medio-oriente-202611221001",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Lo que hay que saber del domingo: cumbre Trump, Xi y Putin al margen del APEC en Shenzhen",
+          "resumen": "Resumen de los temas internacionales del día, con foco en la diplomacia de las grandes potencias.",
+          "fuente": "La Tercera",
+          "url": "https://www.latercera.com/servicios/noticia/lo-que-tienes-que-saber-domingo-22-de-noviembre/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -75,10 +93,21 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Anthropic presenta Claude Fable 5.2 y Mythos 5.2, sus modelos más capaces para trabajo técnico",
-          "resumen": "La compañía lanzó sus nuevos modelos con precios más bajos que la generación anterior y días después inició el roadshow de su oferta pública inicial.",
-          "fuente": "Anthropic",
-          "url": "https://www.anthropic.com/news",
+          "titulo": "Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia",
+          "resumen": "La creadora de Claude fijó la OPI en US$83, abrió a US$111,50 y recaudó unos US$81.300 millones bajo el símbolo ANT.",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo",
+          "fuentes_extra": [
+            "La Nación",
+            "Forbes Argentina",
+            "Telemundo"
+          ]
+        },
+        {
+          "titulo": "España aprueba cuatro medidas urgentes para acelerar su soberanía en IA, semiconductores y cuántica",
+          "resumen": "El Gobierno lanza un plan de cinco años para reforzar la ciencia pública y la autonomía tecnológica.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/tag/tecnologia",
           "fuentes_extra": []
         }
       ]
@@ -87,27 +116,34 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Los ganadores de los Premios Xataka Verisure 2026: la mejor tecnología del año",
-          "resumen": "El iPhone 18 Pro Max fue elegido mejor móvil premium, el Galaxy Z Fold8 Ultra mejor plegable y el MacBook Pro 16 (M5 Pro) mejor portátil del año.",
-          "fuente": "Qué.es",
-          "url": "https://www.que.es/2026/11/17/premios-xataka-verisure-2026/",
+          "titulo": "La patronal de los centros de datos, en pie de guerra contra el Gobierno español",
+          "resumen": "Spain DC recurre el Real Decreto 1032/2026 y pide su suspensión cautelar; afecta a data centers de 10 MW o más.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/empresas-y-economia/begona-villacis-prohibicion-facto-patronal-centros-datos-pie-guerra-gobierno",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Los ganadores de los Premios Xataka 2026: la mejor tecnología del año",
+          "resumen": "90 productos premiados, con la Huawei MatePad Mini como mejor tablet y la JBL Bar 1000MK2 en sonido.",
+          "fuente": "Xataka México",
+          "url": "https://www.xataka.com.mx/xataka-mexico/ganadores-premios-xataka-mexico-2026-esta-mejor-tecnologia-ano",
           "fuentes_extra": [
             "SerNoticias"
           ]
         },
         {
-          "titulo": "Lo último en gadgets y tecnología en Xataka (noviembre 2026)",
-          "resumen": "Entre las novedades del mes: la Xiaomi Smart Band 11 oficial con pantalla de 2.000 nits y el primer monitor gaming de 1.000 Hz de LG ya a la venta.",
+          "titulo": "Black Friday 2026: portátiles gaming Lenovo con RTX y Ryzen caen a mínimo histórico en Amazon",
+          "resumen": "Xataka Selección recopila las mejores ofertas tecnológicas del fin de semana de descuentos.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/archivos/2026/11",
+          "url": "https://www.xataka.com/categoria/seleccion",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el sábado con una semana política intensa por delante: Diego Santilli debuta el martes en el Senado con su primer informe de gestión y más de mil seiscientas preguntas, mientras el Gobierno ordena su estrategia para el Presupuesto 2027, que proyecta un dólar cerca de los mil ochocientos cincuenta pesos para fin del año que viene, por debajo de lo que estima el mercado. En el plano internacional, la gran noticia fue la reunión inédita de Xi, Trump y Putin al margen de la cumbre de APEC en China, donde hablaron de Ucrania y desarme nuclear sin acuerdos concretos; en la misma cumbre, Sheinbaum cerró acuerdos con China y se quedó con la sede de APEC 2028. En tecnología, Anthropic presentó sus nuevos modelos Claude Fable y Mythos cinco punto dos, y Xataka entregó sus premios del año, con el iPhone 18 Pro Max como mejor móvil premium. Buen fin de semana.",
-    "texto_en": "Good morning Charly. The weekend opens with a busy political week ahead: cabinet chief Diego Santilli makes his Senate debut on Tuesday with his first management report and over sixteen hundred questions, while the government lines up its strategy for the 2027 budget, which projects a dollar near eighteen hundred fifty pesos by the end of next year, below market estimates. Internationally, the big story was the unprecedented meeting of Xi, Trump and Putin on the sidelines of the APEC summit in China, where they discussed Ukraine and nuclear disarmament without concrete deals; at the same summit, Sheinbaum closed agreements with China and secured the host seat for APEC 2028. In tech, Anthropic unveiled its new Claude Fable and Mythos five point two models, and Xataka handed out its yearly awards, with the iPhone 18 Pro Max named best premium phone. Have a great weekend.",
+    "texto_es": "Buenos días Charly. Arrancamos el domingo con cambios en el Gobierno: Javier Milei designó a Diego Santilli como nuevo jefe de Gabinete, apenas un día después de la renuncia de Manuel Adorni, y esta semana se define en la Mesa Política qué proyectos prioriza la Casa Rosada, con el Presupuesto 2027 y la suspensión de las PASO en agenda. En lo económico, semana tensa: el riesgo país trepó a 910 puntos, acumula una suba del 58 por ciento en el año, y el dólar ya roza los mil seiscientos pesos, mientras la inflación de octubre salió más alta de lo esperado. En el mundo, la cumbre climática COP31 en Antalya sigue sin acuerdo por los hidrocarburos, hay escalada en Medio Oriente con un ataque iraní en Baréin, y se habla de una cita entre Trump, Xi Jinping y Putin al margen del APEC. Y en tecnología, el gran tema es Anthropic, la creadora de Claude, que debutó en el Nasdaq en una de las salidas a bolsa más grandes de la historia, recaudando más de ochenta mil millones de dólares. Buen domingo.",
+    "texto_en": "Good morning Charly. We start Sunday with a government reshuffle: Javier Milei named Diego Santilli as his new chief of staff, just a day after Manuel Adorni resigned, and this week the inner circle decides which bills to prioritize, with the 2027 budget and the suspension of the PASO primaries on the table. On the economy, a tense week: country risk jumped to 910 points, up 58 percent this year, and the dollar is now near 1,600 pesos, while October inflation came in higher than expected. Around the world, the COP31 climate summit in Antalya is still deadlocked over fossil fuels, there's fresh escalation in the Middle East with an Iranian strike in Bahrain, and there's talk of a Trump, Xi Jinping and Putin meeting on the sidelines of APEC. And in tech, the big story is Anthropic, the maker of Claude, which debuted on the Nasdaq in one of the largest IPOs ever, raising more than 81 billion dollars. Have a great Sunday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
