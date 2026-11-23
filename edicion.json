@@ -1,35 +1,39 @@
 {
-  "fecha": "2026-11-22",
-  "fecha_larga": "Domingo 22 de noviembre de 2026",
+  "fecha": "2026-11-23",
+  "fecha_larga": "Lunes 23 de noviembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Diego Santilli es el nuevo jefe de Gabinete y retiene Interior tras la salida de Adorni",
-          "resumen": "Milei designó a Santilli como cuarto jefe de Gabinete, 24 horas después de la renuncia de Manuel Adorni.",
-          "fuente": "Perfil",
-          "url": "https://www.perfil.com/noticias/politica/javier-milei-eligio-a-diego-santilli-como-nuevo-jefe-de-gabinete-quien-es-y-que-cambios-prepara-en-el-gobierno.phtml",
+          "titulo": "Milei cruza a \"los lloradores del oro\" mientras el dólar país rompe los 1000 puntos",
+          "resumen": "El Presidente defendió el envío de oro al exterior tras un informe de la Auditoría General de la Nación, en medio de una jornada turbulenta en los mercados.",
+          "fuente": "El Destape",
+          "url": "https://www.eldestapeweb.com/politica/javier-milei-medidas-gobierno-vivo-ultimas-noticias-viernes-20-noviembre-minuto-minuto-2026112073539",
           "fuentes_extra": [
-            "Yahoo Noticias",
-            "Crítica Sur"
+            "Noticias Argentinas"
           ]
         },
         {
-          "titulo": "Semana clave: Karina Milei vuelve a convocar a la Mesa Política para definir prioridades",
-          "resumen": "La Casa Rosada define qué proyectos impulsa, con Presupuesto 2027 y suspensión de las PASO en agenda.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/21/semana-clave-karina-milei-volvio-a-convocar-a-la-mesa-politica-y-se-definen-los-proyectos-que-va-a-priorizar-la-casa-rosada/",
+          "titulo": "El Senado sancionó cuatro leyes clave sobre discapacidad, patentes, tierras y seguridad deportiva",
+          "resumen": "La Cámara alta aprobó un paquete de normas antes del cierre del período, con negociaciones entre oficialismo y oposición.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Santilli dejó su eventual candidatura bonaerense en manos de Milei",
-          "resumen": "\"Voy a estar donde el Presidente me necesite\", dijo, de cara a un posible armado en 2027.",
-          "fuente": "La Gaceta",
-          "url": "https://www.lagaceta.com.ar/nota/1163541/politica/santilli-dejo-candidatura-buenos-aires-manos-milei-voy-estar-donde-presidente-me-necesite.html",
-          "fuentes_extra": [
-            "Diario Panorama"
-          ]
+          "titulo": "El Gobierno admite que tiene los votos justos para suspender las PASO en el Senado",
+          "resumen": "De cara a 2027, el oficialismo cuenta apoyos ajustados mientras el peronismo asegura que irá unido con o sin internas.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Impulsan juicio político a dos jueces por la causa de la mansión de Pilar",
+          "resumen": "Tras el fallo de la Corte que envió el expediente a Comodoro Py, apuntan a Mariano Borinsky y Diego Barroetaveña.",
+          "fuente": "Noticias Argentinas",
+          "url": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-20-de-noviembre-de-2026_a6b00142af48d6d3ab47978dc",
+          "fuentes_extra": []
         }
       ]
     },
@@ -37,27 +41,30 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "El riesgo país saltó a 910 puntos y el dólar roza los $1.600",
-          "resumen": "El indicador subió 6,6% el jueves y acumula un alza del 58,3% en 2026; el MEP cerró en $1.637.",
-          "fuente": "Perfil",
-          "url": "https://www.perfil.com/noticias/amp/cordoba/el-dolar-en-cordoba-roza-los-1.600-a-cuanto-cerro-este-jueves-19-de-noviembre-a2ZRL4X80RcR.phtml",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "La inflación de octubre aumentó más de lo esperado en Argentina",
-          "resumen": "El dato superó las proyecciones privadas que rondaban el 2% mensual.",
-          "fuente": "La República",
-          "url": "https://www.larepublica.co/globoeconomia/la-inflacion-en-argentina-aumento-mas-de-lo-esperado-en-octubre-4525625",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Inflación en pesos controlada en el 2%, pero la suba de precios en dólares es enorme",
-          "resumen": "Una canasta ligada al IPC se encareció 25,6% medida en dólares en un año, con el oficial subiendo apenas 6%.",
-          "fuente": "Perfil",
-          "url": "https://www.perfil.com/mas-perfil/la-inflacion-en-pesos-esta-controlada-en-el-2-pero-la-evolucion-de-precios-en-dolares-de-la-argentina-es-enorme-aJzmD0f7HPkE",
+          "titulo": "Feriado por el Día de la Soberanía: el mercado no opera y rige el cierre del viernes",
+          "resumen": "Por el feriado del 23 de noviembre no hay actividad financiera; las cotizaciones toman como referencia la rueda anterior.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid23112026/",
           "fuentes_extra": [
-            "Prensa Latina"
+            "Ámbito",
+            "Cadena 3"
           ]
+        },
+        {
+          "titulo": "Dólar blue: cotiza a $1.675 para la venta este lunes",
+          "resumen": "El paralelo se mantiene en torno a $1.624/$1.675 mientras el oficial ronda los $1.600 en el Banco Nación.",
+          "fuente": "Cadena 3",
+          "url": "https://www.cadena3.com/noticia/politica-y-economia/dolar-hoy-dolar-blue-hoy-a-cuanto-cotiza-este-lunes-23-de-noviembre_615635",
+          "fuentes_extra": [
+            "La Nación"
+          ]
+        },
+        {
+          "titulo": "Dólar MEP y CCL: los financieros presionan por encima de los $1.700",
+          "resumen": "El MEP se ubica cerca de $1.701 y el contado con liqui entre $1.769 y $1.799 según la fuente.",
+          "fuente": "Ámbito",
+          "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-23-noviembre-n6348176",
+          "fuentes_extra": []
         }
       ]
     },
@@ -65,26 +72,33 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "COP31 en Antalya sigue sin acuerdo tras casi 13 días estancada por los hidrocarburos",
-          "resumen": "La UE rechazó el último borrador de la presidencia turca en la plenaria de clausura.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/agencias/2026/11/22/temas-del-dia-de-efe-internacional-del-domingo-22-de-noviembre-1200-gmt/",
+          "titulo": "La COP31 cerró en Antalya sin acuerdo",
+          "resumen": "La UE, Reino Unido y Panamá rechazaron el Pacto de Antalya; Guterres expresó su decepción por el resultado.",
+          "fuente": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/morning-briefing-nov-23-2026/4133974",
           "fuentes_extra": [
-            "EFE"
+            "10 Things Global News"
           ]
         },
         {
-          "titulo": "Escalada en Medio Oriente: ataque iraní en Baréin y violencia de colonos en Cisjordania",
-          "resumen": "Qatar condenó el ataque contra una instalación civil cerca de Manama en una jornada de tensión regional.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/internacionales/guerra-iran-estados-unidos-israel-yemen-vivo-ultimas-noticias-hoy-domingo-22-noviembre-conflicto-medio-oriente-202611221001",
+          "titulo": "Trump dice que podría retomar ataques contra Irán tras el Año Nuevo si fracasan las negociaciones",
+          "resumen": "El presidente de EE.UU. endureció el tono sobre Teherán mientras persisten las tensiones en el Golfo.",
+          "fuente": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/morning-briefing-nov-23-2026/4133974",
           "fuentes_extra": []
         },
         {
-          "titulo": "Lo que hay que saber del domingo: cumbre Trump, Xi y Putin al margen del APEC en Shenzhen",
-          "resumen": "Resumen de los temas internacionales del día, con foco en la diplomacia de las grandes potencias.",
-          "fuente": "La Tercera",
-          "url": "https://www.latercera.com/servicios/noticia/lo-que-tienes-que-saber-domingo-22-de-noviembre/",
+          "titulo": "La UE e Indonesia firmaron un acuerdo comercial histórico",
+          "resumen": "El pacto abre una nueva etapa en las relaciones económicas entre ambos bloques.",
+          "fuente": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/morning-briefing-nov-23-2026/4133974",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Kim Jong Un promete ampliar lazos diplomáticos en una ceremonia con embajadores",
+          "resumen": "El líder norcoreano defendió la soberanía y seguridad del país mientras Seúl monitorea movimientos de tropas cerca de la frontera marítima.",
+          "fuente": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/morning-briefing-nov-23-2026/4133974",
           "fuentes_extra": []
         }
       ]
@@ -93,21 +107,35 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia",
-          "resumen": "La creadora de Claude fijó la OPI en US$83, abrió a US$111,50 y recaudó unos US$81.300 millones bajo el símbolo ANT.",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo",
+          "titulo": "Wall Street entra en corrección por temores a la valuación de la IA",
+          "resumen": "Dow, S&P 500 y Nasdaq caen por dudas sobre las valuaciones de la IA y las tasas; el debut de Anthropic no calmó al mercado.",
+          "fuente": "Fox News",
+          "url": "https://www.foxnews.com/live-news/ai-news-markets-correction-11-22-26",
           "fuentes_extra": [
-            "La Nación",
-            "Forbes Argentina",
-            "Telemundo"
+            "AI Weekly"
           ]
         },
         {
-          "titulo": "España aprueba cuatro medidas urgentes para acelerar su soberanía en IA, semiconductores y cuántica",
-          "resumen": "El Gobierno lanza un plan de cinco años para reforzar la ciencia pública y la autonomía tecnológica.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/tag/tecnologia",
+          "titulo": "El jefe de IA de Meta advierte que \"la superinteligencia está llegando\"",
+          "resumen": "Alexandr Wang pidió repensar el futuro de la IA tras una polémica afirmación de un empleado de Anthropic sobre la hipótesis de Riemann.",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/11/23/ai-superintelligence-arriving-warns-top-meta-executive",
+          "fuentes_extra": [
+            "Business Standard"
+          ]
+        },
+        {
+          "titulo": "EE.UU. afirma que China habría conseguido los chips top de Nvidia pese a los controles",
+          "resumen": "El Director de Inteligencia Nacional citó una acusación federal en Nueva York por desviar hardware restringido.",
+          "fuente": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Amazon cerca de comprar la startup israelí Decart por unos US$7.500 millones",
+          "resumen": "El anuncio podría coincidir con AWS re:Invent del 30 de noviembre.",
+          "fuente": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today",
           "fuentes_extra": []
         }
       ]
@@ -116,34 +144,41 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "La patronal de los centros de datos, en pie de guerra contra el Gobierno español",
-          "resumen": "Spain DC recurre el Real Decreto 1032/2026 y pide su suspensión cautelar; afecta a data centers de 10 MW o más.",
+          "titulo": "Premios Xataka 2026: iPhone 18 Pro Max, Galaxy Z Fold8 Ultra y MacBook Pro 16 entre los ganadores",
+          "resumen": "La gala del 17 de noviembre en Madrid distinguió a 90 productos en 30 categorías.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/empresas-y-economia/begona-villacis-prohibicion-facto-patronal-centros-datos-pie-guerra-gobierno",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Los ganadores de los Premios Xataka 2026: la mejor tecnología del año",
-          "resumen": "90 productos premiados, con la Huawei MatePad Mini como mejor tablet y la JBL Bar 1000MK2 en sonido.",
-          "fuente": "Xataka México",
-          "url": "https://www.xataka.com.mx/xataka-mexico/ganadores-premios-xataka-mexico-2026-esta-mejor-tecnologia-ano",
+          "url": "https://www.xataka.com/tag/premios-xataka-2026",
           "fuentes_extra": [
-            "SerNoticias"
+            "Clabe"
           ]
         },
         {
-          "titulo": "Black Friday 2026: portátiles gaming Lenovo con RTX y Ryzen caen a mínimo histórico en Amazon",
-          "resumen": "Xataka Selección recopila las mejores ofertas tecnológicas del fin de semana de descuentos.",
+          "titulo": "GrapheneOS denuncia a Google por poner trabas a su desarrollo",
+          "resumen": "Una de las ROMs de Android más populares acusa a Google de dificultar su trabajo.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/categoria/seleccion",
+          "url": "https://www.xataka.com/archivos/2026/11",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "SpaceX completó los vuelos 14 y 15 de Starship y prepara el 16",
+          "resumen": "La compañía sigue acelerando el ritmo de pruebas del cohete más grande jamás construido.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/archivos/2026/11",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Un código malicioso afectó a sitios como IKEA, la BBC y Zoom",
+          "resumen": "Las webs cargaron sin saberlo un script comprometido en un nuevo incidente de seguridad de la cadena de suministro.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/archivos/2026/11",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arrancamos el domingo con cambios en el Gobierno: Javier Milei designó a Diego Santilli como nuevo jefe de Gabinete, apenas un día después de la renuncia de Manuel Adorni, y esta semana se define en la Mesa Política qué proyectos prioriza la Casa Rosada, con el Presupuesto 2027 y la suspensión de las PASO en agenda. En lo económico, semana tensa: el riesgo país trepó a 910 puntos, acumula una suba del 58 por ciento en el año, y el dólar ya roza los mil seiscientos pesos, mientras la inflación de octubre salió más alta de lo esperado. En el mundo, la cumbre climática COP31 en Antalya sigue sin acuerdo por los hidrocarburos, hay escalada en Medio Oriente con un ataque iraní en Baréin, y se habla de una cita entre Trump, Xi Jinping y Putin al margen del APEC. Y en tecnología, el gran tema es Anthropic, la creadora de Claude, que debutó en el Nasdaq en una de las salidas a bolsa más grandes de la historia, recaudando más de ochenta mil millones de dólares. Buen domingo.",
-    "texto_en": "Good morning Charly. We start Sunday with a government reshuffle: Javier Milei named Diego Santilli as his new chief of staff, just a day after Manuel Adorni resigned, and this week the inner circle decides which bills to prioritize, with the 2027 budget and the suspension of the PASO primaries on the table. On the economy, a tense week: country risk jumped to 910 points, up 58 percent this year, and the dollar is now near 1,600 pesos, while October inflation came in higher than expected. Around the world, the COP31 climate summit in Antalya is still deadlocked over fossil fuels, there's fresh escalation in the Middle East with an Iranian strike in Bahrain, and there's talk of a Trump, Xi Jinping and Putin meeting on the sidelines of APEC. And in tech, the big story is Anthropic, the maker of Claude, which debuted on the Nasdaq in one of the largest IPOs ever, raising more than 81 billion dollars. Have a great Sunday.",
+    "texto_es": "Buenos días Charly. Hoy es el Día de la Soberanía Nacional, así que es feriado y el mercado no opera: el dólar blue quedó en torno a mil seiscientos setenta y cinco pesos y los financieros presionan por encima de los mil setecientos. En política, Milei cruzó a quienes cuestionan el envío de oro al exterior mientras el dólar país superó los mil puntos, el Senado sancionó cuatro leyes clave y el Gobierno admite que tiene los votos justos para suspender las PASO de cara a 2027. En el mundo, la cumbre climática COP31 cerró en Antalya sin acuerdo, Trump amenazó con retomar ataques contra Irán y la Unión Europea firmó un acuerdo comercial con Indonesia. En inteligencia artificial, Wall Street entró en corrección por temores a la valuación del sector, el jefe de IA de Meta advirtió que la superinteligencia está llegando y Amazon estaría por comprar la startup israelí Decart por unos siete mil quinientos millones de dólares. Y en tecnología, los premios Xataka coronaron al iPhone 18 Pro Max y al Galaxy Z Fold8 Ultra, mientras SpaceX ya prepara el vuelo dieciséis de Starship. Buen feriado.",
+    "texto_en": "Good morning Charly. Today is Argentina's National Sovereignty Day, so it's a holiday and markets are closed: the blue dollar sits around one thousand six hundred seventy five pesos, with the financial rates pushing above seventeen hundred. In politics, Milei hit back at critics of sending gold abroad as the country dollar broke past one thousand points, the Senate passed four key laws, and the government admits it has just enough votes to suspend the 2027 primaries. Abroad, the COP31 climate summit closed in Antalya without a deal, Trump threatened to resume strikes on Iran, and the EU signed a landmark trade agreement with Indonesia. In artificial intelligence, Wall Street slipped into a correction over AI valuation fears, Meta's AI chief warned that superintelligence is arriving, and Amazon is reportedly close to buying Israeli startup Decart for around seven and a half billion dollars. In tech, the Xataka awards crowned the iPhone 18 Pro Max and the Galaxy Z Fold8 Ultra, while SpaceX is already preparing Starship's sixteenth flight. Enjoy the holiday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
