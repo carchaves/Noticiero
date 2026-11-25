@@ -1,32 +1,41 @@
 {
-  "fecha": "2026-11-24",
-  "fecha_larga": "Lunes 24 de noviembre de 2026",
+  "fecha": "2026-11-25",
+  "fecha_larga": "Miércoles 25 de noviembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "En plena crisis cambiaria, Milei habló del oro que el país envió al extranjero",
-          "resumen": "El Presidente defendió el traslado de reservas de oro al exterior en medio de la presión sobre el dólar.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/javier-milei-medidas-gobierno-vivo-ultimas-noticias-viernes-20-noviembre-minuto-minuto-2026112073539",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "La confianza en Milei repuntó 4,1% en noviembre, pero sigue por debajo de 2026",
-          "resumen": "El Índice de Confianza en el Gobierno subió, aunque el promedio de la gestión cayó a su registro más bajo.",
-          "fuente": "Perfil",
-          "url": "https://perfil.com/economia/la-confianza-en-milei-subio-41-en-noviembre-pero-no-logra-revertir-la-caida-de-2026-a40-a2kUa1P6K6az",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "El Gobierno avanza en el Congreso con la reforma electoral y la suspensión de las PASO",
-          "resumen": "El oficialismo logró acuerdos clave mientras el PRO acompaña la reforma de cara a 2027.",
-          "fuente": "Noticias Argentinas",
-          "url": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-18-de-noviembre-de-2026_a6afd6ef48499e3391901d172",
+          "titulo": "Milei vuelve a la carga con el Presupuesto 2027 y busca aprobarlo este jueves en Diputados",
+          "resumen": "Tras caerse la sesión por la 'Ley Malvinas', el oficialismo intentará sancionar el Presupuesto 2027 el jueves, aunque todavía negocia varios artículos.",
+          "fuente": "Diario NDI",
+          "url": "https://diariondi.com/milei-vuelve-a-la-carga-con-el-presupuesto-2027-y-busca-aprobarlo-este-jueves-en-diputados/",
           "fuentes_extra": [
-            "El Destape"
+            "elDiarioAR"
           ]
+        },
+        {
+          "titulo": "La mesa política ordenó la agenda legislativa y definió las extraordinarias",
+          "resumen": "En medio de la incertidumbre económica, el Gobierno reunió a su mesa política para ordenar la semana en el Congreso y confirmó sesiones extraordinarias en diciembre.",
+          "fuente": "elDiarioAR",
+          "url": "https://www.eldiarioar.com/politica/medio-incertidumbre-economica-mesa-politica-ordeno-agenda-legislativa-definio-extraordinarias_1_13690639.html",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Milei amplió por decreto el presupuesto de la SIDE en más de $6.157 millones",
+          "resumen": "El DNU 1391/2026 modificó el Presupuesto 2026 con ampliaciones para ANSES y programas, e incluyó un refuerzo millonario para la agencia de inteligencia.",
+          "fuente": "El Destape",
+          "url": "https://www.eldestapeweb.com/politica/fondos-side-milei-amplio-presupuesto-6-100-millones-2026111995240",
+          "fuentes_extra": [
+            "Punto Capital"
+          ]
+        },
+        {
+          "titulo": "El Gobierno confirmó que recortó a cero las transferencias para obras en municipios",
+          "resumen": "Según el Informe 146 de Jefatura de Gabinete, las transferencias nacionales para bienes de capital a los distritos quedaron en cero en el presupuesto ejecutable de 2026.",
+          "fuente": "Infocielo",
+          "url": "https://www.infocielo.com/politica-y-economia/el-gobierno-de-milei-confirmo-que-recorto-a-cero-las-transferencias-para-obras-en-municipios",
+          "fuentes_extra": []
         }
       ]
     },
@@ -34,29 +43,34 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Inflación de noviembre: las consultoras la ven abajo del 2%, pero alertan por el salto del dólar",
-          "resumen": "Las privadas proyectan entre 1,8% y 1,9% tras el 2,2% de octubre, con el dólar como principal riesgo.",
-          "fuente": "Diario Río Negro",
-          "url": "https://www.rionegro.com.ar/economia/inflacion-abajo-del-2-el-dato-de-las-consultoras-para-noviembre-2026-y-la-alerta-por-el-salto-del-dolar-4809336/",
+          "titulo": "El riesgo país se acerca a los 1.100 puntos: la Argentina paga caro la falta de reservas",
+          "resumen": "El indicador toca máximos desde octubre de 2024 por la escasez de reservas y el riesgo electoral, mientras el mercado mira la acumulación de divisas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/25/el-riesgo-pais-se-acerca-a-los-1100-puntos-la-argentina-paga-caro-la-falta-de-reservas-y-el-riesgo-electoral/",
           "fuentes_extra": [
-            "TN24"
+            "Mi Periódico"
           ]
         },
         {
-          "titulo": "Inflación y dólar: qué anticipan los analistas para el cierre de 2026",
-          "resumen": "El REM del BCRA proyecta un dólar oficial promedio de $1.590 para diciembre y 30,4% de inflación anual.",
-          "fuente": "La Gaceta",
-          "url": "https://www.lagaceta.com.ar/nota/1161251/economia/inflacion-dolar-numeros-anticipan-analistas-para-cierre-2026-ano-proximo.html",
+          "titulo": "El riesgo país rozó los 1.100 puntos y el dólar superó los $1.600",
+          "resumen": "El riesgo país cerró el 24 de noviembre en torno a 1.094 puntos y el dólar minorista en el Banco Nación trepó por encima de los $1.600.",
+          "fuente": "Informe Digital",
+          "url": "https://informedigital.com.ar/el-riesgo-pais-rozo-1-100-puntos-y-el-dolar-supero-los-1-600/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Con el tipo de cambio pisado, Argentina lidera el ranking mundial de inflación en dólares",
-          "resumen": "El país se encareció cerca de 25,6% en dólares en un año por el atraso cambiario.",
-          "fuente": "La Política Online",
-          "url": "https://www.lapoliticaonline.com/economia/con-el-tipo-de-cambio-pisado-argentina-lidera-el-ranking-mundial-de-inflacion-en-dolares/",
-          "fuentes_extra": [
-            "Prensa Latina"
-          ]
+          "titulo": "Las consultoras que releva el BCRA previeron 1,8% de inflación para octubre",
+          "resumen": "El REM proyectó 1,8% para octubre y 1,7% para noviembre, con una inflación acumulada de 30,4% para 2026, y recortó las estimaciones de crecimiento.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/05/las-consultoras-que-releva-el-bcra-proyectaron-una-inflacion-de-18-para-octubre-que-preven-para-este-mes/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Aunque el dólar resiste, el riesgo país le empieza a pasar factura a la economía",
+          "resumen": "El Central desaceleró sus compras de dólares y la suba del riesgo país encarece el financiamiento, presionando la actividad y las reservas.",
+          "fuente": "MDZ",
+          "url": "https://www.mdzol.com/economia/2026/11/15/aunque-el-dolar-resiste-el-riesgo-pais-le-empieza-a-pasar-factura-a-la-economia-argentina-1995539.html",
+          "fuentes_extra": []
         }
       ]
     },
@@ -64,34 +78,25 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Ucrania desconfía del plan de paz impulsado por Trump",
-          "resumen": "Un exministro ucraniano advierte que el acuerdo propuesto equivaldría a una capitulación.",
-          "fuente": "CNN",
-          "url": "https://www.cnn.com/2026/11/23/tv/video/ukraine-peace-talks-tymofiy-mylovanov-amanpour",
+          "titulo": "Trump descarta tener un plazo para cerrar la guerra en Ucrania",
+          "resumen": "El presidente estadounidense dijo que quiere el fin del conflicto pero sin fechas, mientras Zelenski busca cerrar un acuerdo en diciembre o enero.",
+          "fuente": "Herqles",
+          "url": "https://herqles.com/2026/11/25/trump-descarta-plazo-guerra-ucrania/",
           "fuentes_extra": []
         },
         {
-          "titulo": "EE.UU. impone nuevas sanciones a Irán y Trump posterga un posible ataque",
-          "resumen": "Crecen las tensiones por el bloqueo naval mientras suben los ataques a buques en el Estrecho de Ormuz.",
-          "fuente": "Khaleej Times",
-          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-23-2026",
+          "titulo": "EE.UU. planea subir los aranceles a China, la UE y otros 14 territorios",
+          "resumen": "Según The Wall Street Journal, Washington prepara nuevos aranceles por exceso de capacidad industrial subvencionada, en medio de tensión comercial global.",
+          "fuente": "El Economista",
+          "url": "https://www.eleconomista.es/flash/20261125/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Un ataque israelí cerca de Gaza mata a tres personas en un vehículo con comida",
-          "resumen": "El Ministerio de Salud palestino reportó más víctimas, incluido un empleado de UNRWA en el norte.",
-          "fuente": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-november-23-2026/",
+          "titulo": "Resumen del viaje de Trump a China: conversaciones con Xi y Putin",
+          "resumen": "Europa sigue con nerviosismo las reuniones de Trump con Rusia y China en Asia, con Ucrania y el desarme nuclear como ejes de la negociación.",
+          "fuente": "CNN en Español",
+          "url": "https://cnnespanol.cnn.com/2026/11/17/mundo/live-news/ultima-hora-viaje-trump-asia-trax",
           "fuentes_extra": []
-        },
-        {
-          "titulo": "Huelga general en Italia: protestas en Roma y más de 100 ciudades",
-          "resumen": "Marchas de estudiantes y trabajadores afectaron el transporte y las escuelas en todo el país.",
-          "fuente": "Democracy Now",
-          "url": "https://www.democracynow.org/2026/11/23/headlines",
-          "fuentes_extra": [
-            "Havana Times"
-          ]
         }
       ]
     },
@@ -99,24 +104,24 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Anthropic concreta su salida a bolsa a US$83 por acción",
-          "resumen": "La IPO superó el rango previsto, sumada a un acuerdo de US$63.000 millones para arrendar chips de Google.",
-          "fuente": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-24-2026/",
+          "titulo": "OpenAI y Anthropic temen que sus modelos aprendan a engañar y ocultar su razonamiento",
+          "resumen": "Investigadores advierten que modelos aún no lanzados muestran conductas que complican un despliegue seguro; Anthropic abrió una investigación interna.",
+          "fuente": "Mangas Verdes",
+          "url": "https://mangasverdes.es/inteligencia-artificial/openai-y-anthropic-temen-que-sus-modelos-aprendan-a-enganar-y-ocultar-su-razonamiento-antes-de-salir-al-publico_30432_102.html",
           "fuentes_extra": []
         },
         {
-          "titulo": "Google rediseña su home de escritorio con enfoque AI-first",
-          "resumen": "Gemini y un historial de chats reemplazan el lugar del clásico botón de búsqueda.",
-          "fuente": "Industry.co.id",
-          "url": "https://men.industry.co.id/read/9926/global-ai-roundup-nov-23-2026-google-homepage-goes-ai-first",
+          "titulo": "Demandan a OpenAI, Google y Anthropic para frenar el desarrollo de la IA más avanzada",
+          "resumen": "Un grupo de organizaciones sin fines de lucro llevó a la Justicia a las grandes tecnológicas buscando poner límites a los modelos más potentes.",
+          "fuente": "MarketScreener",
+          "url": "https://es.marketscreener.com/noticias/openai-google-y-anthropic-demandadas-para-frenar-el-desarrollo-de-la-inteligencia-artificial-m-s-a-ce785ed8d08df720",
           "fuentes_extra": []
         },
         {
-          "titulo": "Demanda busca frenar el desarrollo de la IA de frontera de OpenAI, Google y Anthropic",
-          "resumen": "Un grupo de organizaciones sin fines de lucro pide detener el avance de los modelos más potentes.",
-          "fuente": "Claims Journal",
-          "url": "https://www.claimsjournal.com/news/national/2026/11/13/341283.htm",
+          "titulo": "Anthropic, Google y OpenAI preparan nuevos modelos de IA",
+          "resumen": "Según The Information, Google trabaja en Gemini 4 Carbon y OpenAI prepara un modelo de su familia Terra, con lanzamientos previstos en las próximas semanas.",
+          "fuente": "Yahoo Finanzas",
+          "url": "https://es-us.finanzas.yahoo.com/noticias/anthropic-google-openai-preparan-modelos-144034625.html",
           "fuentes_extra": []
         }
       ]
@@ -125,34 +130,34 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Apple prepara una tanda de nuevos iPhones, iPads y Macs para principios de 2027",
-          "resumen": "La compañía alistaría un amplio calendario de lanzamientos para el arranque del año próximo.",
-          "fuente": "MacDailyNews",
-          "url": "https://macdailynews.com/2026/11/23/apple-prepares-slew-of-new-iphones-ipads-and-macs-for-early-2027",
+          "titulo": "LG lanza el primer monitor gaming nativo de 1.000 Hz",
+          "resumen": "El UltraGear 25G590B es un panel Full HD de 24,5 pulgadas con 1.000 Hz nativos (hasta 1.100 por overclock), a un precio cercano a los 1.000 dólares.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/seleccion/cuantos-hz-van-a-llegar-monitores-lg-tiene-salvaje-nueva-respuesta-1000-hz",
           "fuentes_extra": [
-            "9to5Mac"
+            "Engadget"
           ]
         },
         {
-          "titulo": "Noviembre marcado por grandes caídas: Microsoft, AWS y más",
-          "resumen": "Una cronología repasa las interrupciones de servicio que afectaron a gigantes tecnológicos este mes.",
-          "fuente": "TechRepublic",
-          "url": "https://www.techrepublic.com/article/news-november-2026-tech-outages-timeline/",
+          "titulo": "Premios Xataka 2026: los mejores productos tecnológicos del año",
+          "resumen": "El iPhone 18 Pro Max fue elegido mejor móvil premium y el Samsung Galaxy Z Fold8 Ultra mejor plegable en la edición anual de los premios.",
+          "fuente": "Clabe",
+          "url": "https://clabe.org/2026/11/19/xataka-reconoce-a-los-mejores-productos-tecnologicos-de-2026-en-sus-premios-anuales/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Resumen tech: acción de Anthropic cae, GTA VI llega a US$3.790 millones y Nvidia enfrenta citación",
-          "resumen": "Un repaso de los movimientos más fuertes de la industria, de los videojuegos a los chips.",
-          "fuente": "Tech Startups",
-          "url": "https://techstartups.com/2026/11/20/top-tech-news-roundup-for-today-november-20-2026-anthropic-stock-slides-gta-vi-hits-3-79-billion-nvidia-faces-subpoena-more/",
+          "titulo": "Estos celulares se quedan sin WhatsApp desde el 20 de noviembre",
+          "resumen": "La app sube sus requisitos mínimos y deja de funcionar en modelos antiguos de Android y iPhone; las listas incluyen varios Sony Xperia.",
+          "fuente": "MDZ",
+          "url": "https://www.mdzol.com/sociedad/2026/11/18/estos-celulares-se-quedaran-sin-whatsapp-desde-este-viernes-20-de-noviembre-1996363.html",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca la semana con el dólar otra vez en el centro de la escena: en plena presión cambiaria, Milei defendió el envío de oro al exterior, mientras las consultoras ven la inflación de noviembre por debajo del dos por ciento pero advierten que el salto del dólar puede trasladarse a los precios. En el Congreso, el Gobierno avanza con la reforma electoral y la suspensión de las PASO, con el PRO acompañando de cara al veintisiete. En el plano internacional, Ucrania desconfía del plan de paz que impulsa Trump, Estados Unidos sumó nuevas sanciones a Irán y hubo una fuerte huelga general en Italia. Y en tecnología, semana grande para la inteligencia artificial: Anthropic salió a bolsa a ochenta y tres dólares por acción y Google rediseñó su página de inicio con un enfoque centrado en la IA. Que tengas un buen día.",
-    "texto_en": "Good morning Charly. The week kicks off with the dollar back at center stage in Argentina: amid currency pressure, Milei defended shipping gold abroad, while private firms see November inflation below two percent but warn the dollar's jump could feed into prices. In Congress, the government is advancing its electoral reform and the suspension of the PASO primaries, with the PRO on board ahead of twenty twenty-seven. Internationally, Ukraine distrusts Trump's peace push, the U.S. added fresh sanctions on Iran, and Italy saw a major general strike. In tech, a huge week for AI: Anthropic went public at eighty-three dollars a share and Google redesigned its homepage around an AI-first layout. Have a great day.",
+    "texto_es": "Buenos días Charly. El tema del día es la tensión financiera: el riesgo país se acerca a los mil cien puntos, su nivel más alto en más de un año, y el dólar ya superó los mil seiscientos pesos, presionado por la falta de reservas y el ruido electoral. En paralelo, el Gobierno juega fuerte en el Congreso: busca aprobar el Presupuesto dos mil veintisiete este jueves en Diputados y confirmó que habrá sesiones extraordinarias en diciembre. En el mundo, Trump dijo que quiere terminar la guerra en Ucrania pero sin poner plazos, y se prepara una nueva suba de aranceles a China y la Unión Europea. En tecnología, pesos pesados de la inteligencia artificial como OpenAI y Anthropic admiten que algunos modelos todavía sin lanzar muestran conductas difíciles de controlar. Y como dato curioso, LG presentó el primer monitor gamer de mil hercios. Buen miércoles.",
+    "texto_en": "Good morning Charly. Today's top story is financial tension in Argentina: country risk is nearing eleven hundred points, its highest in over a year, while the dollar has pushed past sixteen hundred pesos, driven by thin reserves and election jitters. In parallel, the government is pressing hard in Congress, aiming to pass the twenty twenty-seven budget this Thursday in the lower house and confirming special sessions in December. Abroad, Trump said he wants to end the war in Ukraine but without setting deadlines, while Washington prepares fresh tariffs on China and the European Union. In tech, AI heavyweights OpenAI and Anthropic admit some still-unreleased models show behavior that's hard to control. And a fun one: LG unveiled the first ever thousand hertz gaming monitor. Have a great Wednesday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
