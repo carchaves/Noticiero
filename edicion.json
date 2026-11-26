@@ -1,40 +1,45 @@
 {
-  "fecha": "2026-11-25",
-  "fecha_larga": "Miércoles 25 de noviembre de 2026",
+  "fecha": "2026-11-26",
+  "fecha_larga": "Jueves 26 de noviembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei vuelve a la carga con el Presupuesto 2027 y busca aprobarlo este jueves en Diputados",
-          "resumen": "Tras caerse la sesión por la 'Ley Malvinas', el oficialismo intentará sancionar el Presupuesto 2027 el jueves, aunque todavía negocia varios artículos.",
-          "fuente": "Diario NDI",
-          "url": "https://diariondi.com/milei-vuelve-a-la-carga-con-el-presupuesto-2027-y-busca-aprobarlo-este-jueves-en-diputados/",
+          "titulo": "Diputados convirtió en ley la reforma de la Carta Orgánica del Banco Central",
+          "resumen": "El Congreso aprobó la reforma; Milei la celebró y dijo que se terminó con 'más de 90 años de estafa'.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/11/26/diputados-convirtio-en-ley-la-reforma-de-la-carta-organica-del-banco-central/",
           "fuentes_extra": [
-            "elDiarioAR"
+            "Infobae (Milei)"
           ]
         },
         {
-          "titulo": "La mesa política ordenó la agenda legislativa y definió las extraordinarias",
-          "resumen": "En medio de la incertidumbre económica, el Gobierno reunió a su mesa política para ordenar la semana en el Congreso y confirmó sesiones extraordinarias en diciembre.",
-          "fuente": "elDiarioAR",
-          "url": "https://www.eldiarioar.com/politica/medio-incertidumbre-economica-mesa-politica-ordeno-agenda-legislativa-definio-extraordinarias_1_13690639.html",
+          "titulo": "Diputados debate el Presupuesto 2027 mientras el Gobierno negocia contrarreloj el quórum",
+          "resumen": "El oficialismo cede con aliados para asegurar el quórum en ambas cámaras durante el tratamiento del Presupuesto.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/11/26/diputados-en-vivo-las-ultimas-noticias-sobre-el-debate-del-presupuesto-2027/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Milei amplió por decreto el presupuesto de la SIDE en más de $6.157 millones",
-          "resumen": "El DNU 1391/2026 modificó el Presupuesto 2026 con ampliaciones para ANSES y programas, e incluyó un refuerzo millonario para la agencia de inteligencia.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/fondos-side-milei-amplio-presupuesto-6-100-millones-2026111995240",
-          "fuentes_extra": [
-            "Punto Capital"
-          ]
+          "titulo": "El Senado se encamina a suspender las PASO para 2027",
+          "resumen": "Luis Juez anticipó que el Senado reunirá 41 o 42 votos para suspender las primarias del año electoral.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/11/25/luis-juez-anticipo-que-el-senado-suspendera-las-paso-para-2027-vamos-a-estar-con-41-42-votos/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "El Gobierno confirmó que recortó a cero las transferencias para obras en municipios",
-          "resumen": "Según el Informe 146 de Jefatura de Gabinete, las transferencias nacionales para bienes de capital a los distritos quedaron en cero en el presupuesto ejecutable de 2026.",
-          "fuente": "Infocielo",
-          "url": "https://www.infocielo.com/politica-y-economia/el-gobierno-de-milei-confirmo-que-recorto-a-cero-las-transferencias-para-obras-en-municipios",
+          "titulo": "La Cámara de Diputados bonaerense destrabó la ley de ludopatía",
+          "resumen": "Avanza la regulación de las apuestas online, con bloqueo de sitios, multas y prohibiciones en el proyecto.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/11/26/la-camara-de-diputados-bonaerense-destrabo-la-ley-de-ludopatia-y-avanza-la-regulacion-de-las-apuestas-online/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Dura crítica de Pichetto a Quirno en plena sesión en Diputados",
+          "resumen": "Lo calificó de 'mediocre' y 'el peor canciller de la Argentina' durante el debate.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/11/26/dura-critica-de-pichetto-a-quirno-en-plena-sesion-en-diputados-mediocre-limitado-el-peor-canciller-de-la-argentina/",
           "fuentes_extra": []
         }
       ]
@@ -43,33 +48,38 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "El riesgo país se acerca a los 1.100 puntos: la Argentina paga caro la falta de reservas",
-          "resumen": "El indicador toca máximos desde octubre de 2024 por la escasez de reservas y el riesgo electoral, mientras el mercado mira la acumulación de divisas.",
+          "titulo": "El dólar frenó la suba por la apreciación del real y la intervención oficial indirecta",
+          "resumen": "La divisa cortó su escalada en una rueda marcada por la fortaleza del real brasileño.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/25/el-riesgo-pais-se-acerca-a-los-1100-puntos-la-argentina-paga-caro-la-falta-de-reservas-y-el-riesgo-electoral/",
-          "fuentes_extra": [
-            "Mi Periódico"
-          ]
-        },
-        {
-          "titulo": "El riesgo país rozó los 1.100 puntos y el dólar superó los $1.600",
-          "resumen": "El riesgo país cerró el 24 de noviembre en torno a 1.094 puntos y el dólar minorista en el Banco Nación trepó por encima de los $1.600.",
-          "fuente": "Informe Digital",
-          "url": "https://informedigital.com.ar/el-riesgo-pais-rozo-1-100-puntos-y-el-dolar-supero-los-1-600/",
+          "url": "https://www.infobae.com/economia/2026/11/26/el-dolar-freno-la-suba-de-la-mano-de-la-apreciacion-del-real-y-la-intervencion-oficial-indirecta/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Las consultoras que releva el BCRA previeron 1,8% de inflación para octubre",
-          "resumen": "El REM proyectó 1,8% para octubre y 1,7% para noviembre, con una inflación acumulada de 30,4% para 2026, y recortó las estimaciones de crecimiento.",
+          "titulo": "Seis claves para entender la nueva ley que reforma la Carta Orgánica del Banco Central",
+          "resumen": "Qué cambia en el funcionamiento y los límites del BCRA tras la aprobación de la reforma.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/05/las-consultoras-que-releva-el-bcra-proyectaron-una-inflacion-de-18-para-octubre-que-preven-para-este-mes/",
+          "url": "https://www.infobae.com/economia/2026/11/26/seis-claves-para-entender-la-nueva-ley-que-reforma-la-carta-organica-del-banco-central/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Aunque el dólar resiste, el riesgo país le empieza a pasar factura a la economía",
-          "resumen": "El Central desaceleró sus compras de dólares y la suba del riesgo país encarece el financiamiento, presionando la actividad y las reservas.",
-          "fuente": "MDZ",
-          "url": "https://www.mdzol.com/economia/2026/11/15/aunque-el-dolar-resiste-el-riesgo-pais-le-empieza-a-pasar-factura-a-la-economia-argentina-1995539.html",
+          "titulo": "Suben las acciones argentinas por segunda jornada consecutiva, con Wall Street cerrado",
+          "resumen": "Los papeles locales avanzaron en una rueda sin actividad en Nueva York por el feriado de Thanksgiving.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/26/suben-las-acciones-argentinas-por-segunda-vez-consecutiva-en-una-jornada-sin-actividad-en-wall-street/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Cerraron más de 50.000 kioscos en los últimos tres años",
+          "resumen": "El sector perdió casi la mitad de sus locales, según el relevamiento del rubro.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/26/cerraron-mas-de-50000-kioscos-en-los-ultimos-tres-anos-y-el-sector-perdio-casi-la-mitad-de-sus-locales/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Sigaut Gravina advirtió que 'va a venir más presión cambiaria' en la previa electoral",
+          "resumen": "El economista señaló los desafíos que enfrenta el Gobierno de cara al año electoral.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/26/lorenzo-sigaut-gravina-advirtio-sobre-la-previa-electoral-y-los-desafios-para-el-gobierno-va-a-venir-mas-presion-cambiaria/",
           "fuentes_extra": []
         }
       ]
@@ -78,24 +88,42 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Trump descarta tener un plazo para cerrar la guerra en Ucrania",
-          "resumen": "El presidente estadounidense dijo que quiere el fin del conflicto pero sin fechas, mientras Zelenski busca cerrar un acuerdo en diciembre o enero.",
-          "fuente": "Herqles",
-          "url": "https://herqles.com/2026/11/25/trump-descarta-plazo-guerra-ucrania/",
+          "titulo": "Trump le exigió a Putin que retire toda su agresión militar de Europa para facilitar un acuerdo con Ucrania",
+          "resumen": "La demanda llega mientras civiles ucranianos enfrentan secuelas permanentes de los ataques rusos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/11/26/trump-le-exigio-a-putin-que-retire-toda-su-agresion-militar-de-europa-para-facilitar-un-acuerdo-con-ucrania/",
+          "fuentes_extra": [
+            "Infobae (secuelas en civiles)"
+          ]
+        },
+        {
+          "titulo": "Los líderes de la UE chocan por el presupuesto y el nuevo préstamo de 45.000 millones de euros a Ucrania",
+          "resumen": "El bloque discute cómo financiar el respaldo a Kiev en medio de tensiones internas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/11/26/los-lideres-de-la-ue-chocan-por-el-presupuesto-y-el-nuevo-prestamo-de-45000-millones-de-euros-a-ucrania/",
           "fuentes_extra": []
         },
         {
-          "titulo": "EE.UU. planea subir los aranceles a China, la UE y otros 14 territorios",
-          "resumen": "Según The Wall Street Journal, Washington prepara nuevos aranceles por exceso de capacidad industrial subvencionada, en medio de tensión comercial global.",
-          "fuente": "El Economista",
-          "url": "https://www.eleconomista.es/flash/20261125/",
+          "titulo": "Irán lanzó un ataque con drones contra instalaciones en Kuwait: cuatro heridos y dos técnicos italianos muertos",
+          "resumen": "El ataque dejó daños materiales y víctimas, entre ellas dos trabajadores italianos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/11/26/iran-lanzo-un-ataque-con-drones-contra-instalaciones-en-kuwait-hay-cuatro-personas-heridas-y-danos-materiales/",
+          "fuentes_extra": [
+            "Infobae (perfil de las víctimas)"
+          ]
+        },
+        {
+          "titulo": "Crisis política en Polonia: el Tribunal Constitucional suspendió por 12 meses a su ex presidente",
+          "resumen": "La medida profundiza el conflicto institucional dentro del máximo órgano judicial polaco.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/11/26/crisis-politica-en-polonia-los-integrantes-del-tribunal-constitucional-suspendio-por-12-meses-al-ex-presidente-del-organismo/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Resumen del viaje de Trump a China: conversaciones con Xi y Putin",
-          "resumen": "Europa sigue con nerviosismo las reuniones de Trump con Rusia y China en Asia, con Ucrania y el desarme nuclear como ejes de la negociación.",
-          "fuente": "CNN en Español",
-          "url": "https://cnnespanol.cnn.com/2026/11/17/mundo/live-news/ultima-hora-viaje-trump-asia-trax",
+          "titulo": "Lecornu advirtió que la falta de Presupuesto para 2027 llevaría a Francia 'al abismo'",
+          "resumen": "El primer ministro francés alertó sobre las consecuencias de no aprobar las cuentas públicas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/11/26/lecornu-advirtio-que-la-falta-de-presupuesto-para-2027-llevaria-a-francia-al-abismo/",
           "fuentes_extra": []
         }
       ]
@@ -104,24 +132,31 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "OpenAI y Anthropic temen que sus modelos aprendan a engañar y ocultar su razonamiento",
-          "resumen": "Investigadores advierten que modelos aún no lanzados muestran conductas que complican un despliegue seguro; Anthropic abrió una investigación interna.",
-          "fuente": "Mangas Verdes",
-          "url": "https://mangasverdes.es/inteligencia-artificial/openai-y-anthropic-temen-que-sus-modelos-aprendan-a-enganar-y-ocultar-su-razonamiento-antes-de-salir-al-publico_30432_102.html",
+          "titulo": "Anthropic inicia el pago de USD 1.500 millones a escritores tras una demanda por derechos de autor",
+          "resumen": "La empresa de IA comienza a compensar a autores por el uso de sus obras en el entrenamiento de modelos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/26/anthropic-inicia-el-pago-de-usd-1500-millones-a-escritores-tras-demanda-por-derechos-de-autor/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Demandan a OpenAI, Google y Anthropic para frenar el desarrollo de la IA más avanzada",
-          "resumen": "Un grupo de organizaciones sin fines de lucro llevó a la Justicia a las grandes tecnológicas buscando poner límites a los modelos más potentes.",
-          "fuente": "MarketScreener",
-          "url": "https://es.marketscreener.com/noticias/openai-google-y-anthropic-demandadas-para-frenar-el-desarrollo-de-la-inteligencia-artificial-m-s-a-ce785ed8d08df720",
+          "titulo": "Tras el uso no autorizado de obras para entrenar IA, artistas abandonan las redes sociales",
+          "resumen": "Creadores se retiran de las plataformas en protesta por el uso de su trabajo sin permiso.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/26/tras-el-uso-no-autorizado-de-obras-para-entrenar-inteligencia-artificial-los-artistas-abandonan-las-redes-sociales/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Anthropic, Google y OpenAI preparan nuevos modelos de IA",
-          "resumen": "Según The Information, Google trabaja en Gemini 4 Carbon y OpenAI prepara un modelo de su familia Terra, con lanzamientos previstos en las próximas semanas.",
-          "fuente": "Yahoo Finanzas",
-          "url": "https://es-us.finanzas.yahoo.com/noticias/anthropic-google-openai-preparan-modelos-144034625.html",
+          "titulo": "Un investigador de OpenAI dice que logró unir parcialmente relatividad y física cuántica",
+          "resumen": "El anuncio reaviva el debate sobre el rol de la IA en problemas abiertos de la física teórica.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/investigacion/llevamos-decadas-tratando-unir-relatividad-fisica-cuantica-investigador-openai-dice-que-ha-conseguido-parcialmente",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "EEUU alertó por 10 fallas que hackers ya explotan en comunicaciones, redes y sistemas de refrigeración",
+          "resumen": "La advertencia de seguridad incluye vulnerabilidades activas en infraestructura crítica.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/11/26/estados-unidos-alerto-por-10-fallas-que-hackers-ya-explotan-en-comunicaciones-redes-y-sistemas-de-refrigeracion/",
           "fuentes_extra": []
         }
       ]
@@ -130,34 +165,46 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "LG lanza el primer monitor gaming nativo de 1.000 Hz",
-          "resumen": "El UltraGear 25G590B es un panel Full HD de 24,5 pulgadas con 1.000 Hz nativos (hasta 1.100 por overclock), a un precio cercano a los 1.000 dólares.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/seleccion/cuantos-hz-van-a-llegar-monitores-lg-tiene-salvaje-nueva-respuesta-1000-hz",
-          "fuentes_extra": [
-            "Engadget"
-          ]
-        },
-        {
-          "titulo": "Premios Xataka 2026: los mejores productos tecnológicos del año",
-          "resumen": "El iPhone 18 Pro Max fue elegido mejor móvil premium y el Samsung Galaxy Z Fold8 Ultra mejor plegable en la edición anual de los premios.",
-          "fuente": "Clabe",
-          "url": "https://clabe.org/2026/11/19/xataka-reconoce-a-los-mejores-productos-tecnologicos-de-2026-en-sus-premios-anuales/",
+          "titulo": "GTA 6 rompe récords en Japón: vende más de 200.000 copias físicas y la PS5 supera a Switch 2",
+          "resumen": "El lanzamiento impulsa las ventas de hardware y software en el mercado japonés.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/26/gta-6-rompe-records-en-japon-vende-mas-de-200000-copias-fisicas-y-ps5-supera-a-switch-2/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Estos celulares se quedan sin WhatsApp desde el 20 de noviembre",
-          "resumen": "La app sube sus requisitos mínimos y deja de funcionar en modelos antiguos de Android y iPhone; las listas incluyen varios Sony Xperia.",
-          "fuente": "MDZ",
-          "url": "https://www.mdzol.com/sociedad/2026/11/18/estos-celulares-se-quedaran-sin-whatsapp-desde-este-viernes-20-de-noviembre-1996363.html",
+          "titulo": "Nvidia prepara un recorte de hasta el 30% en el suministro de GPU para jugadores",
+          "resumen": "La compañía redirige capacidad y los gamers podrían enfrentar menos stock de placas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/26/nvidia-prepara-un-recorte-de-hasta-el-30-en-el-suministro-de-gpu-para-jugadores/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Crearon una mano robótica que se imprime en 3D y cuesta menos de USD 650",
+          "resumen": "El desarrollo busca abaratar el acceso a prótesis y robótica de bajo costo.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/26/crearon-una-mano-robotica-que-se-imprime-en-3d-y-cuesta-menos-de-usd-650/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Walmart lanzará entregas con drones en Los Ángeles",
+          "resumen": "La cadena amplía su servicio de reparto aéreo a una de las mayores ciudades de EEUU.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/11/26/compras-que-llegan-volando-walmart-lanzara-entregas-con-drones-en-los-angeles/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "SpaceX tiene luz verde para desplegar un millón de satélites",
+          "resumen": "La autorización apunta a ampliar la constelación para conectividad y centros de datos.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/espacio/spacex-tiene-luz-verde-para-desplegar-millon-satelites-centros-datos-no-ia-energia",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. El tema del día es la tensión financiera: el riesgo país se acerca a los mil cien puntos, su nivel más alto en más de un año, y el dólar ya superó los mil seiscientos pesos, presionado por la falta de reservas y el ruido electoral. En paralelo, el Gobierno juega fuerte en el Congreso: busca aprobar el Presupuesto dos mil veintisiete este jueves en Diputados y confirmó que habrá sesiones extraordinarias en diciembre. En el mundo, Trump dijo que quiere terminar la guerra en Ucrania pero sin poner plazos, y se prepara una nueva suba de aranceles a China y la Unión Europea. En tecnología, pesos pesados de la inteligencia artificial como OpenAI y Anthropic admiten que algunos modelos todavía sin lanzar muestran conductas difíciles de controlar. Y como dato curioso, LG presentó el primer monitor gamer de mil hercios. Buen miércoles.",
-    "texto_en": "Good morning Charly. Today's top story is financial tension in Argentina: country risk is nearing eleven hundred points, its highest in over a year, while the dollar has pushed past sixteen hundred pesos, driven by thin reserves and election jitters. In parallel, the government is pressing hard in Congress, aiming to pass the twenty twenty-seven budget this Thursday in the lower house and confirming special sessions in December. Abroad, Trump said he wants to end the war in Ukraine but without setting deadlines, while Washington prepares fresh tariffs on China and the European Union. In tech, AI heavyweights OpenAI and Anthropic admit some still-unreleased models show behavior that's hard to control. And a fun one: LG unveiled the first ever thousand hertz gaming monitor. Have a great Wednesday.",
+    "texto_es": "Buenos días Charly. El Congreso tuvo una jornada caliente: Diputados convirtió en ley la reforma de la Carta Orgánica del Banco Central, que Milei celebró como el fin de noventa años de estafa, mientras se debate el Presupuesto 2027 y el Senado se encamina a suspender las PASO. En lo económico, el dólar frenó la suba de la mano del real brasileño y las acciones argentinas subieron por segundo día, en una rueda con Wall Street cerrado. En el mundo, Trump le exigió a Putin retirar su agresión militar de Europa para destrabar un acuerdo con Ucrania, y la Unión Europea discute un préstamo de cuarenta y cinco mil millones de euros a Kiev. Un ataque iraní con drones en Kuwait dejó muertos y heridos. En inteligencia artificial, Anthropic empezó a pagar mil quinientos millones de dólares a escritores tras una demanda por derechos de autor. Y en tecnología, GTA 6 rompe récords de ventas en Japón y Nvidia recortaría hasta un treinta por ciento el suministro de placas para jugadores. Que tengas un buen jueves.",
+    "texto_en": "Good morning Charly. It was an intense day in Congress: the lower house passed the reform of the Central Bank's charter, which Milei hailed as the end of ninety years of fraud, while the 2027 budget is being debated and the Senate moves to suspend the primaries. On the economy, the dollar halted its rise thanks to a stronger Brazilian real, and Argentine stocks climbed for a second day in a session with Wall Street closed. Abroad, Trump demanded that Putin withdraw all military aggression from Europe to enable a deal with Ukraine, while the European Union argues over a forty-five billion euro loan to Kyiv. An Iranian drone attack in Kuwait left people dead and injured. In artificial intelligence, Anthropic began paying one and a half billion dollars to writers after a copyright lawsuit. And in tech, GTA 6 is breaking sales records in Japan while Nvidia may cut GPU supply for gamers by up to thirty percent. Have a great Thursday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
