@@ -1,43 +1,43 @@
 {
-  "fecha": "2026-11-27",
-  "fecha_larga": "Viernes 27 de noviembre de 2026",
+  "fecha": "2026-11-28",
+  "fecha_larga": "Sábado 28 de noviembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "El Gobierno aprobó el Presupuesto en Diputados pero debió aumentar los fondos para las universidades",
-          "resumen": "La oposición impuso un refuerzo de $7,3 a $11 billones para las universidades y más partidas para INTI, INTA, SENASA y CONICET; el oficialismo buscará revertirlo en el Senado.",
+          "titulo": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas",
+          "resumen": "Por 18 votos contra tres, el organismo dejó al consorcio de Sea Lion sin restricciones para perforar desde marzo de 2027, aunque el arbitraje sigue abierto.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/27/el-gobierno-logro-aprobar-el-presupuesto-en-diputados-pero-tuvo-que-aumentar-los-fondos-para-las-universidades/",
+          "url": "https://www.infobae.com/politica/2026/11/28/el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Bullrich se anotó dos victorias y evita una definición sobre una nueva candidatura de Milei",
-          "resumen": "La reforma electoral consolidó a la senadora en la mesa política; respaldó la continuidad del oficialismo pero reivindicó su autonomía y negó un pedido de Karina Milei para bajarse en 2027.",
+          "titulo": "El Gobierno cuestionó el fallo del Tribunal del Mar aunque destacó el reconocimiento de la disputa de soberanía de Malvinas",
+          "resumen": "Milei advirtió que la decisión 'no es la última palabra' y pidió sancionar la próxima semana la Ley de Defensa de la Soberanía Nacional; el Reino Unido celebró el fallo.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/27/patricia-bullrich-se-anoto-dos-victorias-y-quiere-definir-un-nuevo-equilibrio-al-interior-de-la-mesa-politica/",
+          "url": "https://www.infobae.com/politica/2026/11/28/el-gobierno-cuestiono-el-fallo-del-tribunal-del-mar-aunque-destaco-el-reconocimiento-de-la-disputa-de-soberania-de-malvinas/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El Senado aprobó las leyes de Ludopatía I y II y el Registro de Alimentantes Morosos",
-          "resumen": "En una extensa sesión, la Cámara Alta endureció controles sobre apuestas digitales, avanzó con cambios electorales para 2027 y convirtió en ley medidas tributarias y penales.",
+          "titulo": "El Gobierno oficializó la convocatoria a sesiones extraordinarias: Presupuesto 2027 y reforma electoral en el temario",
+          "resumen": "El decreto firmado por Milei y Santilli incorporó 11 proyectos para tratar del 1 al 31 de diciembre, entre ellos biocombustibles y pliegos judiciales.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/27/ademas-de-las-leyes-de-ludopatia-i-y-ii-el-senado-aprobo-el-registro-de-alimentantes-morosos-y-otros-proyectos/",
+          "url": "https://www.infobae.com/politica/2026/11/28/el-gobierno-convoco-al-congreso-a-sesiones-extraordinarias-del-1-al-31-de-diciembre/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Santa Cruz sancionó su nuevo Código Electoral de cara a 2027",
-          "resumen": "La Legislatura aprobó la Boleta Única de Papel, la Ficha Limpia y un calendario unificado; el oficialismo votó en contra por el costo de las primarias obligatorias.",
+          "titulo": "Un amplio espectro opositor acercó posiciones y coincidió en armar un proyecto para ganarle a Milei en 2027",
+          "resumen": "En el encuentro 'Coordinar para ganar', organizado por Martín Lousteau en la Facultad de Ciencias Económicas de la UBA, primaron las coincidencias y el diálogo abierto.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/27/santa-cruz-sanciono-su-nuevo-codigo-electoral-y-cambian-las-reglas-de-cara-a-la-eleccion-de-2027/",
+          "url": "https://www.infobae.com/politica/2026/11/28/un-amplio-espectro-opositor-acerco-posiciones-y-coincidio-en-armar-un-proyecto-para-ganarle-a-milei-en-2027/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Massa anticipó en Córdoba que el peronismo sumará un capítulo sobre IA, empleo y producción",
-          "resumen": "En un foro en la UNC, el líder del Frente Renovador planteó aprovechar las nuevas tecnologías para mejorar la productividad y proteger el empleo, y recibió reclamos por el desfinanciamiento científico.",
+          "titulo": "Argentina y Paraguay vuelven a poner en agenda la construcción de dos represas sobre el río Paraná",
+          "resumen": "Los proyectos en Misiones y Corrientes podrían aportar más del 10% de la generación eléctrica anual bajo un esquema público-privado de USD 10.000 millones.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/27/en-cordoba-massa-anticipo-que-el-peronismo-incluira-un-capitulo-sobre-ia-empleo-y-produccion-en-su-propuesta-electoral/",
+          "url": "https://www.infobae.com/politica/2026/11/28/argentina-y-paraguay-vuelven-a-poner-en-agenda-la-construccion-de-dos-represas-sobre-el-rio-parana/",
           "fuentes_extra": []
         }
       ]
@@ -46,38 +46,38 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Para el mercado, el Gobierno salió a bajar la brecha cambiaria para no desalentar la oferta de dólares",
-          "resumen": "Analistas lo leen en el salto de volúmenes de los bonos más usados para operar las variantes financieras del tipo de cambio.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/el-gobierno-salio-a-bajar-la-brecha-cambiaria-para-evitar-que-desaliente-la-oferta-de-dolares-nid26112026/",
+          "titulo": "El salto del riesgo país cerró una canilla clave de dólares y el Gobierno apuesta a tres factores para comprar reservas",
+          "resumen": "El encarecimiento del financiamiento externo complica la acumulación de divisas; el Ejecutivo confía en exportaciones, cosecha y tasas para revertirlo.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/28/el-salto-del-riesgo-pais-cerro-una-canilla-clave-de-dolares-y-el-gobierno-apuesta-a-tres-factores-para-volver-a-comprar-reservas/",
           "fuentes_extra": []
         },
         {
-          "titulo": "China no se queda afuera del mayor proyecto de inversión privada de la historia argentina",
-          "resumen": "El desembolso, de unos US$7000 millones, suma a capitales chinos al proyecto de inversión más grande registrado en el país.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/china-no-se-queda-afuera-del-mayor-proyecto-de-inversion-privada-de-la-historia-argentina-nid26112026/",
+          "titulo": "El plan del Gobierno para pagar la deuda en enero tiene respuesta y un costo: las reservas del Banco Central",
+          "resumen": "El esquema para afrontar los vencimientos de enero se apoyaría en las reservas del BCRA, con el riesgo que eso implica para el colchón de divisas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/28/el-plan-del-gobierno-para-pagar-la-deuda-en-enero-tiene-respuesta-y-un-costo-las-reservas-del-banco-central/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La minería marcó un récord de exportaciones y ya deja un superávit de US$6580 millones",
-          "resumen": "El sector consolida su peso en las cuentas externas con ventas al exterior en máximos históricos.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/mineria-las-exportaciones-marcaron-un-record-y-el-sector-ya-deja-un-superavit-de-us6580-millones-nid26112026/",
+          "titulo": "Prepagas, alquileres y tarifas: uno por uno, todos los aumentos que llegan en diciembre",
+          "resumen": "Un repaso de las subas que impactarán en el bolsillo durante el último mes del año en servicios regulados y contratos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/28/prepagas-alquileres-y-tarifas-uno-por-uno-todos-los-aumentos-que-llegan-en-diciembre-e-impactaran-en-el-bolsillo/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Se iniciaron 232 procedimientos preventivos de crisis en empresas en 2026, la cifra más alta en una década",
-          "resumen": "El dato refleja la tensión financiera de las compañías en medio del ajuste y la caída de la actividad.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/se-iniciaron-232-procedimientos-preventivos-de-crisis-en-empresas-en-2026-la-cifra-mas-alta-en-una-nid26112026/",
+          "titulo": "Las acciones argentinas tuvieron una fuerte recuperación y el riesgo país cayó más de 100 puntos en una semana volátil",
+          "resumen": "Los activos locales rebotaron tras días de tensión, con un mercado que osciló al compás de la política cambiaria y la deuda.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/28/las-acciones-argentinas-tuvieron-una-fuerte-recuperacion-y-el-riesgo-pais-cayo-mas-de-100-puntos-en-una-semana-muy-volatil/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Las billeteras digitales se consolidan como medio de pago y la IA todavía genera reservas",
-          "resumen": "El avance de las billeteras acelera el reemplazo del efectivo, mientras la adopción de inteligencia artificial en el sector aún despierta cautela.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/negocios/las-billeteras-digitales-se-consolidan-y-la-ia-todavia-genera-reservas-nid27112026/",
+          "titulo": "El Banco Central retomó la compra de dólares y cortó una racha de cuatro ruedas sin sumar divisas",
+          "resumen": "La autoridad monetaria volvió a comprar en el mercado tras varias jornadas sin acumular reservas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/11/27/el-banco-central-retomo-la-compra-de-dolares-y-corto-una-racha-de-cuatro-ruedas-consecutivas-sin-sumar-divisas/",
           "fuentes_extra": []
         }
       ]
@@ -86,38 +86,38 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Francia entró en recesión técnica tras tres trimestres consecutivos de caída del PBI",
-          "resumen": "El INSEE revisó al alza la contracción y certificó dos trimestres negativos seguidos, dejando al gobierno de Macron sin margen para su meta de crecimiento anual.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/11/27/francia-entro-en-recesion-tecnica-tras-confirmarse-tres-trimestres-consecutivos-de-caida-del-pbi/",
+          "titulo": "Trump anunció su intención de pausar de forma permanente la inmigración desde 'países del tercer mundo'",
+          "resumen": "Además, Servicios de Ciudadanía de EEUU reexaminará a titulares de green card de 19 'países de preocupación', entre ellos Afganistán.",
+          "fuente": "Nhan Dan (World News in Brief)",
+          "url": "https://en.nhandan.vn/world-news-in-brief-november-28-post156027.html",
           "fuentes_extra": []
         },
         {
-          "titulo": "Taiwán prevé un crecimiento del PBI del 13,28% en 2026 impulsado por la inteligencia artificial",
-          "resumen": "La isla, hogar de TSMC y Foxconn, consolida su rol central en la cadena de semiconductores mientras sus exportaciones tecnológicas ya superan todo 2025.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/11/27/taiwan-preve-un-crecimiento-del-pbi-del-1328-en-2026-y-de-651-en-2027-por-la-inteligencia-artificial/",
+          "titulo": "Las delegaciones de Ucrania y EEUU seguirán negociando el plan de paz propuesto por Washington",
+          "resumen": "Andriy Yermak, jefe de la oficina presidencial ucraniana, confirmó que las conversaciones continuarán a fin de semana.",
+          "fuente": "Nhan Dan (World News in Brief)",
+          "url": "https://en.nhandan.vn/world-news-in-brief-november-28-post156027.html",
           "fuentes_extra": []
         },
         {
-          "titulo": "Sigue la purga de Putin: 11 años de cárcel para un exgobernador acusado de sobornos",
-          "resumen": "La condena a Maxim Egorov, exjefe de Tambov, se suma a una ola de procesos contra funcionarios y militares rusos desde el inicio de la guerra contra Ucrania.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/11/27/sigue-la-purga-de-putin-condenaron-a-11-anos-de-carcel-a-un-exgobernador-acusado-de-aceptar-sobornos/",
+          "titulo": "Francia, Reino Unido, Alemania e Italia condenaron el 'aumento masivo' de la violencia de colonos israelíes en Cisjordania",
+          "resumen": "Los cuatro países advirtieron que la escalada desestabiliza el territorio ocupado y socava los esfuerzos por restaurar la seguridad regional.",
+          "fuente": "Nhan Dan (World News in Brief)",
+          "url": "https://en.nhandan.vn/world-news-in-brief-november-28-post156027.html",
           "fuentes_extra": []
         },
         {
-          "titulo": "Combates entre hutíes y fuerzas sauditas: los rebeldes bombardearon una refinería y reportaron 11 muertos en Yemen",
-          "resumen": "La ofensiva saudita en Al-Turba se produjo tras el ataque de las milicias respaldadas por Irán a una planta de combustibles en Jazan.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/11/27/combates-entre-huties-y-fuerzas-sauditas-los-rebeldes-bombardearon-una-refineria-en-arabia-y-reportaron-11-muertos-en-yemen/",
+          "titulo": "La ONU condenó el golpe militar en Guinea-Bissau",
+          "resumen": "El secretario general Antonio Guterres se dijo profundamente preocupado y condenó el intento de violar el orden constitucional en el país de África occidental.",
+          "fuente": "Nhan Dan (World News in Brief)",
+          "url": "https://en.nhandan.vn/world-news-in-brief-november-28-post156027.html",
           "fuentes_extra": []
         },
         {
-          "titulo": "Taiwán denunció que China intensifica su actividad militar en el estrecho antes de las elecciones locales",
-          "resumen": "Cazas, bombarderos y drones sobrevolaron la zona de defensa aérea de Taipéi en lo que la isla calificó de presión política, junto a acusaciones de financiamiento de candidatos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/11/27/taiwan-denuncio-que-china-intensifica-su-actividad-militar-en-el-estrecho-antes-de-las-elecciones-locales-en-la-isla/",
+          "titulo": "Tres días a oscuras: Europa se prepara para 72 horas sin luz, agua ni internet",
+          "resumen": "Las autoridades francesas urgen a los hogares a prepararse ante ciberataques, fallas de infraestructura y clima extremo que exponen vulnerabilidades de seguridad.",
+          "fuente": "France 24",
+          "url": "https://www.france24.com/en/europe/20261128-three-days-dark-how-prepared-we-lights-go-out-france-cyber-attack-refrigerators-security",
           "fuentes_extra": []
         }
       ]
@@ -126,38 +126,38 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Anthropic salió a bolsa y su debut decepcionó: la acción cae por debajo del precio pre-IPO",
-          "resumen": "Tras un estreno que convirtió en multimillonarios a miles de empleados, el papel retrocede frente a sus primeros valores y deja en rojo a quienes invirtieron desde el estreno.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/empresas-y-economia/anthropic-salio-a-bolsa-subida-17-ha-conseguido-algo-insolito-aguarle-fiesta-a-todos-sus-rivales",
+          "titulo": "Meta lleva su asistente Muse AI directamente a los mensajes directos de Instagram",
+          "resumen": "El asistente de IA de Meta se integra ahora dentro de los DMs de Instagram, ampliando su presencia en la app.",
+          "fuente": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El jefe de IA de Meta duda de que podamos controlar una superinteligencia 1.000 veces más inteligente",
-          "resumen": "Las declaraciones reavivan el debate sobre la seguridad y el control de los sistemas avanzados dentro de la propia industria.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/jefe-ia-meta-duda-que-podamos-controlar-superinteligencia-1-000-veces-inteligente-hay-quien-llama-locura-mierda",
+          "titulo": "Google suma apps de 'inteligencia personal' a su buscador",
+          "resumen": "La compañía integra nuevas capacidades de IA personalizada en Google Search para conectar datos y servicios del usuario.",
+          "fuente": "Google (blog oficial)",
+          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Nvidia, demasiado grande como para caer: el riesgo de que todo el ecosistema de IA de EEUU dependa de una sola empresa",
-          "resumen": "El dominio de Nvidia concentra el futuro de la infraestructura de IA estadounidense en una única compañía, con implicancias incluso para la Casa Blanca.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/empresas-y-economia/nvidia-demasiado-grande-como-para-caer-riesgo-que-todo-ecosistema-ia-eeuu-dependa-sola-empresa",
+          "titulo": "Anthropic reaviva el debate sobre el control humano de la IA y el libre albedrío",
+          "resumen": "Un intercambio impulsado por la compañía reabre la discusión sobre cuánta autonomía debería tener la IA frente a la supervisión humana.",
+          "fuente": "Axios",
+          "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
           "fuentes_extra": []
         },
         {
-          "titulo": "China se hace hueco regalando sus modelos de IA: Z-ai lanza GLM-5, su primer modelo de pago",
-          "resumen": "Tras competir con modelos abiertos frente a OpenAI y Anthropic, la empresa china da el salto a un producto comercial de pago.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/china-se-hizo-hueco-regalando-sus-modelos-ia-para-competir-openai-anthropic-z-ai-lanza-glm-5-4-primero-pago",
+          "titulo": "EEUU emitió una regla para proteger los chips de IA avanzados del acceso remoto",
+          "resumen": "La normativa busca evitar que chips restringidos sean utilizados a distancia desde países sin autorización de exportación.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/us-issues-rule-protect-advanced-ai-chips-being-accessed-remotely-2026-11-16/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Un modelo de IA local causa furor: se llama Inkling 2 Mini y no es chino",
-          "resumen": "El modelo, pensado para correr en local, sorprende por su rendimiento y rompe con la tendencia de los lanzamientos abiertos provenientes de China.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/hay-modelo-ia-local-que-esta-causando-furor-se-llama-inkling-2-mini-tenemos-sorpresa-no-chino",
+          "titulo": "Etsy aclara sus términos sobre IA tras el malestar de los vendedores",
+          "resumen": "La plataforma salió a precisar su política de uso de inteligencia artificial luego de la reacción de parte de su comunidad de vendedores.",
+          "fuente": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
           "fuentes_extra": []
         }
       ]
@@ -166,46 +166,43 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Taiwán sufre la mayor fuga de capital extranjero de su historia, con la IA como gran sospechosa",
-          "resumen": "El auge inversor en inteligencia artificial redibuja los flujos financieros globales y golpea a la isla pese a su centralidad en los chips.",
+          "titulo": "Hackers vulneraron Cloud One, la plataforma de computación insignia de la Fuerza Aérea de EEUU",
+          "resumen": "La plataforma integra servicios de Microsoft, Amazon, Oracle y Alphabet y guarda sistemas críticos de logística, personal y municiones; se desconoce el alcance del ataque.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+          "fuentes_extra": [
+            "Xataka"
+          ]
+        },
+        {
+          "titulo": "Ciberataque a SAP, la mayor empresa de software de Europa: el verdadero peligro está en el código",
+          "resumen": "El incidente contra el gigante alemán expone riesgos en la cadena de software que van más allá del robo de datos.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/empresas-y-economia/taiwan-sufre-mayor-fuga-capital-extranjero-su-historia-ia-gran-sospechosa",
+          "url": "https://www.xataka.com/seguridad/ciberataque-a-sap-mayor-empresa-software-europa-verdadero-peligro-esta-codigo",
           "fuentes_extra": []
         },
         {
-          "titulo": "WhatsApp quiere sacar tajada de las apps que usamos en el extranjero vendiendo su propia eSIM",
-          "resumen": "La compañía prepara un servicio de conectividad propio para viajeros, sumando una nueva vía de ingresos a su plataforma.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/aplicaciones/whatsapp-apps-que-usamos-extranjero-ahora-quiere-sacar-tajada-ello-vendiendo-su-propia-esim",
-          "fuentes_extra": []
+          "titulo": "Logran ejecutar GTA VI en Macs con chips Apple Silicon",
+          "resumen": "Un grupo de desarrolladores adaptó la versión de Xbox Series usando Rosetta 2, CrossOver y D3DMetal, aunque por ahora corre a entre 0,5 y 6 fps.",
+          "fuente": "MacRumors",
+          "url": "https://www.macrumors.com/2026/11/27/gta-vi-on-apple-silicon-macs/",
+          "fuentes_extra": [
+            "Xataka"
+          ]
         },
         {
-          "titulo": "Renfe retira trenes de una concurrida línea de Cercanías de Madrid por un problema de infraestructura",
-          "resumen": "La medida afecta a una de las líneas más transitadas de la capital y reabre el debate sobre el estado de la red ferroviaria.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/movilidad/renfe-retira-trenes-linea-cercanias-concurrida-madrid-problema-infraestructura",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "No es país para centros de datos: el choque entre la expansión de la IA y los recursos locales",
-          "resumen": "El avance de los grandes centros de datos tensiona el uso de energía, agua y suelo, y abre una discusión política sobre dónde instalarlos.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/opinion/no-pais-para-centros-datos",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "GPTZero y Pangram se pelean por ser el mejor detector de textos hechos con IA: basta cambiar unas frases para engañarlos",
-          "resumen": "Una prueba muestra que los detectores de texto generado por IA siguen siendo fáciles de burlar con mínimas modificaciones.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/gptzero-pangram-se-pelean-ser-mejor-detector-textos-hechos-ia-he-probado-basta-cambiar-unas-frases-para-enganarlos",
+          "titulo": "Nvidia frenó también los envíos de chips de IA al Sudeste Asiático",
+          "resumen": "Tras detener las ventas a China, la compañía habría suspendido envíos a Malasia y Singapur en medio de los controles de exportación de EEUU.",
+          "fuente": "The Verge",
+          "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arrancamos el viernes con la política caldeada: el Gobierno logró aprobar el Presupuesto en Diputados, pero tuvo que ceder y aumentar los fondos para las universidades, el CONICET y los organismos de ciencia. En el Senado, Patricia Bullrich se anotó dos victorias con la reforma electoral y sigue esquivando el tema de una reelección de Milei, mientras la Cámara Alta aprobaba las leyes de ludopatía y el registro de deudores alimentarios. En la economía, el mercado interpreta que el Gobierno salió a bajar la brecha cambiaria para no espantar la oferta de dólares, la minería marcó un récord de exportaciones y China se sumó al mayor proyecto de inversión privada de la historia argentina, por unos siete mil millones de dólares. En el mundo, Francia entró en recesión técnica, Taiwán proyecta un crecimiento enorme gracias a la inteligencia artificial y denuncia más presión militar de China. Y en tecnología, Anthropic debutó en bolsa con un arranque flojo, crece el debate sobre si Nvidia es demasiado grande para caer, y hasta WhatsApp quiere venderte su propia eSIM. Un día cargado.",
-    "texto_en": "Good morning Charly. We kick off Friday with heated politics: the government managed to pass the Budget in the lower house, but had to give ground and boost funding for universities, CONICET and the science agencies. In the Senate, Patricia Bullrich scored two wins with the electoral reform while still dodging the question of a Milei re-election bid, as the chamber passed gambling-addiction laws and a registry of delinquent child-support payers. On the economy, markets read that the government moved to narrow the exchange-rate gap to keep dollars flowing, mining hit a record in exports, and China joined the largest private investment project in Argentine history, worth about seven billion dollars. Around the world, France slipped into a technical recession, Taiwan forecasts huge growth driven by artificial intelligence while denouncing more Chinese military pressure. And in tech, Anthropic had a weak stock-market debut, the debate grows over whether Nvidia is too big to fail, and even WhatsApp wants to sell you its own eSIM. A packed day.",
+    "texto_es": "Buenos días Charly. Arranca el sábado con la política marcada por Malvinas: el Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en las islas, y el Gobierno, aunque cuestionó el fallo, destacó que se reconoció la disputa de soberanía. En paralelo, Milei y Santilli convocaron a sesiones extraordinarias en diciembre con el Presupuesto 2027 y la reforma electoral en el temario. En economía, el salto del riesgo país volvió a complicar la llegada de dólares, aunque las acciones argentinas rebotaron fuerte en una semana muy volátil y el Banco Central retomó la compra de divisas. Ojo con diciembre: vienen aumentos en prepagas, alquileres y tarifas. En el mundo, Trump anunció que quiere pausar de forma permanente la inmigración desde lo que llamó países del tercer mundo, Ucrania y Estados Unidos siguen negociando el plan de paz, y la ONU condenó un golpe militar en Guinea-Bissau. En tecnología e inteligencia artificial, hackers vulneraron Cloud One, la plataforma estrella de la Fuerza Aérea estadounidense, hubo un ciberataque a SAP, y Meta metió su asistente Muse directamente en los mensajes de Instagram. Buen sábado.",
+    "texto_en": "Good morning Charly. Saturday opens with Argentine politics centered on the Malvinas: the Tribunal for the Law of the Sea rejected Argentina's request to halt oil drilling around the islands, and while the government criticized the ruling, it welcomed the recognition of the sovereignty dispute. Meanwhile, Milei and Santilli called December special sessions of Congress, with the 2027 budget and electoral reform on the agenda. On the economy, a jump in country risk again choked off dollar inflows, though Argentine stocks bounced back hard in a volatile week and the Central Bank resumed buying foreign currency. Watch out for December: price hikes are coming for private health plans, rents and utilities. Around the world, Trump said he intends to permanently pause immigration from what he called third world countries, Ukraine and the United States keep negotiating a peace plan, and the UN condemned a military coup in Guinea-Bissau. In tech and AI, hackers breached Cloud One, the US Air Force's flagship platform, there was a cyberattack on SAP, and Meta brought its Muse assistant straight into Instagram messages. Have a good Saturday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
