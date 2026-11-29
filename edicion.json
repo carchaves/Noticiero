@@ -1,43 +1,43 @@
 {
-  "fecha": "2026-11-28",
-  "fecha_larga": "Sábado 28 de noviembre de 2026",
+  "fecha": "2026-11-29",
+  "fecha_larga": "Domingo 29 de noviembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas",
-          "resumen": "Por 18 votos contra tres, el organismo dejó al consorcio de Sea Lion sin restricciones para perforar desde marzo de 2027, aunque el arbitraje sigue abierto.",
+          "titulo": "El armado de Kicillof busca un acuerdo para su candidatura presidencial y el kirchnerismo exige definiciones",
+          "resumen": "Cerca de CFK plantean discutir una estrategia electoral conjunta a nivel nacional y que Kicillof convoque a una mesa política.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/28/el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas/",
+          "url": "https://www.infobae.com/politica/2026/11/29/el-armado-de-kicillof-busca-un-acuerdo-para-su-candidatura-presidencial-y-el-kirchnerismo-exige-definiciones/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El Gobierno cuestionó el fallo del Tribunal del Mar aunque destacó el reconocimiento de la disputa de soberanía de Malvinas",
-          "resumen": "Milei advirtió que la decisión 'no es la última palabra' y pidió sancionar la próxima semana la Ley de Defensa de la Soberanía Nacional; el Reino Unido celebró el fallo.",
+          "titulo": "Las encuestas que preocupan al Gobierno: Bullrich se consolida y Villarruel mejora su imagen",
+          "resumen": "Un relevamiento muestra a Bullrich con el mejor diferencial de imagen y a la vicepresidenta en recuperación, en pleno debate por las PASO.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/28/el-gobierno-cuestiono-el-fallo-del-tribunal-del-mar-aunque-destaco-el-reconocimiento-de-la-disputa-de-soberania-de-malvinas/",
+          "url": "https://www.infobae.com/politica/2026/11/29/las-encuestas-que-preocupan-al-gobierno-bullrich-se-consolida-y-villarruel-mejora-su-imagen/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El Gobierno oficializó la convocatoria a sesiones extraordinarias: Presupuesto 2027 y reforma electoral en el temario",
-          "resumen": "El decreto firmado por Milei y Santilli incorporó 11 proyectos para tratar del 1 al 31 de diciembre, entre ellos biocombustibles y pliegos judiciales.",
+          "titulo": "Milei apela a China y al pragmatismo de caja chica para calmar al mercado",
+          "resumen": "El Presidente recurre al gigante asiático y a la cumbre del G20 en Miami mientras negocia condiciones para destrabar el swap.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/28/el-gobierno-convoco-al-congreso-a-sesiones-extraordinarias-del-1-al-31-de-diciembre/",
+          "url": "https://www.infobae.com/politica/2026/11/29/milei-aplica-el-manual-de-supervivencia-politica-china-y-el-pragmatismo-de-caja-chica/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Un amplio espectro opositor acercó posiciones y coincidió en armar un proyecto para ganarle a Milei en 2027",
-          "resumen": "En el encuentro 'Coordinar para ganar', organizado por Martín Lousteau en la Facultad de Ciencias Económicas de la UBA, primaron las coincidencias y el diálogo abierto.",
+          "titulo": "La Libertad Avanza suma tensión para definir el candidato a gobernador en Córdoba: el rol de Bullrich",
+          "resumen": "Bornoroni y De Loredo dicen liderar las encuestas para suceder a Llaryora, pero no acuerdan cómo resolver la disputa interna.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/28/un-amplio-espectro-opositor-acerco-posiciones-y-coincidio-en-armar-un-proyecto-para-ganarle-a-milei-en-2027/",
+          "url": "https://www.infobae.com/politica/2026/11/29/la-libertad-avanza-suma-tension-para-definir-el-candidato-a-gobernador-en-cordoba-el-rol-de-patricia-bullrich/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Argentina y Paraguay vuelven a poner en agenda la construcción de dos represas sobre el río Paraná",
-          "resumen": "Los proyectos en Misiones y Corrientes podrían aportar más del 10% de la generación eléctrica anual bajo un esquema público-privado de USD 10.000 millones.",
+          "titulo": "Obras sociales: llamado urgente del Gobierno y riesgo de colapso si no aparecen $50 mil millones",
+          "resumen": "Dirigentes sindicales advierten sobre un desfinanciamiento insostenible del sistema de salud y reclaman una mesa de diálogo.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/11/28/argentina-y-paraguay-vuelven-a-poner-en-agenda-la-construccion-de-dos-represas-sobre-el-rio-parana/",
+          "url": "https://www.infobae.com/politica/2026/11/29/obras-sociales-un-llamado-urgente-del-gobierno-para-negociar-y-el-colapso-del-sistema-si-no-aparecen-50-mil-millones-antes-de-fines-de-ano/",
           "fuentes_extra": []
         }
       ]
@@ -46,38 +46,31 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "El salto del riesgo país cerró una canilla clave de dólares y el Gobierno apuesta a tres factores para comprar reservas",
-          "resumen": "El encarecimiento del financiamiento externo complica la acumulación de divisas; el Ejecutivo confía en exportaciones, cosecha y tasas para revertirlo.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/28/el-salto-del-riesgo-pais-cerro-una-canilla-clave-de-dolares-y-el-gobierno-apuesta-a-tres-factores-para-volver-a-comprar-reservas/",
+          "titulo": "A cuánto abre el dólar el lunes 30 de noviembre",
+          "resumen": "Los últimos registros del dólar oficial y blue de cara al arranque de la semana.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-30-de-noviembre-nid28112026/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El plan del Gobierno para pagar la deuda en enero tiene respuesta y un costo: las reservas del Banco Central",
-          "resumen": "El esquema para afrontar los vencimientos de enero se apoyaría en las reservas del BCRA, con el riesgo que eso implica para el colchón de divisas.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/28/el-plan-del-gobierno-para-pagar-la-deuda-en-enero-tiene-respuesta-y-un-costo-las-reservas-del-banco-central/",
+          "titulo": "Bitcoin hoy: precio, cotización y variación del mercado al 29 de noviembre",
+          "resumen": "Cómo cotiza la principal criptomoneda y su variación frente al resto del mercado digital.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/IA/bitcoin-hoy-precio-cotizacion-y-variacion-del-mercado-al-29-de-noviembre-nid29112026/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Prepagas, alquileres y tarifas: uno por uno, todos los aumentos que llegan en diciembre",
-          "resumen": "Un repaso de las subas que impactarán en el bolsillo durante el último mes del año en servicios regulados y contratos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/28/prepagas-alquileres-y-tarifas-uno-por-uno-todos-los-aumentos-que-llegan-en-diciembre-e-impactaran-en-el-bolsillo/",
+          "titulo": "El limón argentino cierra el año con tres récords y un coletazo de la guerra en Medio Oriente",
+          "resumen": "El sector citrícola registra marcas históricas mientras el conflicto en Medio Oriente impacta en la logística y los precios.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/campo/el-limon-argentino-cierra-el-ano-con-tres-records-y-un-coletazo-de-la-guerra-en-medio-oriente-nid27112026/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Las acciones argentinas tuvieron una fuerte recuperación y el riesgo país cayó más de 100 puntos en una semana volátil",
-          "resumen": "Los activos locales rebotaron tras días de tensión, con un mercado que osciló al compás de la política cambiaria y la deuda.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/28/las-acciones-argentinas-tuvieron-una-fuerte-recuperacion-y-el-riesgo-pais-cayo-mas-de-100-puntos-en-una-semana-muy-volatil/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "El Banco Central retomó la compra de dólares y cortó una racha de cuatro ruedas sin sumar divisas",
-          "resumen": "La autoridad monetaria volvió a comprar en el mercado tras varias jornadas sin acumular reservas.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/11/27/el-banco-central-retomo-la-compra-de-dolares-y-corto-una-racha-de-cuatro-ruedas-consecutivas-sin-sumar-divisas/",
+          "titulo": "El Niño: del calor agobiante a las heladas, advierten sobre fenómenos extremos",
+          "resumen": "Especialistas alertan por eventos climáticos extremos que pueden golpear la campaña agrícola.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/campo/el-nino-del-calor-agobiante-a-las-heladas-advierten-sobre-fenomenos-extremos-nid28112026/",
           "fuentes_extra": []
         }
       ]
@@ -86,38 +79,33 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Trump anunció su intención de pausar de forma permanente la inmigración desde 'países del tercer mundo'",
-          "resumen": "Además, Servicios de Ciudadanía de EEUU reexaminará a titulares de green card de 19 'países de preocupación', entre ellos Afganistán.",
-          "fuente": "Nhan Dan (World News in Brief)",
-          "url": "https://en.nhandan.vn/world-news-in-brief-november-28-post156027.html",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Las delegaciones de Ucrania y EEUU seguirán negociando el plan de paz propuesto por Washington",
-          "resumen": "Andriy Yermak, jefe de la oficina presidencial ucraniana, confirmó que las conversaciones continuarán a fin de semana.",
-          "fuente": "Nhan Dan (World News in Brief)",
-          "url": "https://en.nhandan.vn/world-news-in-brief-november-28-post156027.html",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Francia, Reino Unido, Alemania e Italia condenaron el 'aumento masivo' de la violencia de colonos israelíes en Cisjordania",
-          "resumen": "Los cuatro países advirtieron que la escalada desestabiliza el territorio ocupado y socava los esfuerzos por restaurar la seguridad regional.",
-          "fuente": "Nhan Dan (World News in Brief)",
-          "url": "https://en.nhandan.vn/world-news-in-brief-november-28-post156027.html",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "La ONU condenó el golpe militar en Guinea-Bissau",
-          "resumen": "El secretario general Antonio Guterres se dijo profundamente preocupado y condenó el intento de violar el orden constitucional en el país de África occidental.",
-          "fuente": "Nhan Dan (World News in Brief)",
-          "url": "https://en.nhandan.vn/world-news-in-brief-november-28-post156027.html",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Tres días a oscuras: Europa se prepara para 72 horas sin luz, agua ni internet",
-          "resumen": "Las autoridades francesas urgen a los hogares a prepararse ante ciberataques, fallas de infraestructura y clima extremo que exponen vulnerabilidades de seguridad.",
+          "titulo": "Elecciones generales en España: Pedro Sánchez votó y llamó a movilizarse por el futuro del país",
+          "resumen": "España va a las urnas este 29 de noviembre; las encuestas dan ventaja al PP tras ocho años de gobierno socialista.",
           "fuente": "France 24",
-          "url": "https://www.france24.com/en/europe/20261128-three-days-dark-how-prepared-we-lights-go-out-france-cyber-attack-refrigerators-security",
+          "url": "https://www.france24.com/es/europa/20261127-espa%C3%B1a-y-los-deseos-e-inquietudes-de-los-migrantes-de-cara-a-las-elecciones-del-29-de-noviembre",
+          "fuentes_extra": [
+            "Infobae"
+          ]
+        },
+        {
+          "titulo": "Diez años del acuerdo de paz en Colombia: la guerra que terminó y las promesas a medias",
+          "resumen": "A una década del pacto con las FARC, víctimas y expertos coinciden en avances cumplidos solo parcialmente.",
+          "fuente": "France 24",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261122-diez-a%C3%B1os-del-acuerdo-de-paz-en-colombia-la-guerra-que-termin%C3%B3-y-las-promesas-que-quedaron-a-medias",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Venezuela: voluntarios se resisten a dejar de buscar entre los escombros del doblete sísmico",
+          "resumen": "Cinco meses después del sismo en La Guaira, decenas de familias siguen buscando a sus seres queridos.",
+          "fuente": "France 24",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261124-hasta-que-el-%C3%BAltimo-salga-voluntarios-en-venezuela-se-resisten-a-dejar-de-buscar-entre-los-escombros",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "La guerra en Irán y la sutil ruptura republicana con Trump tras el fiasco en las midterms",
+          "resumen": "Trump sostiene que la guerra en Irán valió la pena, pero figuras republicanas buscan tomar distancia del presidente.",
+          "fuente": "France 24",
+          "url": "https://www.france24.com/es/medio-oriente/20261105-vali%C3%B3-la-pena-la-guerra-en-ir%C3%A1n-y-la-sutil-ruptura-republicana-con-trump-tras-el-fiasco-en-las-midterms",
           "fuentes_extra": []
         }
       ]
@@ -126,38 +114,24 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Meta lleva su asistente Muse AI directamente a los mensajes directos de Instagram",
-          "resumen": "El asistente de IA de Meta se integra ahora dentro de los DMs de Instagram, ampliando su presencia en la app.",
-          "fuente": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+          "titulo": "Estos PC incluyen ChatGPT preinstalado y OpenAI ofrece USD 100 por puesto a las empresas que los usen",
+          "resumen": "OpenAI avanza en la distribución de ChatGPT en equipos nuevos con incentivos directos para su adopción corporativa.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/28/estos-pc-incluyen-chatgpt-preinstalado-y-openai-ofrece-usd-100-por-puesto-a-las-empresas-que-los-usen/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Google suma apps de 'inteligencia personal' a su buscador",
-          "resumen": "La compañía integra nuevas capacidades de IA personalizada en Google Search para conectar datos y servicios del usuario.",
-          "fuente": "Google (blog oficial)",
-          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+          "titulo": "Anuncios de medicamentos pueden influir en los consejos médicos de la IA, revela estudio",
+          "resumen": "Un estudio encuentra que la publicidad farmacéutica podría sesgar las recomendaciones de salud generadas por IA.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/29/anuncios-de-medicamentos-pueden-influir-en-los-consejos-medicos-de-la-ia-revela-estudio/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Anthropic reaviva el debate sobre el control humano de la IA y el libre albedrío",
-          "resumen": "Un intercambio impulsado por la compañía reabre la discusión sobre cuánta autonomía debería tener la IA frente a la supervisión humana.",
-          "fuente": "Axios",
-          "url": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "EEUU emitió una regla para proteger los chips de IA avanzados del acceso remoto",
-          "resumen": "La normativa busca evitar que chips restringidos sean utilizados a distancia desde países sin autorización de exportación.",
-          "fuente": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/us-issues-rule-protect-advanced-ai-chips-being-accessed-remotely-2026-11-16/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Etsy aclara sus términos sobre IA tras el malestar de los vendedores",
-          "resumen": "La plataforma salió a precisar su política de uso de inteligencia artificial luego de la reacción de parte de su comunidad de vendedores.",
-          "fuente": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
+          "titulo": "Un sistema del MIT reprograma botones y perillas con IA para editar fotos, mezclar música y animar personajes",
+          "resumen": "Investigadores del MIT usan inteligencia artificial para convertir controles físicos en herramientas creativas versátiles.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/28/un-sistema-del-mit-reprograma-botones-y-perillas-para-editar-fotos-mezclar-musica-y-animar-personajes/",
           "fuentes_extra": []
         }
       ]
@@ -166,43 +140,39 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Hackers vulneraron Cloud One, la plataforma de computación insignia de la Fuerza Aérea de EEUU",
-          "resumen": "La plataforma integra servicios de Microsoft, Amazon, Oracle y Alphabet y guarda sistemas críticos de logística, personal y municiones; se desconoce el alcance del ataque.",
-          "fuente": "Reuters",
-          "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
-          "fuentes_extra": [
-            "Xataka"
-          ]
-        },
-        {
-          "titulo": "Ciberataque a SAP, la mayor empresa de software de Europa: el verdadero peligro está en el código",
-          "resumen": "El incidente contra el gigante alemán expone riesgos en la cadena de software que van más allá del robo de datos.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/seguridad/ciberataque-a-sap-mayor-empresa-software-europa-verdadero-peligro-esta-codigo",
+          "titulo": "ASUS advierte que las computadoras básicas podrían pasar a tener 8 GB de RAM",
+          "resumen": "El fabricante anticipa cambios en las configuraciones de gama de entrada ante la presión de costos de memoria.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/29/asus-advierte-que-las-computadoras-basicas-podrian-pasar-a-tener-8-gb-de-ram/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Logran ejecutar GTA VI en Macs con chips Apple Silicon",
-          "resumen": "Un grupo de desarrolladores adaptó la versión de Xbox Series usando Rosetta 2, CrossOver y D3DMetal, aunque por ahora corre a entre 0,5 y 6 fps.",
-          "fuente": "MacRumors",
-          "url": "https://www.macrumors.com/2026/11/27/gta-vi-on-apple-silicon-macs/",
-          "fuentes_extra": [
-            "Xataka"
-          ]
+          "titulo": "Hackers toman servidores de Plex y usan las computadoras de usuarios para minar criptomonedas",
+          "resumen": "Un ataque a servidores de Plex secuestra recursos de los equipos de usuarios para minería de cripto.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/28/hackers-toman-servidores-de-plex-y-usan-las-computadoras-de-usuarios-para-minar-criptomonedas/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Nvidia frenó también los envíos de chips de IA al Sudeste Asiático",
-          "resumen": "Tras detener las ventas a China, la compañía habría suspendido envíos a Malasia y Singapur en medio de los controles de exportación de EEUU.",
-          "fuente": "The Verge",
-          "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
+          "titulo": "Google Maps prepara una novedad para Android Auto muy esperada para motos",
+          "resumen": "Google trabaja en una función de Android Auto pensada especialmente para motociclistas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/29/google-maps-prepara-una-novedad-para-android-auto-muy-esperada-para-motos/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Cómo el padre de PlayStation ayudó a crear Xbox",
+          "resumen": "La historia poco conocida del vínculo entre el creador de PlayStation y el nacimiento de la consola de Microsoft.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/11/28/como-el-padre-de-playstation-ayudo-a-crear-xbox/",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el sábado con la política marcada por Malvinas: el Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en las islas, y el Gobierno, aunque cuestionó el fallo, destacó que se reconoció la disputa de soberanía. En paralelo, Milei y Santilli convocaron a sesiones extraordinarias en diciembre con el Presupuesto 2027 y la reforma electoral en el temario. En economía, el salto del riesgo país volvió a complicar la llegada de dólares, aunque las acciones argentinas rebotaron fuerte en una semana muy volátil y el Banco Central retomó la compra de divisas. Ojo con diciembre: vienen aumentos en prepagas, alquileres y tarifas. En el mundo, Trump anunció que quiere pausar de forma permanente la inmigración desde lo que llamó países del tercer mundo, Ucrania y Estados Unidos siguen negociando el plan de paz, y la ONU condenó un golpe militar en Guinea-Bissau. En tecnología e inteligencia artificial, hackers vulneraron Cloud One, la plataforma estrella de la Fuerza Aérea estadounidense, hubo un ciberataque a SAP, y Meta metió su asistente Muse directamente en los mensajes de Instagram. Buen sábado.",
-    "texto_en": "Good morning Charly. Saturday opens with Argentine politics centered on the Malvinas: the Tribunal for the Law of the Sea rejected Argentina's request to halt oil drilling around the islands, and while the government criticized the ruling, it welcomed the recognition of the sovereignty dispute. Meanwhile, Milei and Santilli called December special sessions of Congress, with the 2027 budget and electoral reform on the agenda. On the economy, a jump in country risk again choked off dollar inflows, though Argentine stocks bounced back hard in a volatile week and the Central Bank resumed buying foreign currency. Watch out for December: price hikes are coming for private health plans, rents and utilities. Around the world, Trump said he intends to permanently pause immigration from what he called third world countries, Ukraine and the United States keep negotiating a peace plan, and the UN condemned a military coup in Guinea-Bissau. In tech and AI, hackers breached Cloud One, the US Air Force's flagship platform, there was a cyberattack on SAP, and Meta brought its Muse assistant straight into Instagram messages. Have a good Saturday.",
+    "texto_es": "Buenos días Charly. Arrancamos el domingo con la política argentina a pleno: el armado de Kicillof busca acuerdo para su candidatura presidencial mientras el kirchnerismo exige definiciones, y nuevas encuestas preocupan al Gobierno porque Bullrich se consolida y Villarruel mejora su imagen, justo cuando las PASO están por caer. Milei, en modo supervivencia, apela a China y a la cumbre del G20 en Miami para calmar al mercado. En economía, todos miran a cuánto abre el dólar el lunes, el campo celebra tres récords del limón y advierten por fenómenos climáticos extremos de El Niño. En el plano internacional, España vota hoy sus elecciones generales con Sánchez llamando a movilizarse, se cumplen diez años del acuerdo de paz en Colombia, y la guerra en Irán sigue tensionando al Partido Republicano con Trump. Y en tecnología e inteligencia artificial, OpenAI mete ChatGPT preinstalado en PCs pagando a las empresas que lo usen, un estudio alerta que la publicidad de medicamentos puede sesgar los consejos médicos de la IA, y atacaron servidores de Plex para minar cripto con las computadoras de los usuarios. Buen domingo.",
+    "texto_en": "Good morning Charly. We start Sunday with Argentine politics in full swing: Kicillof's camp is seeking a deal for his presidential bid while Kirchnerism demands definitions, and fresh polls worry the government as Bullrich consolidates and Villarruel improves her image, right as the primaries look set to be scrapped. Milei, in survival mode, is turning to China and the G20 summit in Miami to calm the markets. In the economy, everyone is watching where the dollar opens on Monday, the farm sector celebrates three records for lemons, and experts warn of extreme weather from El Niño. Internationally, Spain votes today in its general election with Sánchez urging people to mobilize, Colombia marks ten years of its peace deal, and the war in Iran keeps straining the Republican Party's relationship with Trump. In tech and AI, OpenAI is pre-installing ChatGPT on PCs and paying companies to use it, a study warns drug advertising can bias AI medical advice, and hackers hijacked Plex servers to mine crypto using users' computers. Have a great Sunday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
