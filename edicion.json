@@ -1,43 +1,43 @@
 {
-  "fecha": "2026-12-02",
-  "fecha_larga": "Miércoles 2 de diciembre de 2026",
+  "fecha": "2026-12-03",
+  "fecha_larga": "Jueves 3 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "El Gobierno dictaminó la reforma política en Diputados y espera una votación holgada para suspender las PASO",
-          "resumen": "El oficialismo sumó en comisión al PRO, la UCR y Provincias Unidas; el proyecto, ya aprobado en el Senado, se trataría el 16 de diciembre.",
+          "titulo": "El Senado debate en comisiones el Presupuesto 2027 y el acuerdo comercial entre Argentina y Estados Unidos",
+          "resumen": "El oficialismo busca avanzar con dictamen del Presupuesto mientras el acuerdo con EE.UU. tiene menos chances de despacharse por su complejidad.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/02/el-gobierno-dictamino-la-reforma-politica-en-diputados-y-espera-una-votacion-holgada-para-suspender-las-paso/",
+          "url": "https://www.infobae.com/politica/2026/12/03/el-senado-debate-en-comisiones-el-presupuesto-2027-y-el-acuerdo-comercial-entre-argentina-y-estados-unidos/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Entre Ríos sancionó la ley de ficha limpia: \"Es un día histórico\", afirmó el gobernador Frigerio",
+          "titulo": "Tras la foto, Karina Milei intensifica el diálogo con Macri y trata de acordar las fórmulas en CABA y PBA",
+          "resumen": "Crecen las versiones de acuerdos electorales entre LLA y el PRO en los dos distritos clave de cara a 2027.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/03/tras-la-foto-karina-milei-intensifica-el-dialogo-con-macri-y-trata-de-acordar-las-formulas-en-caba-y-pba/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El Gobierno pidió a las universidades garantizar exámenes finales durante el paro docente",
+          "resumen": "Capital Humano reclamó planes de contingencia y alternativas de evaluación para que la protesta gremial no altere las mesas de finales.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/03/el-gobierno-pidio-a-las-universidades-garantizar-examenes-finales-durante-el-paro-docente/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo",
+          "resumen": "Será el 10 de diciembre; la dirigencia opositora buscará un mensaje de convivencia y habrá presencia de la UCR.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/03/un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Entre Ríos sancionó la ley de ficha limpia: \"Es un día histórico\", afirmó el gobernador Rogelio Frigerio",
           "resumen": "La norma impedirá que personas con condenas confirmadas en segunda instancia accedan o permanezcan en funciones estatales.",
           "fuente": "Infobae",
           "url": "https://www.infobae.com/politica/2026/12/02/entre-rios-sanciono-la-ley-de-ficha-limpia-es-un-dia-historico-afirmo-el-gobernador-rogelio-frigerio/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Jorge Macri incluyó en el Presupuesto porteño pedidos de LLA y dio otra muestra de unidad pensando en 2027",
-          "resumen": "La Legislatura debatirá el jueves el proyecto, tras incorporar cambios tributarios reclamados por el bloque libertario.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/02/jorge-macri-incluyo-en-el-presupuesto-pedidos-de-lla-y-dio-otra-muestra-de-unidad-pensando-en-2027/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "La ley de ludopatía en la provincia de Buenos Aires abre otra disputa entre Kicillof y La Cámpora",
-          "resumen": "El Senado bonaerense debatirá el jueves una norma para regular las apuestas online, que podría mover 1,2 billones de pesos anuales.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/02/la-ley-de-ludopatia-en-la-provincia-de-buenos-aires-abre-otra-disputa-entre-kicillof-y-la-campora/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Con presión de Córdoba y Santa Fe, avanza en Diputados la reforma del régimen de biocombustibles",
-          "resumen": "El proyecto aumenta los cortes obligatorios de bioetanol y biodiesel; era un reclamo de Llaryora y Pullaro ligado al apoyo al Presupuesto 2027.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/02/con-fuerte-presion-de-cordoba-y-santa-fe-avanza-en-diputados-la-reforma-del-regimen-de-biocombustibles/",
           "fuentes_extra": []
         }
       ]
@@ -46,29 +46,36 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Milei inauguró la segunda ronda del RIGI: \"Dudo que los argentinos quieran volver a ese pasado decadente\"",
-          "resumen": "El Presidente defendió el régimen de incentivos a las grandes inversiones durante el acto de lanzamiento.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/milei-en-la-inauguracion-de-la-segunda-ronda-del-rigi-acorde-a-nuestra-administracion-no-voy-a-nid02122026/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Mercado Pago funcionará como banco digital en la Argentina",
-          "resumen": "La fintech de Mercado Libre avanza para operar como entidad bancaria en el país.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/mercado-libre-sera-banco-en-la-argentina-nid01122026/",
-          "fuentes_extra": []
-        },
-        {
           "titulo": "\"La economía no se desaceleró, cayó\": el diagnóstico de un economista sobre la actividad y el riesgo país",
-          "resumen": "Martín Polo analizó el impacto de los controles cambiarios sobre los bonos y advirtió por el estancamiento de la actividad.",
+          "resumen": "Martín Polo analizó el impacto de los controles cambiarios sobre los bonos y advirtió sobre el estancamiento de la actividad.",
           "fuente": "Infobae",
           "url": "https://www.infobae.com/economia/2026/12/02/la-economia-no-se-desacelero-cayo-el-diagnostico-de-un-economista-sobre-la-actividad-y-el-riesgo-pais/",
           "fuentes_extra": []
         },
         {
+          "titulo": "El Gobierno ya jugó casi todas sus cartas, pero no logra calmar la ansiedad electoral de los mercados",
+          "resumen": "Los mercados siguen sin creer que la Argentina hará frente a sus deudas el año próximo y dudan de las chances de reelección de Milei.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/03/el-gobierno-ya-jugo-casi-todas-sus-cartas-pero-no-logra-calmar-la-ansiedad-electoral-de-los-mercados/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Milei, en la inauguración de la segunda ronda del RIGI: \"Dudo que los argentinos quieran volver a ese pasado decadente\"",
+          "resumen": "El Presidente defendió el régimen de incentivo a las grandes inversiones en el lanzamiento de su segunda ronda.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/milei-en-la-inauguracion-de-la-segunda-ronda-del-rigi-acorde-a-nuestra-administracion-no-voy-a-nid02122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Belgrano Cargas: aparece una cláusula sorpresa para avanzar en una de las grandes licitaciones de Milei",
+          "resumen": "A 20 días de la licitación, el Tesoro ofreció su billetera para destrabar uno de los procesos estratégicos del Gobierno.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/belgrano-cargas-a-20-dias-de-la-licitacion-el-tesoro-ofrecio-una-su-billetera-para-hacer-mas-nid01122026/",
+          "fuentes_extra": []
+        },
+        {
           "titulo": "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento y cuándo se paga el aguinaldo",
-          "resumen": "Detalle de las escalas salariales actualizadas y el calendario del medio aguinaldo para el personal de casas particulares.",
+          "resumen": "Los nuevos valores por hora y mensuales para el personal de casas particulares y el cronograma del medio aguinaldo.",
           "fuente": "La Nación",
           "url": "https://www.lanacion.com.ar/economia/servicio-domestico-en-diciembre-2026-cuanto-cobran-quienes-reciben-el-aumento-y-cuando-se-paga-el-nid01122026/",
           "fuentes_extra": []
@@ -79,38 +86,38 @@
       "nombre": "Internacional",
       "articulos": [
         {
+          "titulo": "Estonia, el país que cerró una frontera clave entre Rusia y la UE y quedó al borde de una \"guerra abierta\" con Moscú",
+          "resumen": "El embajador estonio en la Argentina advirtió que \"Rusia busca sembrar el caos\" y anticipó que su país va a responder.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/lembit-uibo-embajador-de-estonia-en-la-argentina-rusia-busca-sembrar-el-caos-en-los-paises-nid03122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Venezuela, hoy: la esperanza de un pueblo en libertad condicional",
+          "resumen": "Crónica desde Caracas sobre el clima social y político en medio de la incertidumbre del país.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/la-esperanza-de-un-pueblo-en-libertad-condicional-nid03122026/",
+          "fuentes_extra": []
+        },
+        {
           "titulo": "Murió Warren Buffett: el futuro de su fortuna, su plan de sucesión y su mensaje días antes de morir",
-          "resumen": "Falleció el legendario inversor; se conocen los detalles de su sucesión al frente de Berkshire Hathaway y el destino de su fortuna.",
+          "resumen": "El legendario inversor falleció y dejó definido el destino de su patrimonio y la conducción de Berkshire Hathaway.",
           "fuente": "La Nación",
           "url": "https://www.lanacion.com.ar/el-mundo/murio-warren-buffett-el-futuro-de-su-fortuna-su-plan-de-sucesion-y-su-mensaje-dias-antes-de-morir-nid02122026/",
           "fuentes_extra": []
         },
         {
           "titulo": "La audaz propuesta de Polonia que divide a la OTAN y que EE.UU. defendió en plena escalada de la guerra",
-          "resumen": "Tras un ataque en pleno Kiev, una iniciativa polaca genera tensiones dentro de la alianza atlántica.",
+          "resumen": "Tras un ataque en pleno Kiev, Varsovia impulsa una iniciativa que genera tensiones dentro de la alianza atlántica.",
           "fuente": "La Nación",
           "url": "https://www.lanacion.com.ar/el-mundo/la-audaz-propuesta-de-polonia-que-divide-a-la-otan-y-que-eeuu-defendio-en-plena-escalada-de-la-nid02122026/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La oposición israelí se acerca a los votos que necesita para gobernar sin Netanyahu, pero aún negocia",
-          "resumen": "El bloque opositor trabaja contra reloj para reunir la mayoría que le permita formar gobierno.",
+          "titulo": "La UE aumenta la presión sobre la \"flota fantasma\" rusa: por primera vez abordó un petrolero en el Océano Índico",
+          "resumen": "Operativo inédito contra la red de buques con la que Rusia esquiva las sanciones al petróleo.",
           "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/la-oposicion-israeli-se-acerca-a-los-votos-que-necesita-para-gobernar-sin-netanyahu-pero-aun-negocia-nid02122026/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Una radio sufrió un ataque con explosivos en medio de una nueva escalada de violencia en Colombia",
-          "resumen": "Las imágenes del atentado reflejan el recrudecimiento de la violencia en el país.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/una-radio-sufrio-un-ataque-con-explosivos-en-medio-de-una-nueva-escalada-de-violencia-en-colombia-nid02122026/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Tras la derrota, se complica el frente judicial de Pedro Sánchez: piden investigarlo por un escándalo de su partido",
-          "resumen": "Una denuncia apunta a una presunta \"organización criminal\" dentro del entorno del presidente español.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/tras-la-derrota-se-complica-el-frente-judicial-de-pedro-sanchez-piden-investigarlo-por-un-escandalo-nid02122026/",
+          "url": "https://www.lanacion.com.ar/el-mundo/la-ue-aumenta-la-presion-sobre-la-flota-fantasma-rusa-por-primera-vez-abordo-un-petrolero-en-el-nid02122026/",
           "fuentes_extra": []
         }
       ]
@@ -119,40 +126,38 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Gemini 4 Carbon de Google resolvió la conjetura de cobertura de Hadwiger, un problema matemático de 70 años",
-          "resumen": "El avance combinó el trabajo de matemáticos humanos y la IA de Google sobre un problema abierto durante décadas.",
+          "titulo": "Meta negocia alquilar chips de IA de Google por decenas de miles de millones de dólares",
+          "resumen": "Las dos tecnológicas negocian un acuerdo de cómputo de enorme escala para entrenar y servir modelos de IA.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/03/meta-negocia-alquilar-chips-de-ia-de-google-por-decenas-de-miles-de-millones-de-dolares/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Claude ya está disponible en Apple Watch: usa la IA por voz desde la muñeca",
+          "resumen": "El asistente de Anthropic llega al reloj de Apple y permite consultas por voz sin sacar el teléfono.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/03/claude-ya-esta-disponible-en-apple-watch-usa-la-ia-por-voz-desde-la-muneca/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "ChatGPT Plus sumó un asistente de IA que vigila facturas y precios y compra con aprobación del usuario",
+          "resumen": "La nueva función monitorea gastos y ofertas y puede realizar compras previa confirmación del usuario.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/03/chatgpt-plus-sumo-un-asistente-de-ia-que-vigila-facturas-y-precios-y-compra-con-aprobacion-del-usuario/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Gemini 4 Carbon de Google resolvió un problema matemático de 70 años: trabajaron humanos y la IA",
+          "resumen": "El modelo ayudó a resolver la conjetura de cobertura de Hadwiger en colaboración con matemáticos.",
           "fuente": "Infobae",
           "url": "https://www.infobae.com/tecno/2026/12/02/gemini-4-carbon-de-google-resuelve-la-conjetura-de-cobertura-de-hadwiger-un-problema-matematico-de-70-anos/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Google lanza Gemini 4 Live y Live Translate: responden en 0,39 segundos y traducen en 70 idiomas",
-          "resumen": "Las nuevas funciones apuntan a conversaciones y traducción en tiempo real con latencias mínimas.",
+          "titulo": "Amazon invierte USD 100 millones en IA y robótica para mejorar la refrigeración de centros de datos",
+          "resumen": "La compañía apuesta a enfriar sus data centers, uno de los grandes cuellos de botella del boom de la IA.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/02/google-lanza-gemini-4-live-y-live-translate-responden-en-039-segundos-y-traducen-en-70-idiomas/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Jensen Huang apareció de sorpresa en Nvidia GTC y presentó las novedades de la compañía",
-          "resumen": "El CEO de Nvidia reapareció en el evento con anuncios para empresas e industrias, incluida la familia de modelos abiertos Nemotron.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/02/jensen-huang-aparecio-de-sorpresa-en-nvidia-gtc-el-video-con-sus-invitados/",
-          "fuentes_extra": [
-            "Xataka"
-          ]
-        },
-        {
-          "titulo": "Los Dots de ChatGPT llegan a Europa: los usuarios Plus y Pro ya tienen acceso a su agente",
-          "resumen": "OpenAI extiende a Europa su agente capaz de ejecutar tareas de forma autónoma para suscriptores Plus y Pro.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Anthropic no logró comprar datos biotech, así que optó por sentarse a trabajar junto a quienes los tienen",
-          "resumen": "Ante la dificultad de adquirir datos biotecnológicos, la empresa cambió de estrategia hacia la colaboración directa.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/anthropic-no-ha-conseguido-comprar-datos-biotech-asi-que-ha-escogido-otra-via-sentarse-a-su-lado-trabajan",
+          "url": "https://www.infobae.com/tecno/2026/12/03/amazon-invierte-usd-100-millones-en-ia-y-robotica-para-mejorar-la-refrigeracion-de-centros-de-datos/",
           "fuentes_extra": []
         }
       ]
@@ -161,46 +166,46 @@
       "nombre": "Tecnología",
       "articulos": [
         {
+          "titulo": "Apple incorpora una verificación de edad con selfie al iPhone para proteger a usuarios menores",
+          "resumen": "El sistema estima la edad a partir de una selfie para restringir contenidos y funciones a los más chicos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/03/apple-incorpora-una-verificacion-de-edad-con-selfie-al-iphone-para-proteger-a-usuarios-menores/",
+          "fuentes_extra": []
+        },
+        {
           "titulo": "Foxconn, que fabrica productos de Apple, confirmó un ciberataque y los hackers exigen USD 15 millones",
-          "resumen": "El grupo de extorsión WhiteArmor pide 15 millones de dólares en bitcoins para no difundir la información sustraída.",
+          "resumen": "El mayor ensamblador de electrónica del mundo reconoció la intrusión y enfrenta una extorsión millonaria.",
           "fuente": "Infobae",
           "url": "https://www.infobae.com/tecno/2026/12/03/foxconn-que-fabrica-productos-de-apple-confirmo-un-ciberataque-y-los-hackers-exigen-usd-15-millones/",
           "fuentes_extra": []
         },
         {
+          "titulo": "Google Meet estrena un distintivo unificado para saber cuándo se graba una llamada",
+          "resumen": "Una insignia con la etiqueta \"Capturando\" avisará en pantalla cuando la reunión esté siendo grabada.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/03/google-meet-estrena-un-distintivo-unificado-para-saber-cuando-se-graba-una-llamada/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Los empleados de Rockstar rechazaron sindicalizarse por temor a perder los bonos de GTA 6",
+          "resumen": "El estudio evitó la sindicalización en medio de la presión por el lanzamiento del esperado videojuego.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/03/los-empleados-de-rockstar-rechazaron-sindicalizarse-por-temor-a-perder-los-bonos-de-gta-6/",
+          "fuentes_extra": []
+        },
+        {
           "titulo": "Tesla lanzará viajes públicos en Miami con Cybercab, su taxi sin volante ni pedales",
-          "resumen": "La compañía comenzará a ofrecer trayectos abiertos al público con su robotaxi en la ciudad de Florida.",
+          "resumen": "La automotriz expande su servicio de robotaxis con el vehículo autónomo diseñado sin controles manuales.",
           "fuente": "Infobae",
           "url": "https://www.infobae.com/tecno/2026/12/02/tesla-lanzara-viajes-publicos-en-miami-con-cybercab-su-taxi-sin-volante-ni-pedales/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Qué es Mastercard Accept y cómo funcionará para cobrar con el celular sin datáfono en América Latina",
-          "resumen": "La solución permitirá a comercios aceptar pagos directamente desde el teléfono, sin terminal física.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/como-cobrar-con-el-celular-sin-datafono-que-es-mastercard-accept-y-como-funcionara-en-america-latina/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Dan Clancy deja su puesto como CEO de Twitch tras casi cuatro años al frente",
-          "resumen": "La plataforma de streaming queda sin un sucesor confirmado tras la salida de su director ejecutivo.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/02/dan-clancy-deja-su-puesto-como-ceo-de-twitch-tras-casi-cuatro-anos-al-frente-no-hay-sucesor-confirmado/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Apple enfrentaría escasez de pantallas de repuesto para reparar el iPhone Duo",
-          "resumen": "Un faltante de componentes complicaría las reparaciones del nuevo plegable de Apple.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/apple-enfrentaria-escasez-de-pantallas-de-repuesto-para-reparar-el-iphone-duo/",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el miércoles con mucha rosca política: el Gobierno ya dictaminó la reforma política en Diputados y confía en reunir los votos para suspender las PASO, mientras Entre Ríos sancionó su ley de ficha limpia. En economía, Milei inauguró la segunda ronda del RIGI y defendió su rumbo, se confirmó que Mercado Pago va a funcionar como banco digital en la Argentina, y un economista advirtió que la actividad no se desaceleró sino que directamente cayó. En el plano internacional, la gran noticia es la muerte de Warren Buffett, el legendario inversor; además, una propuesta de Polonia divide a la OTAN en plena escalada de la guerra en Ucrania, y en Israel la oposición se acerca a los votos para gobernar sin Netanyahu. En inteligencia artificial, Google sorprendió: su modelo Gemini 4 Carbon resolvió un problema matemático que llevaba setenta años abierto, y lanzó Gemini 4 Live con traducción en tiempo real a setenta idiomas. Y en tecnología, Foxconn confirmó un ciberataque con un pedido de rescate de quince millones de dólares, y Tesla pondrá a rodar sus robotaxis Cybercab para el público en Miami. Que tengas un buen día.",
-    "texto_en": "Good morning Charly. Wednesday kicks off with plenty of political maneuvering: the government has advanced its political reform in the lower house and is confident it can gather the votes to suspend the PASO primaries, while the province of Entre Rios passed its clean-record law. On the economy, President Milei launched the second round of the RIGI investment regime and defended his course, Mercado Pago was confirmed to start operating as a digital bank in Argentina, and one economist warned that activity didn't just slow down, it fell. Internationally, the big story is the death of legendary investor Warren Buffett; meanwhile a proposal from Poland is dividing NATO amid the escalating war in Ukraine, and in Israel the opposition is closing in on the votes to govern without Netanyahu. In artificial intelligence, Google made a splash: its Gemini 4 Carbon model solved a mathematical problem that had been open for seventy years, and it launched Gemini 4 Live with real-time translation in seventy languages. And in tech, Foxconn confirmed a cyberattack with a fifteen million dollar ransom demand, and Tesla will put its driverless Cybercab robotaxis on public roads in Miami. Have a great day.",
+    "texto_es": "Buenos días Charly. Hoy, jueves 3 de diciembre, el Senado arranca a debatir en comisiones el Presupuesto 2027 y el acuerdo comercial con Estados Unidos, mientras Karina Milei acelera la negociación con Macri para cerrar las fórmulas en Capital y Provincia pensando en 2027. En economía, los mercados siguen sin creerle al Gobierno de cara a las elecciones y un economista advierte que la actividad no se desaceleró, directamente cayó. En el mundo, Estonia quedó al borde de una guerra abierta con Rusia tras cerrar una frontera clave, murió el inversor Warren Buffett a los noventa y pico, y la Unión Europea abordó por primera vez un petrolero de la flota fantasma rusa. En inteligencia artificial, Meta negocia alquilarle chips a Google por decenas de miles de millones de dólares, Claude ya funciona en el Apple Watch y Gemini ayudó a resolver un problema matemático de setenta años. Y en tecnología, Apple suma verificación de edad con selfie en el iPhone y Foxconn confirmó un ciberataque con una extorsión de quince millones de dólares. Que tengas un buen día.",
+    "texto_en": "Good morning Charly. Today, Thursday December third, Argentina's Senate begins debating the 2027 budget and the trade deal with the United States, while Karina Milei speeds up talks with Macri to close electoral tickets in the City and the Province ahead of 2027. On the economy, markets still don't trust the government heading into the elections, and one economist warns the economy didn't just slow down, it fell. Around the world, Estonia is on the brink of open conflict with Russia after closing a key border, legendary investor Warren Buffett has died, and the European Union boarded a Russian shadow-fleet oil tanker for the first time. In artificial intelligence, Meta is negotiating to rent AI chips from Google for tens of billions of dollars, Claude is now available on the Apple Watch, and Gemini helped solve a seventy-year-old math problem. And in tech, Apple is adding selfie-based age verification to the iPhone, while Foxconn confirmed a cyberattack with a fifteen-million-dollar ransom demand. Have a great day.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
