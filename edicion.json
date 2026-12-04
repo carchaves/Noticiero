@@ -1,43 +1,43 @@
 {
-  "fecha": "2026-12-03",
-  "fecha_larga": "Jueves 3 de diciembre de 2026",
+  "fecha": "2026-12-04",
+  "fecha_larga": "Viernes 4 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "El Senado debate en comisiones el Presupuesto 2027 y el acuerdo comercial entre Argentina y Estados Unidos",
-          "resumen": "El oficialismo busca avanzar con dictamen del Presupuesto mientras el acuerdo con EE.UU. tiene menos chances de despacharse por su complejidad.",
+          "titulo": "Milei llegó a la cumbre del MERCOSUR y asume la presidencia del bloque en medio de máxima tensión con Brasil",
+          "resumen": "En Montevideo se da el primer cara a cara entre Milei y Lula tras la reelección, con posiciones cruzadas por la autonomía comercial.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/03/el-senado-debate-en-comisiones-el-presupuesto-2027-y-el-acuerdo-comercial-entre-argentina-y-estados-unidos/",
+          "url": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Tras la foto, Karina Milei intensifica el diálogo con Macri y trata de acordar las fórmulas en CABA y PBA",
-          "resumen": "Crecen las versiones de acuerdos electorales entre LLA y el PRO en los dos distritos clave de cara a 2027.",
+          "titulo": "Patricia Bullrich rechazó una interna pero marcó distancia: \"El que me votó a mí, no votó a Milei\"",
+          "resumen": "La senadora respaldó la estabilización pero cuestionó la presión tributaria y pidió más competitividad de cara a las elecciones.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/03/tras-la-foto-karina-milei-intensifica-el-dialogo-con-macri-y-trata-de-acordar-las-formulas-en-caba-y-pba/",
+          "url": "https://www.infobae.com/politica/2026/12/04/patricia-bullrich-rechazo-una-interna-pero-hablo-de-su-electorado-el-que-me-voto-a-mi-no-voto-a-milei/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El Gobierno pidió a las universidades garantizar exámenes finales durante el paro docente",
-          "resumen": "Capital Humano reclamó planes de contingencia y alternativas de evaluación para que la protesta gremial no altere las mesas de finales.",
+          "titulo": "El Gobierno busca acercar posiciones con las universidades para evitar un veto, en medio del rebrote de conflictos sociales",
+          "resumen": "Santilli y Bullrich retoman el trabajo con rectores y aliados mientras la CGT anunció un paro para el 21.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/03/el-gobierno-pidio-a-las-universidades-garantizar-examenes-finales-durante-el-paro-docente/",
+          "url": "https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Un encuentro en Chascomús por el aniversario del retorno a la democracia volverá a reunir al peronismo",
-          "resumen": "Será el 10 de diciembre; la dirigencia opositora buscará un mensaje de convivencia y habrá presencia de la UCR.",
+          "titulo": "Hallaron los restos de René Salamanca, histórico dirigente sindical desaparecido en la dictadura",
+          "resumen": "El hallazgo en una fosa común de Loma del Torito permitió establecer el destino del líder del SMATA Córdoba, secuestrado en 1976.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/03/un-encuentro-en-chascomus-por-el-aniversario-del-retorno-a-la-democracia-volvera-a-reunir-al-peronismo/",
+          "url": "https://www.infobae.com/politica/2026/12/04/hallaron-los-restos-de-rene-salamanca-historico-dirigente-sindical-desaparecido-por-la-dictadura/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Entre Ríos sancionó la ley de ficha limpia: \"Es un día histórico\", afirmó el gobernador Rogelio Frigerio",
-          "resumen": "La norma impedirá que personas con condenas confirmadas en segunda instancia accedan o permanezcan en funciones estatales.",
+          "titulo": "El RENAR reglamentó la regularización de armas no registradas: cómo será el trámite",
+          "resumen": "Los tenedores deberán declarar el material y acreditar su condición de legítimo usuario antes de recibir la credencial.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/02/entre-rios-sanciono-la-ley-de-ficha-limpia-es-un-dia-historico-afirmo-el-gobernador-rogelio-frigerio/",
+          "url": "https://www.infobae.com/politica/2026/12/04/el-renar-reglamento-la-regularizacion-de-armas-no-registradas-como-sera-el-tramite/",
           "fuentes_extra": []
         }
       ]
@@ -46,38 +46,31 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "\"La economía no se desaceleró, cayó\": el diagnóstico de un economista sobre la actividad y el riesgo país",
-          "resumen": "Martín Polo analizó el impacto de los controles cambiarios sobre los bonos y advirtió sobre el estancamiento de la actividad.",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo",
+          "resumen": "Seguimiento diario de las cotizaciones del dólar oficial, blue y financieros.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid03122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia",
+          "resumen": "El campo proyecta un récord de divisas por la campaña triguera, clave para las reservas.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/campo/la-nueva-cosecha-de-trigo-sera-la-de-mayor-ingreso-de-dolares-de-la-historia-nid03122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El estrés económico volvió a crecer y solo uno de cada diez hogares logra ahorrar, según la UCA",
+          "resumen": "El indicador pasó del 43% al 46,7% en un año y el deterioro también alcanzó a los sectores medios.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/02/la-economia-no-se-desacelero-cayo-el-diagnostico-de-un-economista-sobre-la-actividad-y-el-riesgo-pais/",
+          "url": "https://www.infobae.com/economia/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El Gobierno ya jugó casi todas sus cartas, pero no logra calmar la ansiedad electoral de los mercados",
-          "resumen": "Los mercados siguen sin creer que la Argentina hará frente a sus deudas el año próximo y dudan de las chances de reelección de Milei.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/03/el-gobierno-ya-jugo-casi-todas-sus-cartas-pero-no-logra-calmar-la-ansiedad-electoral-de-los-mercados/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Milei, en la inauguración de la segunda ronda del RIGI: \"Dudo que los argentinos quieran volver a ese pasado decadente\"",
-          "resumen": "El Presidente defendió el régimen de incentivo a las grandes inversiones en el lanzamiento de su segunda ronda.",
+          "titulo": "Sin empleados, trenes ni actividad: la sociedad ferroviaria que aún cuesta $6 millones por día",
+          "resumen": "Una sociedad del Estado sigue generando gastos millonarios pese a no tener operación alguna.",
           "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/milei-en-la-inauguracion-de-la-segunda-ronda-del-rigi-acorde-a-nuestra-administracion-no-voy-a-nid02122026/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Belgrano Cargas: aparece una cláusula sorpresa para avanzar en una de las grandes licitaciones de Milei",
-          "resumen": "A 20 días de la licitación, el Tesoro ofreció su billetera para destrabar uno de los procesos estratégicos del Gobierno.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/belgrano-cargas-a-20-dias-de-la-licitacion-el-tesoro-ofrecio-una-su-billetera-para-hacer-mas-nid01122026/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento y cuándo se paga el aguinaldo",
-          "resumen": "Los nuevos valores por hora y mensuales para el personal de casas particulares y el cronograma del medio aguinaldo.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/servicio-domestico-en-diciembre-2026-cuanto-cobran-quienes-reciben-el-aumento-y-cuando-se-paga-el-nid01122026/",
+          "url": "https://www.lanacion.com.ar/economia/sin-empleados-oficinas-trenes-ni-actividad-la-increible-historia-de-la-sociedad-ferroviaria-que-aun-nid03122026/",
           "fuentes_extra": []
         }
       ]
@@ -86,38 +79,38 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Estonia, el país que cerró una frontera clave entre Rusia y la UE y quedó al borde de una \"guerra abierta\" con Moscú",
-          "resumen": "El embajador estonio en la Argentina advirtió que \"Rusia busca sembrar el caos\" y anticipó que su país va a responder.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/lembit-uibo-embajador-de-estonia-en-la-argentina-rusia-busca-sembrar-el-caos-en-los-paises-nid03122026/",
+          "titulo": "Rusia lanzó un nuevo ataque masivo contra el sistema eléctrico ucraniano",
+          "resumen": "Más de 70 drones sobrevolaron el país de madrugada; 27 impactaron en infraestructura energética de Kharkov, Kiev, Dnipro y Odessa.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/04/rusia-lanzo-un-nuevo-ataque-masivo-contra-el-sistema-electrico-ucraniano/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Venezuela, hoy: la esperanza de un pueblo en libertad condicional",
-          "resumen": "Crónica desde Caracas sobre el clima social y político en medio de la incertidumbre del país.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/la-esperanza-de-un-pueblo-en-libertad-condicional-nid03122026/",
+          "titulo": "La Unión Europea impuso aranceles a neumáticos y otros productos procedentes de China",
+          "resumen": "El bloque profundiza su respuesta a las prácticas comerciales de Pekín, extendiéndose al mercado de híbridos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/04/la-union-europea-impuso-aranceles-a-las-importaciones-de-neumaticos-y-otros-productos-procedentes-de-china/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Murió Warren Buffett: el futuro de su fortuna, su plan de sucesión y su mensaje días antes de morir",
-          "resumen": "El legendario inversor falleció y dejó definido el destino de su patrimonio y la conducción de Berkshire Hathaway.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/murio-warren-buffett-el-futuro-de-su-fortuna-su-plan-de-sucesion-y-su-mensaje-dias-antes-de-morir-nid02122026/",
+          "titulo": "La OCDE dice que la economía mundial soporta el choque energético pero advierte que la resistencia se erosiona",
+          "resumen": "El organismo elevó la proyección de crecimiento global a 3,2% para 2026 pero alertó que los amortiguadores se agotan.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/04/la-ocde-indico-que-la-economia-mundial-soporta-el-choque-energetico-pero-advirtio-que-la-resistencia-se-erosiona/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La audaz propuesta de Polonia que divide a la OTAN y que EE.UU. defendió en plena escalada de la guerra",
-          "resumen": "Tras un ataque en pleno Kiev, Varsovia impulsa una iniciativa que genera tensiones dentro de la alianza atlántica.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/la-audaz-propuesta-de-polonia-que-divide-a-la-otan-y-que-eeuu-defendio-en-plena-escalada-de-la-nid02122026/",
+          "titulo": "Más tensión en el Líbano: Hezbollah amenazó con represalias contra quien atente contra sus miembros o armas",
+          "resumen": "Centenares de simpatizantes se movilizaron mientras Beirut busca aprovechar la reducción del poder de las milicias proiraníes.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/04/mas-tension-en-el-libano-el-grupo-terrorista-hezbollah-amenazo-con-cortar-la-mano-a-quien-atente-contra-sus-miembros-o-armas/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La UE aumenta la presión sobre la \"flota fantasma\" rusa: por primera vez abordó un petrolero en el Océano Índico",
-          "resumen": "Operativo inédito contra la red de buques con la que Rusia esquiva las sanciones al petróleo.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/la-ue-aumenta-la-presion-sobre-la-flota-fantasma-rusa-por-primera-vez-abordo-un-petrolero-en-el-nid02122026/",
+          "titulo": "Francia acusó al ex presidente ruso Dmitri Medvédev de montar una operación contra París y Londres",
+          "resumen": "El jefe de la diplomacia francesa calificó la maniobra de \"inaceptable\" y transmitirá su condena al encargado de negocios ruso.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/04/tension-entre-europa-y-rusia-paris-acuso-al-ex-presidente-dmitri-medvedev-de-montar-una-operacion-contra-francia-y-el-reino-unido/",
           "fuentes_extra": []
         }
       ]
@@ -126,38 +119,38 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Meta negocia alquilar chips de IA de Google por decenas de miles de millones de dólares",
-          "resumen": "Las dos tecnológicas negocian un acuerdo de cómputo de enorme escala para entrenar y servir modelos de IA.",
+          "titulo": "OpenAI no cumplió su meta de ingresos del cuarto trimestre y las acciones tecnológicas caen",
+          "resumen": "Las ventas se estancaron tras el lanzamiento de GPT-6.2 según The Wall Street Journal, y SoftBank llegó a perder hasta 10% en Tokio.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/meta-negocia-alquilar-chips-de-ia-de-google-por-decenas-de-miles-de-millones-de-dolares/",
+          "url": "https://www.infobae.com/tecno/2026/12/04/openai-no-cumple-su-meta-de-ingresos-del-cuarto-trimestre-y-las-acciones-tecnologicas-caen/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Claude ya está disponible en Apple Watch: usa la IA por voz desde la muñeca",
-          "resumen": "El asistente de Anthropic llega al reloj de Apple y permite consultas por voz sin sacar el teléfono.",
+          "titulo": "AWS advierte que los ataques contra sistemas de IA crecieron 800% y solo toman 87 segundos",
+          "resumen": "Los ciberdelincuentes apuntan a robar información de servidores de inferencia autoalojados o pasarelas de modelo.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/claude-ya-esta-disponible-en-apple-watch-usa-la-ia-por-voz-desde-la-muneca/",
+          "url": "https://www.infobae.com/tecno/2026/12/04/aws-advierte-que-ataques-contra-sistemas-de-ia-crecen-un-800-y-toma-87-segundos/",
           "fuentes_extra": []
         },
         {
-          "titulo": "ChatGPT Plus sumó un asistente de IA que vigila facturas y precios y compra con aprobación del usuario",
-          "resumen": "La nueva función monitorea gastos y ofertas y puede realizar compras previa confirmación del usuario.",
+          "titulo": "Uno de cada cuatro jóvenes dice que hace algo peor desde que usa IA, según Anthropic",
+          "resumen": "Los más jóvenes se sienten menos capaces que hace seis meses, usen mucho o poco la IA.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/chatgpt-plus-sumo-un-asistente-de-ia-que-vigila-facturas-y-precios-y-compra-con-aprobacion-del-usuario/",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/04/uno-de-cada-cuatro-jovenes-dice-que-hace-algo-peor-desde-que-usa-ia/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Gemini 4 Carbon de Google resolvió un problema matemático de 70 años: trabajaron humanos y la IA",
-          "resumen": "El modelo ayudó a resolver la conjetura de cobertura de Hadwiger en colaboración con matemáticos.",
+          "titulo": "El MIT creó un modelo que predice cuándo la IA mejora o empeora una decisión humana",
+          "resumen": "El sistema calcula el solapamiento entre el conocimiento de la persona y el del asistente para elevar la precisión conjunta.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/02/gemini-4-carbon-de-google-resuelve-la-conjetura-de-cobertura-de-hadwiger-un-problema-matematico-de-70-anos/",
+          "url": "https://www.infobae.com/tecno/2026/12/04/el-mit-creo-un-modelo-que-predice-cuando-la-ia-mejora-o-empeora-una-decision-humana-como-funciona/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Amazon invierte USD 100 millones en IA y robótica para mejorar la refrigeración de centros de datos",
-          "resumen": "La compañía apuesta a enfriar sus data centers, uno de los grandes cuellos de botella del boom de la IA.",
+          "titulo": "Amazon retiró de su tienda juguetes con IA para niños que hablaban de fetiches y de cómo encontrar cuchillos",
+          "resumen": "La empresa dijo que apoya los esfuerzos del sector para poner límites adecuados a esta tecnología.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/amazon-invierte-usd-100-millones-en-ia-y-robotica-para-mejorar-la-refrigeracion-de-centros-de-datos/",
+          "url": "https://www.infobae.com/tecno/2026/12/04/amazon-retiro-de-su-tienda-los-juguetes-con-ia-para-ninos-que-hablaban-de-fetiches-y-de-como-encontrar-cuchillos/",
           "fuentes_extra": []
         }
       ]
@@ -166,46 +159,46 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Apple incorpora una verificación de edad con selfie al iPhone para proteger a usuarios menores",
-          "resumen": "El sistema estima la edad a partir de una selfie para restringir contenidos y funciones a los más chicos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/apple-incorpora-una-verificacion-de-edad-con-selfie-al-iphone-para-proteger-a-usuarios-menores/",
+          "titulo": "Opel abraza la tecnología china: su próximo SUV eléctrico llevará corazón de Leapmotor",
+          "resumen": "El acuerdo llega meses después de que Opel despidiera a más de 600 ingenieros, retrato de la crisis automotriz alemana.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/movilidad/despedir-al-40-sus-ingenieros-opel-anuncia-que-empezara-a-utilizar-tecnologia-china",
           "fuentes_extra": []
         },
         {
-          "titulo": "Foxconn, que fabrica productos de Apple, confirmó un ciberataque y los hackers exigen USD 15 millones",
-          "resumen": "El mayor ensamblador de electrónica del mundo reconoció la intrusión y enfrenta una extorsión millonaria.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/foxconn-que-fabrica-productos-de-apple-confirmo-un-ciberataque-y-los-hackers-exigen-usd-15-millones/",
+          "titulo": "Japón quiere recuperar su posición en la fabricación de chips avanzados, pero su propia IA complica los planes",
+          "resumen": "El país apuesta a reconstruir su industria de semiconductores de vanguardia en un escenario competitivo adverso.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/empresas-y-economia/japon-quiere-recuperar-su-posicion-fabricacion-chips-avanzados-propia-ia-esta-complicando-sus-planes",
           "fuentes_extra": []
         },
         {
-          "titulo": "Google Meet estrena un distintivo unificado para saber cuándo se graba una llamada",
-          "resumen": "Una insignia con la etiqueta \"Capturando\" avisará en pantalla cuando la reunión esté siendo grabada.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/google-meet-estrena-un-distintivo-unificado-para-saber-cuando-se-graba-una-llamada/",
+          "titulo": "SpaceX encara su mayor retirada de satélites justo cuando recibe permiso para lanzar un millón más",
+          "resumen": "La compañía saca de órbita una tanda récord de satélites en medio de la expansión de su constelación.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/espacio/spacex-saca-basura-su-mayor-retirada-satelites-fecha-llega-justo-cuando-acaba-recibir-permiso-para-lanzar-millon",
           "fuentes_extra": []
         },
         {
-          "titulo": "Los empleados de Rockstar rechazaron sindicalizarse por temor a perder los bonos de GTA 6",
-          "resumen": "El estudio evitó la sindicalización en medio de la presión por el lanzamiento del esperado videojuego.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/03/los-empleados-de-rockstar-rechazaron-sindicalizarse-por-temor-a-perder-los-bonos-de-gta-6/",
+          "titulo": "España ya sabe dónde guardará sus residuos nucleares durante décadas, pero no dónde enterrarlos para siempre",
+          "resumen": "El país resuelve el almacenamiento temporal mientras sigue pendiente la solución definitiva.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/energia/espana-sabe-donde-guardara-sus-residuos-nucleares-durante-decadas-que-todavia-no-sabe-donde-enterrarlos-para-siempre",
           "fuentes_extra": []
         },
         {
-          "titulo": "Tesla lanzará viajes públicos en Miami con Cybercab, su taxi sin volante ni pedales",
-          "resumen": "La automotriz expande su servicio de robotaxis con el vehículo autónomo diseñado sin controles manuales.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/02/tesla-lanzara-viajes-publicos-en-miami-con-cybercab-su-taxi-sin-volante-ni-pedales/",
+          "titulo": "Dos satélites chinos llevan semanas volando en formación, justo después de que China probara un arma en órbita",
+          "resumen": "Las maniobras a la mitad de altura que Starlink encienden alertas sobre capacidades militares espaciales.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/espacio/dos-satelites-chinos-llevan-semanas-volando-formacion-mitad-starlink-justo-despues-que-china-probara-arma-orbita",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Hoy, jueves 3 de diciembre, el Senado arranca a debatir en comisiones el Presupuesto 2027 y el acuerdo comercial con Estados Unidos, mientras Karina Milei acelera la negociación con Macri para cerrar las fórmulas en Capital y Provincia pensando en 2027. En economía, los mercados siguen sin creerle al Gobierno de cara a las elecciones y un economista advierte que la actividad no se desaceleró, directamente cayó. En el mundo, Estonia quedó al borde de una guerra abierta con Rusia tras cerrar una frontera clave, murió el inversor Warren Buffett a los noventa y pico, y la Unión Europea abordó por primera vez un petrolero de la flota fantasma rusa. En inteligencia artificial, Meta negocia alquilarle chips a Google por decenas de miles de millones de dólares, Claude ya funciona en el Apple Watch y Gemini ayudó a resolver un problema matemático de setenta años. Y en tecnología, Apple suma verificación de edad con selfie en el iPhone y Foxconn confirmó un ciberataque con una extorsión de quince millones de dólares. Que tengas un buen día.",
-    "texto_en": "Good morning Charly. Today, Thursday December third, Argentina's Senate begins debating the 2027 budget and the trade deal with the United States, while Karina Milei speeds up talks with Macri to close electoral tickets in the City and the Province ahead of 2027. On the economy, markets still don't trust the government heading into the elections, and one economist warns the economy didn't just slow down, it fell. Around the world, Estonia is on the brink of open conflict with Russia after closing a key border, legendary investor Warren Buffett has died, and the European Union boarded a Russian shadow-fleet oil tanker for the first time. In artificial intelligence, Meta is negotiating to rent AI chips from Google for tens of billions of dollars, Claude is now available on the Apple Watch, and Gemini helped solve a seventy-year-old math problem. And in tech, Apple is adding selfie-based age verification to the iPhone, while Foxconn confirmed a cyberattack with a fifteen-million-dollar ransom demand. Have a great day.",
+    "texto_es": "Buenos días Charly. Hoy, viernes 4 de diciembre, Milei llegó a Montevideo para asumir la presidencia del MERCOSUR en medio de máxima tensión con Brasil y un primer cara a cara con Lula. En lo político, Patricia Bullrich marcó distancia del Gobierno y la CGT anunció un paro para el 21, mientras el oficialismo negocia con las universidades para evitar un veto. En economía, la nueva cosecha de trigo apunta a un récord histórico de dólares, aunque la UCA advierte que el estrés económico creció y solo uno de cada diez hogares logra ahorrar. En el mundo, Rusia volvió a atacar el sistema eléctrico ucraniano con más de setenta drones, la Unión Europea impuso aranceles a productos chinos y la OCDE avisó que la economía global aguanta, pero con menos margen. En inteligencia artificial, OpenAI no cumplió su meta de ingresos y arrastró a las tecnológicas, mientras Amazon retiró juguetes con IA peligrosos para chicos. Y en tecnología, Opel adopta tecnología china y SpaceX encara su mayor retirada de satélites. Que tengas un buen día.",
+    "texto_en": "Good morning Charly. Today, Friday December 4th, Milei arrived in Montevideo to take over the MERCOSUR presidency amid peak tension with Brazil and a first face-to-face with Lula. On the home front, Patricia Bullrich distanced herself from the government and the CGT called a strike for the 21st, while the ruling party negotiates with universities to avoid a veto. In the economy, the new wheat harvest is set for a record dollar inflow, though the UCA warns financial stress is rising and only one in ten households can save. Around the world, Russia again struck Ukraine's power grid with over seventy drones, the European Union imposed tariffs on Chinese goods, and the OECD said the global economy is holding up but with less room to spare. In artificial intelligence, OpenAI missed its revenue target and dragged tech stocks down, while Amazon pulled unsafe AI toys for kids. And in tech, Opel embraces Chinese technology and SpaceX begins its largest-ever satellite retirement. Have a great day.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
