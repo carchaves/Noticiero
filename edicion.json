@@ -1,45 +1,43 @@
 {
-  "fecha": "2026-12-05",
-  "fecha_larga": "Sábado 5 de diciembre de 2026",
+  "fecha": "2026-12-11",
+  "fecha_larga": "Viernes 11 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei arranca la campaña en modo electoral: Karina se muestra con Macri y Bullrich sale de gira",
-          "resumen": "El Gobierno entra de lleno en la campaña rumbo a 2027, con reacomodamientos internos y apuestas a figuras propias.",
+          "titulo": "El Reino Unido evalúa embargar activos argentinos como represalia por las sanciones de Milei a las petroleras en Malvinas",
+          "resumen": "Según The Telegraph, Londres analiza medidas para compensar a empresas afectadas por las acciones legales argentinas sobre la explotación petrolera en las Islas.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/05/el-gobierno-en-modo-electoral-milei-arranca-la-campana-karina-se-muestra-con-macri-y-la-gira-de-bullrich/",
+          "url": "https://www.infobae.com/politica/2026/12/11/el-reino-unido-evalua-embargar-activos-argentinos-como-represalia-por-las-sanciones-de-milei-a-las-petroleras-en-malvinas-segun-la-prensa-britanica/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Cruce en el Mercosur: Milei dijo que no tolerará vetos a su acuerdo con EE.UU. y Lula advirtió por una 'línea roja'",
-          "resumen": "En la cumbre del bloque en Uruguay, Milei defendió su acuerdo comercial con Trump y Lula replicó que negociará con otros países.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/",
-          "fuentes_extra": [
-            "Página/12"
-          ]
-        },
-        {
-          "titulo": "Conflicto universitario: los rectores esperan una contraoferta y el Gobierno depende de sí mismo para destrabarlo",
-          "resumen": "La pulseada por el presupuesto universitario sigue sin resolverse y la pelota quedó del lado del Ejecutivo.",
+          "titulo": "Karina Milei y Santiago Caputo se acercan para calmar la interna militante e involucran al Presidente",
+          "resumen": "Los sectores enfrentados de La Libertad Avanza buscaron escenificar un acercamiento frente al Banco Central, en medio del escepticismo de ambos espacios.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/05/universidades-los-rectores-esperan-una-contraoferta-y-el-gobierno-depende-de-si-mismo-para-destrabar-el-conflicto/",
+          "url": "https://www.infobae.com/politica/2026/12/11/karina-milei-y-santiago-caputo-se-acercan-para-calmar-la-interna-militante-e-involucran-al-presidente/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El Gobierno evalúa extender las sesiones extraordinarias por la dificultad para reunir votos en Diputados",
-          "resumen": "La falta de números propios complica la agenda legislativa del oficialismo de cara al verano.",
+          "titulo": "La UBA elige hoy al nuevo rector: Emiliano Yacobitti llega como principal candidato",
+          "resumen": "El actual vicerrector encabeza la definición, que coincide con la negociación del Presupuesto 2027 y una reforma del Estatuto.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/05/el-gobierno-evalua-extender-las-sesiones-extraordinarias-por-la-dificultad-para-reunir-votos-en-diputados/",
+          "url": "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Peronismo fragmentado: los movimientos de Kicillof, Massa y Uñac aceleran la discusión de candidaturas",
-          "resumen": "La oposición empieza a mover sus fichas para 2027 en un peronismo todavía dividido.",
+          "titulo": "Venezuela condenó a 30 años de prisión al abogado argentino Germán Giuliani",
+          "resumen": "Detenido desde mayo de 2025, la familia denunció irregularidades; Patricia Bullrich cuestionó el fallo y lo calificó de \"rehén político\".",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/05/los-movimientos-de-kicillof-massa-y-unac-que-aceleran-la-discusion-de-candidaturas-en-un-peronismo-fragmentado/",
+          "url": "https://www.infobae.com/politica/2026/12/11/venezuela-condeno-a-30-anos-de-prision-al-abogado-argentino-german-giuliani/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Ley de biocombustibles: el peronismo negocia cambios y no descarta votar dividido",
+          "resumen": "Diputados del norte impulsan subir los cortes de bioetanol, pero hay diferencias sobre el biodiesel entre provincias con grandes empresas y pymes.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/11/ley-de-biocombustibles-el-peronismo-negocia-cambios-y-no-descarta-votar-dividido/",
           "fuentes_extra": []
         }
       ]
@@ -48,43 +46,39 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas",
-          "resumen": "Las consultoras ajustaron sus proyecciones de fin de año; los gurúes de la city estiman una inflación del 31,1% y un crecimiento de apenas 0,6%.",
+          "titulo": "El Gobierno busca nuevos dueños para dos centrales que aportan el 8% de la generación eléctrica del país",
+          "resumen": "El Ejecutivo lanzó la licitación para privatizar las termoeléctricas Manuel Belgrano y José de San Martín.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
-          "fuentes_extra": [
-            "Ámbito"
-          ]
-        },
-        {
-          "titulo": "Semana financiera: el riesgo país bajó tras varias ruedas de tensión, el dólar siguió firme y las acciones rebotaron",
-          "resumen": "Cierre de semana con alivio en la deuda y recuperación de los activos argentinos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/",
+          "url": "https://www.infobae.com/economia/2026/12/11/el-gobierno-busca-nuevos-duenos-para-dos-centrales-que-aportan-el-8-de-la-generacion-electrica-del-pais/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Riesgo país y 'prima de castigo': qué es y cuánto tiempo cree el Gobierno que Argentina la seguirá pagando",
-          "resumen": "El análisis sobre por qué el país sigue pagando una sobretasa pese a la baja reciente del riesgo país.",
+          "titulo": "Mercados volátiles: el mundo se desplomó por la suba de tasas y Argentina logró desacoplarse pese al alza del riesgo país",
+          "resumen": "Las acciones argentinas resistieron el desplome de Wall Street mientras el riesgo país volvió a subir, en torno a los 932 puntos.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/05/riesgo-pais-y-errores-del-pasado-que-es-la-prima-de-castigo-y-cuanto-tiempo-cree-el-gobierno-que-argentina-la-seguira-pagando/",
+          "url": "https://www.infobae.com/economia/2026/12/11/mercados-volatiles-el-mundo-se-desplomo-por-la-suba-de-tasas-y-argentina-logro-desacoplarse-pese-al-alza-del-riesgo-pais/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La industria sigue sin repuntar: cae la demanda interna y crecen las dificultades financieras de las empresas",
-          "resumen": "La actividad fabril no logra despegar mientras las compañías enfrentan tensiones de caja.",
-          "fuente": "Ámbito",
-          "url": "https://www.ambito.com/economia/la-industria-sigue-repuntar-cae-la-demanda-interna-y-crecen-las-dificultades-financieras-las-empresas-n6352784",
+          "titulo": "La señal que llegó desde Estados Unidos y complica al Gobierno antes de las elecciones",
+          "resumen": "Columna de Pablo Wende sobre el impacto de la suba de tasas externa en el escenario económico y político local.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/11/la-senal-que-llego-desde-estados-unidos-y-complica-al-gobierno-antes-de-las-elecciones/",
           "fuentes_extra": []
         },
         {
-          "titulo": "YPF aplicará a las garrafas un 'buffer de precios' similar al que ya usa en los combustibles",
-          "resumen": "La petrolera busca amortiguar los aumentos del gas envasado con el mismo esquema de los surtidores.",
+          "titulo": "Asado más barato para las fiestas: cuánto cuesta cada corte tras la baja de precios de noviembre",
+          "resumen": "Tras la caída de precios de la carne en noviembre, un repaso de cuánto sale cada corte de cara a las fiestas.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/04/ypf-anuncio-que-aplicara-a-las-garrafas-un-buffer-de-precios-similar-al-que-ya-usa-en-los-combustibles/",
-          "fuentes_extra": [
-            "Ámbito"
-          ]
+          "url": "https://www.infobae.com/economia/2026/12/11/asado-mas-barato-para-las-fiestas-cuanto-cuesta-cada-corte-tras-la-baja-de-precios-de-noviembre/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Autos importados: cuáles son los que más bajaron de precio y las razones de la fuerte reducción",
+          "resumen": "Entre pocas ventas y liquidación de stock, varios modelos importados recortaron precios con fuerza.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/11/pocas-ventas-o-liquidacion-de-stock-los-autos-importados-que-mas-bajaron-de-precio-y-las-razones-detras-de-la-fuerte-reduccion/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -92,43 +86,42 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Un misil ruso impactó sobre un centro comercial en Kiev: al menos cuatro muertos y 12 heridos",
-          "resumen": "Nuevo ataque sobre la capital ucraniana que dejó víctimas civiles.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/rusia-lanzo-un-misil-contra-un-centro-comercial-en-kiev-al-menos-cuatro-personas-murieron-y-hay-12-nid05122026/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Edmundo González Urrutia regresó a Venezuela tras dos años de exilio y fue recibido por una multitud",
-          "resumen": "El líder opositor volvió al país y fue recibido por María Corina Machado y una caravana multitudinaria.",
-          "fuente": "France 24",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a",
+          "titulo": "Estados Unidos presiona a la cúpula cubana para que se exilie y evite el destino de Nicolás Maduro",
+          "resumen": "Según The New York Times, Washington intensificó su campaña contra La Habana y sugirió una salida a varios funcionarios, con la advertencia implícita de un operativo similar al de Venezuela.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/cuba/2026/12/11/estados-unidos-presiona-a-la-cupula-cubana-para-que-se-exilie-en-otro-pais-y-evite-el-destino-que-tuvo-nicolas-maduro/",
           "fuentes_extra": [
-            "La Nación"
+            "The New York Times"
           ]
         },
         {
-          "titulo": "China habría hackeado a varias agencias de seguridad de EE.UU. con ayuda de la inteligencia artificial",
-          "resumen": "Un presunto ciberataque alcanzó a la CIA y el FBI, potenciado por herramientas de IA.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/china-habria-hackeado-a-varias-agencias-de-seguridad-de-estados-unidos-con-ayuda-de-la-inteligencia-nid05122026/",
+          "titulo": "La explosión de un vehículo en el centro de Kiev dejó cuatro muertos: investigan un posible atentado",
+          "resumen": "La detonación en la capital ucraniana se investiga como un ataque terrorista, en una jornada marcada por nuevos ataques rusos con misiles.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/11/la-explosion-de-un-vehiculo-en-el-centro-de-kyiv-dejo-cuatro-muertos-investigan-si-se-trato-de-un-atentado/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Israel: Eisenkot rechazó la oferta de unidad de Netanyahu y no descartó convocar nuevas elecciones",
-          "resumen": "El exjefe militar aceleró las negociaciones para formar gobierno y dejó abierta la puerta a los comicios.",
+          "titulo": "Israel: Gadi Eisenkot asume como primer ministro y Netanyahu llama a protestar en su contra",
+          "resumen": "El nuevo gobierno enfrenta fragilidad parlamentaria, la cuestión de Gaza y una investigación sobre el 7 de octubre que apunta a Netanyahu, quien convocó a manifestarse.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/05/eisenkot-rechazo-la-oferta-de-netanyahu-para-formar-un-gobierno-de-unidad-y-no-descarto-convocar-a-nuevas-elecciones/",
+          "url": "https://www.infobae.com/america/mundo/2026/12/11/benjamin-netanyahu-llamo-a-manifestarse-este-sabado-contra-el-nuevo-gobierno-de-gadi-eisenkot-pelearemos-y-venceremos/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El jefe del organismo nuclear de la ONU calificó la guerra con Irán como una \"pérdida de tiempo\"",
+          "resumen": "El titular del OIEA cuestionó los ataques mientras el organismo no pudo confirmar el paradero del uranio iraní enriquecido.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/the-new-york-times/2026/12/11/el-jefe-del-organismo-de-control-nuclear-de-la-onu-califico-la-guerra-con-iran-como-una-perdida-de-tiempo/",
           "fuentes_extra": [
-            "France 24",
-            "La Nación"
+            "The New York Times"
           ]
         },
         {
-          "titulo": "Arabia Saudita destruyó un misil balístico de los hutíes lanzado contra Riad",
-          "resumen": "Las defensas saudíes interceptaron un proyectil disparado por los rebeldes yemeníes.",
+          "titulo": "Cumbre del G20 en Miami: Xi Jinping confirmó su asistencia y Mohamed bin Salman no viajará",
+          "resumen": "Trump recibe la cumbre con varios focos de tensión; la presencia confirmada de Xi Jinping y la ausencia del príncipe saudí marcan el tablero.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/05/arabia-saudita-destruyo-un-misil-balistico-de-los-rebeldes-huties-lanzado-contra-riad/",
+          "url": "https://www.infobae.com/america/mundo/2026/12/11/cumbre-del-g20-en-miami-xi-jinping-confirmo-su-asistencia-y-mohamed-bin-salman-no-viajara/",
           "fuentes_extra": []
         }
       ]
@@ -137,25 +130,27 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80% más de lo previsto",
-          "resumen": "El gasto de la empresa se dispara muy por encima de sus propias estimaciones.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+          "titulo": "Bill Gates advierte que los ciberataques \"ocurrirán todas las semanas\" con el avance de la IA",
+          "resumen": "El cofundador de Microsoft alertó sobre el aumento de amenazas digitales impulsadas por la inteligencia artificial.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/11/bill-gates-advierte-que-los-ciberataques-ocurriran-todas-las-semanascon-el-avance-de-la-ia/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Mistral pasó 12 millones de horas estrellando coches contra un muro (y tiene sentido)",
-          "resumen": "La compañía francesa invirtió un volumen enorme de cómputo en simulaciones para entrenar sus modelos.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
+          "titulo": "NVIDIA conservará la propiedad de sus sistemas de IA para frenar el desvío de chips a China",
+          "resumen": "La compañía mantendrá el control de sus sistemas como mecanismo para evitar que sus chips lleguen al mercado chino.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/11/nvidia-conservara-la-propiedad-de-sus-sistemas-de-ia-para-frenar-el-desvio-de-chips-a-china/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Google por fin compite en serio con Claude Code y Codex: la experiencia de volver a Antigravity con Gemini 4",
-          "resumen": "El nuevo entorno de Google con Gemini 4 se mide de igual a igual con los asistentes de código de la competencia.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/google-fin-compite-serio-claude-code-codex-he-vuelto-a-antigravity-gemini-4-solo-le-pido-cosa",
-          "fuentes_extra": []
+          "titulo": "El agente de IA Instinct se expande de iMessage a Android y suma su propia app",
+          "resumen": "Según Bloomberg, el asistente ahora funciona en Android, Telegram y Signal, y empieza a integrar compras y gestiones dentro del chat.",
+          "fuente": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
+          "fuentes_extra": [
+            "Xataka"
+          ]
         }
       ]
     },
@@ -163,39 +158,32 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "El interrogatorio del Senado de EE.UU. a Jensen Huang deja una duda: en qué posición queda Nvidia ahora",
-          "resumen": "El CEO de Nvidia respondió ante el Senado y dejó más preguntas que certezas sobre el futuro de la compañía.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/empresas-y-economia/interrogatorio-senado-eeuu-a-jensen-huang-deja-duda-aire-que-posicion-queda-nvidia-ahora",
+          "titulo": "Cómo funcionan las computadoras cuánticas y por qué representan una amenaza a la seguridad digital",
+          "resumen": "Un repaso del funcionamiento de la computación cuántica y los riesgos que plantea para el cifrado actual.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/11/como-funcionan-las-computadoras-cuanticas-y-por-que-representan-una-amenaza-a-la-seguridad-digital/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Bruselas acusa a Meta de no proteger a los usuarios de Facebook e Instagram frente a los anuncios fraudulentos",
-          "resumen": "La Comisión Europea apunta contra Meta por su gestión de la publicidad engañosa.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/legislacion-y-derechos/bruselas-acusa-a-meta-no-proteger-a-usuarios-facebook-e-instagram-frente-a-anuncios-fraudulentos",
+          "titulo": "Tesla lanza el Cybercab en Miami-Dade con más de 200 vehículos y viajes a USD 5",
+          "resumen": "La compañía de Elon Musk desplegó su robotaxi en el sur de Florida con una flota inicial y tarifas promocionales.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/11/tesla-lanza-el-cybercab-en-miami-dade-con-mas-de-200-vehiculos-y-viajes-a-usd-5/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La primera beta de Android 18 llega antes que nunca",
-          "resumen": "Google adelanta el calendario y libera la primera versión de prueba de su próximo sistema.",
+          "titulo": "The Game Awards 2026: los momentos que definen el futuro inmediato de los videojuegos",
+          "resumen": "Entre la lluvia de premios a GTA VI y el nuevo tráiler de The Witcher 4, Xataka repasa los anuncios clave de la gala.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/aplicaciones/primera-beta-android-18-llega-nunca",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Un robot de Mitsubishi resuelve el cubo de Rubik en 0,081 segundos y pulveriza el récord mundial",
-          "resumen": "La máquina japonesa marca una nueva marca histórica de velocidad.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/magnet/robot-mitsubishi-resuelve-cubo-rubik-0-081-segundos-pulveriza-record-mundial",
+          "url": "https://www.xataka.com/videojuegos/6-momentos-game-awards-2026-que-definen-futuro-inmediato-videojuegos",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el sábado con la política ya en modo electoral: Milei empezó la campaña rumbo al 2027 mientras en la cumbre del Mercosur protagonizó un cruce con Lula por el acuerdo comercial con Estados Unidos. En lo económico, los analistas ajustaron sus proyecciones de cierre de año, con una inflación estimada en torno al 31 por ciento, aunque el riesgo país aflojó y las acciones rebotaron al cierre de la semana. En el mundo, un misil ruso impactó sobre un centro comercial en Kiev y dejó al menos cuatro muertos, y Edmundo González Urrutia regresó a Venezuela tras dos años de exilio, recibido por una multitud. En tecnología, OpenAI va camino de gastar 45 mil millones de dólares este año, mucho más de lo previsto, y Jensen Huang, de Nvidia, declaró ante el Senado estadounidense. Buen fin de semana.",
-    "texto_en": "Good morning Charly. Saturday kicks off with politics already in full campaign mode: Milei launched his push toward 2027 while clashing with Lula at the Mercosur summit over his trade deal with the United States. On the economy, analysts revised their year-end forecasts, with inflation estimated around 31 percent, though country risk eased and stocks rebounded at the close of the week. Around the world, a Russian missile hit a shopping mall in Kyiv, killing at least four people, and Edmundo González Urrutia returned to Venezuela after two years in exile, welcomed by a huge crowd. In tech, OpenAI is on track to spend 45 billion dollars this year, far more than expected, and Nvidia's Jensen Huang testified before the US Senate. Have a great weekend.",
+    "texto_es": "Buenos días Charly. Arranca el viernes con tensión diplomática: el Reino Unido evalúa embargar activos argentinos como represalia por las sanciones de Milei a las petroleras en Malvinas. En la política local, Karina Milei y Santiago Caputo buscan calmar la interna de La Libertad Avanza, mientras la UBA elige hoy nuevo rector con Yacobitti como favorito. En la economía, el Gobierno lanzó la licitación para privatizar dos termoeléctricas, el riesgo país volvió a subir cerca de los 932 puntos aunque las acciones argentinas resistieron el desplome de Wall Street, y hay buenas noticias para la mesa: el asado bajó de precio de cara a las fiestas. En el mundo, Estados Unidos presiona a la cúpula cubana para que se exilie, una explosión en Kiev dejó cuatro muertos, e Israel estrena gobierno con Eisenkot mientras Netanyahu convoca protestas. Y en tecnología, Bill Gates advierte que los ciberataques por inteligencia artificial serán semanales, NVIDIA se blinda contra el desvío de chips a China, y Tesla lanzó su robotaxi Cybercab en Miami. Buen viernes.",
+    "texto_en": "Good morning Charly. Friday opens with diplomatic tension: the United Kingdom is weighing seizing Argentine assets in retaliation for Milei's sanctions on oil companies around the Malvinas. In local politics, Karina Milei and Santiago Caputo are trying to calm the infighting within La Libertad Avanza, while the University of Buenos Aires elects a new rector today with Yacobitti as the frontrunner. On the economy, the government launched a tender to privatize two power plants, country risk climbed again to around 932 points even as Argentine stocks withstood a Wall Street selloff, and there's good news for the table: beef got cheaper ahead of the holidays. Around the world, the United States is pressing Cuba's leadership to go into exile, a car explosion in Kyiv left four dead, and Israel has a new government under Eisenkot while Netanyahu calls for protests. In tech, Bill Gates warns that AI-driven cyberattacks will happen weekly, NVIDIA is shielding its systems to stop chips from reaching China, and Tesla launched its Cybercab robotaxi in Miami. Have a great Friday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
