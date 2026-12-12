@@ -1,43 +1,36 @@
 {
-  "fecha": "2026-12-11",
-  "fecha_larga": "Viernes 11 de diciembre de 2026",
+  "fecha": "2026-12-12",
+  "fecha_larga": "Sábado 12 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "El Reino Unido evalúa embargar activos argentinos como represalia por las sanciones de Milei a las petroleras en Malvinas",
-          "resumen": "Según The Telegraph, Londres analiza medidas para compensar a empresas afectadas por las acciones legales argentinas sobre la explotación petrolera en las Islas.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/11/el-reino-unido-evalua-embargar-activos-argentinos-como-represalia-por-las-sanciones-de-milei-a-las-petroleras-en-malvinas-segun-la-prensa-britanica/",
+          "titulo": "Milei volvió a cargar contra la prensa: \"Son sicarios de la verdad\"",
+          "resumen": "En un acto ante su militancia, el Presidente redobló los ataques al periodismo.",
+          "fuente": "La Nación",
+          "url": "https://lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-brindo-un-acto-ante-su-militancia-y-los-invito-a-nid11122026",
           "fuentes_extra": []
         },
         {
-          "titulo": "Karina Milei y Santiago Caputo se acercan para calmar la interna militante e involucran al Presidente",
-          "resumen": "Los sectores enfrentados de La Libertad Avanza buscaron escenificar un acercamiento frente al Banco Central, en medio del escepticismo de ambos espacios.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/11/karina-milei-y-santiago-caputo-se-acercan-para-calmar-la-interna-militante-e-involucran-al-presidente/",
+          "titulo": "El oficialismo dictaminó el Presupuesto 2027 en el Senado tras acordar con las universidades",
+          "resumen": "El Gobierno destrabó el dictamen luego de un acuerdo con el sector universitario.",
+          "fuente": "El Destape",
+          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-11-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261211072425",
           "fuentes_extra": []
         },
         {
-          "titulo": "La UBA elige hoy al nuevo rector: Emiliano Yacobitti llega como principal candidato",
-          "resumen": "El actual vicerrector encabeza la definición, que coincide con la negociación del Presupuesto 2027 y una reforma del Estatuto.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
+          "titulo": "Milei afronta diez meses decisivos para su reelección con la inversión española en juego",
+          "resumen": "El tramo previo a las elecciones de 2027 define el futuro del Gobierno y de capitales extranjeros.",
+          "fuente": "Moncloa",
+          "url": "https://www.moncloa.com/2026/12/11/milei-reeleccion-argentina-inversion-espanola-3485067",
           "fuentes_extra": []
         },
         {
-          "titulo": "Venezuela condenó a 30 años de prisión al abogado argentino Germán Giuliani",
-          "resumen": "Detenido desde mayo de 2025, la familia denunció irregularidades; Patricia Bullrich cuestionó el fallo y lo calificó de \"rehén político\".",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/11/venezuela-condeno-a-30-anos-de-prision-al-abogado-argentino-german-giuliani/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Ley de biocombustibles: el peronismo negocia cambios y no descarta votar dividido",
-          "resumen": "Diputados del norte impulsan subir los cortes de bioetanol, pero hay diferencias sobre el biodiesel entre provincias con grandes empresas y pymes.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/11/ley-de-biocombustibles-el-peronismo-negocia-cambios-y-no-descarta-votar-dividido/",
+          "titulo": "La agenda de Milei: promulgación de la reforma del Banco Central y viaje a Mar del Plata",
+          "resumen": "Semana cargada para el Presidente, con una reunión con una minera y un acto en la costa.",
+          "fuente": "Canal 26",
+          "url": "https://www.canal26.com/politica/2026/12/08/la-agenda-de-javier-milei-esta-semana-promulgacion-de-la-reforma-del-banco-central-reunion-con-una-minera-y-viaje-a-mar-del-plata/",
           "fuentes_extra": []
         }
       ]
@@ -46,38 +39,24 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "El Gobierno busca nuevos dueños para dos centrales que aportan el 8% de la generación eléctrica del país",
-          "resumen": "El Ejecutivo lanzó la licitación para privatizar las termoeléctricas Manuel Belgrano y José de San Martín.",
+          "titulo": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas",
+          "resumen": "Las consultoras proyectan una inflación anual en torno al 31% para el cierre del año.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/11/el-gobierno-busca-nuevos-duenos-para-dos-centrales-que-aportan-el-8-de-la-generacion-electrica-del-pais/",
+          "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Mercados volátiles: el mundo se desplomó por la suba de tasas y Argentina logró desacoplarse pese al alza del riesgo país",
-          "resumen": "Las acciones argentinas resistieron el desplome de Wall Street mientras el riesgo país volvió a subir, en torno a los 932 puntos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/11/mercados-volatiles-el-mundo-se-desplomo-por-la-suba-de-tasas-y-argentina-logro-desacoplarse-pese-al-alza-del-riesgo-pais/",
+          "titulo": "El REM del BCRA prevé un dólar mayorista promedio de $1.616 para diciembre",
+          "resumen": "El relevamiento proyecta además una inflación mensual de 1,9% para el último mes del año.",
+          "fuente": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/argentina/dolar-e-inflacion-que-preven-los-expertos-para-diciembre-de-2026-segun-el-rem-del-bcra-y-bancos/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La señal que llegó desde Estados Unidos y complica al Gobierno antes de las elecciones",
-          "resumen": "Columna de Pablo Wende sobre el impacto de la suba de tasas externa en el escenario económico y político local.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/11/la-senal-que-llego-desde-estados-unidos-y-complica-al-gobierno-antes-de-las-elecciones/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Asado más barato para las fiestas: cuánto cuesta cada corte tras la baja de precios de noviembre",
-          "resumen": "Tras la caída de precios de la carne en noviembre, un repaso de cuánto sale cada corte de cara a las fiestas.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/11/asado-mas-barato-para-las-fiestas-cuanto-cuesta-cada-corte-tras-la-baja-de-precios-de-noviembre/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Autos importados: cuáles son los que más bajaron de precio y las razones de la fuerte reducción",
-          "resumen": "Entre pocas ventas y liquidación de stock, varios modelos importados recortaron precios con fuerza.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/11/pocas-ventas-o-liquidacion-de-stock-los-autos-importados-que-mas-bajaron-de-precio-y-las-razones-detras-de-la-fuerte-reduccion/",
+          "titulo": "Tras la inflación de octubre, el BCRA fijó un nuevo techo para la banda cambiaria",
+          "resumen": "El dólar oficial tendrá un techo de $2.032,88 al 31 de diciembre de 2026.",
+          "fuente": "Perfil",
+          "url": "https://www.perfil.com/economia/dolar-oficial-tras-la-inflacion-de-octubre-el-bcra-fijo-un-nuevo-techo-para-la-banda-cambiaria-aJzZx7s5GmOb",
           "fuentes_extra": []
         }
       ]
@@ -86,42 +65,24 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Estados Unidos presiona a la cúpula cubana para que se exilie y evite el destino de Nicolás Maduro",
-          "resumen": "Según The New York Times, Washington intensificó su campaña contra La Habana y sugirió una salida a varios funcionarios, con la advertencia implícita de un operativo similar al de Venezuela.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/cuba/2026/12/11/estados-unidos-presiona-a-la-cupula-cubana-para-que-se-exilie-en-otro-pais-y-evite-el-destino-que-tuvo-nicolas-maduro/",
-          "fuentes_extra": [
-            "The New York Times"
-          ]
-        },
-        {
-          "titulo": "La explosión de un vehículo en el centro de Kiev dejó cuatro muertos: investigan un posible atentado",
-          "resumen": "La detonación en la capital ucraniana se investiga como un ataque terrorista, en una jornada marcada por nuevos ataques rusos con misiles.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/11/la-explosion-de-un-vehiculo-en-el-centro-de-kyiv-dejo-cuatro-muertos-investigan-si-se-trato-de-un-atentado/",
+          "titulo": "Gadi Eisenkot asumió como primer ministro de Israel y terminó la era Netanyahu",
+          "resumen": "La Knesset aprobó su gobierno minoritario por 58 a 50 y prometió ampliar las Fuerzas Armadas.",
+          "fuente": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-11-2026/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Israel: Gadi Eisenkot asume como primer ministro y Netanyahu llama a protestar en su contra",
-          "resumen": "El nuevo gobierno enfrenta fragilidad parlamentaria, la cuestión de Gaza y una investigación sobre el 7 de octubre que apunta a Netanyahu, quien convocó a manifestarse.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/11/benjamin-netanyahu-llamo-a-manifestarse-este-sabado-contra-el-nuevo-gobierno-de-gadi-eisenkot-pelearemos-y-venceremos/",
+          "titulo": "Putin dijo que la toma del resto de Donetsk es \"inevitable\" en su conferencia de fin de año",
+          "resumen": "Mientras ataques rusos sobre dos colectivos en Zaporiyia dejaron decenas de muertos.",
+          "fuente": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-evening",
           "fuentes_extra": []
         },
         {
-          "titulo": "El jefe del organismo nuclear de la ONU calificó la guerra con Irán como una \"pérdida de tiempo\"",
-          "resumen": "El titular del OIEA cuestionó los ataques mientras el organismo no pudo confirmar el paradero del uranio iraní enriquecido.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/the-new-york-times/2026/12/11/el-jefe-del-organismo-de-control-nuclear-de-la-onu-califico-la-guerra-con-iran-como-una-perdida-de-tiempo/",
-          "fuentes_extra": [
-            "The New York Times"
-          ]
-        },
-        {
-          "titulo": "Cumbre del G20 en Miami: Xi Jinping confirmó su asistencia y Mohamed bin Salman no viajará",
-          "resumen": "Trump recibe la cumbre con varios focos de tensión; la presencia confirmada de Xi Jinping y la ausencia del príncipe saudí marcan el tablero.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/11/cumbre-del-g20-en-miami-xi-jinping-confirmo-su-asistencia-y-mohamed-bin-salman-no-viajara/",
+          "titulo": "El Consejo de la UE aprobó casi 3.000 millones de euros en ayuda para Ucrania",
+          "resumen": "El paquete acompaña un canje de prisioneros y gestiones por una tregua navideña.",
+          "fuente": "Kyiv Independent",
+          "url": "https://kyivindependent.com/",
           "fuentes_extra": []
         }
       ]
@@ -130,27 +91,25 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Bill Gates advierte que los ciberataques \"ocurrirán todas las semanas\" con el avance de la IA",
-          "resumen": "El cofundador de Microsoft alertó sobre el aumento de amenazas digitales impulsadas por la inteligencia artificial.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/11/bill-gates-advierte-que-los-ciberataques-ocurriran-todas-las-semanascon-el-avance-de-la-ia/",
+          "titulo": "Google lleva modelos de OpenAI y Anthropic a su agente Gemini",
+          "resumen": "Los administradores ya pueden elegir Claude Opus 5.5 y Sonnet 5.5 dentro del agente, con modelos de OpenAI en preview.",
+          "fuente": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
           "fuentes_extra": []
         },
         {
-          "titulo": "NVIDIA conservará la propiedad de sus sistemas de IA para frenar el desvío de chips a China",
-          "resumen": "La compañía mantendrá el control de sus sistemas como mecanismo para evitar que sus chips lleguen al mercado chino.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/estados-unidos/2026/12/11/nvidia-conservara-la-propiedad-de-sus-sistemas-de-ia-para-frenar-el-desvio-de-chips-a-china/",
+          "titulo": "Anthropic actualizó su política de uso para frenar el uso de Claude contra la criptografía",
+          "resumen": "La medida llega tras detectar que modelos no lanzados hallaron debilidades matemáticas en cifrados actuales.",
+          "fuente": "The Neuron",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026",
           "fuentes_extra": []
         },
         {
-          "titulo": "El agente de IA Instinct se expande de iMessage a Android y suma su propia app",
-          "resumen": "Según Bloomberg, el asistente ahora funciona en Android, Telegram y Signal, y empieza a integrar compras y gestiones dentro del chat.",
-          "fuente": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
-          "fuentes_extra": [
-            "Xataka"
-          ]
+          "titulo": "Google presentó los Gemini Minis, agentes que asumen tareas recurrentes",
+          "resumen": "Los Minis personales y de equipo operan dentro de los permisos otorgados por sus usuarios.",
+          "fuente": "Valcyonix",
+          "url": "https://valcyonix.substack.com/p/today-in-ai-10-december-2026",
+          "fuentes_extra": []
         }
       ]
     },
@@ -158,32 +117,32 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Cómo funcionan las computadoras cuánticas y por qué representan una amenaza a la seguridad digital",
-          "resumen": "Un repaso del funcionamiento de la computación cuántica y los riesgos que plantea para el cifrado actual.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/11/como-funcionan-las-computadoras-cuanticas-y-por-que-representan-una-amenaza-a-la-seguridad-digital/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Tesla lanza el Cybercab en Miami-Dade con más de 200 vehículos y viajes a USD 5",
-          "resumen": "La compañía de Elon Musk desplegó su robotaxi en el sur de Florida con una flota inicial y tarifas promocionales.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/estados-unidos/2026/12/11/tesla-lanza-el-cybercab-en-miami-dade-con-mas-de-200-vehiculos-y-viajes-a-usd-5/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "The Game Awards 2026: los momentos que definen el futuro inmediato de los videojuegos",
-          "resumen": "Entre la lluvia de premios a GTA VI y el nuevo tráiler de The Witcher 4, Xataka repasa los anuncios clave de la gala.",
+          "titulo": "El mejor móvil de Google roza su mínimo histórico",
+          "resumen": "El Pixel 11 Pro XL cae a 999 euros, cerca del precio que tuvo en el Black Friday.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/videojuegos/6-momentos-game-awards-2026-que-definen-futuro-inmediato-videojuegos",
+          "url": "https://www.xataka.com/seleccion/mejor-movil-google-roza-su-minimo-historico-ofertas-proyectores-auriculares-nueva-alexa-tablet-cazando-gangas",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Mejores móviles de 2026: cuál comprar según el uso",
+          "resumen": "Guía actualizada con recomendaciones como el Galaxy Z Fold8 y el iPhone 18 Pro.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/seleccion/mejores-moviles",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Lo último de la semana en tecnología: ofertas y nuevos lanzamientos",
+          "resumen": "El archivo de diciembre reúne desde plegables tipo pasaporte hasta baterías de 9.000 mAh.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/archivos/2026/12",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el viernes con tensión diplomática: el Reino Unido evalúa embargar activos argentinos como represalia por las sanciones de Milei a las petroleras en Malvinas. En la política local, Karina Milei y Santiago Caputo buscan calmar la interna de La Libertad Avanza, mientras la UBA elige hoy nuevo rector con Yacobitti como favorito. En la economía, el Gobierno lanzó la licitación para privatizar dos termoeléctricas, el riesgo país volvió a subir cerca de los 932 puntos aunque las acciones argentinas resistieron el desplome de Wall Street, y hay buenas noticias para la mesa: el asado bajó de precio de cara a las fiestas. En el mundo, Estados Unidos presiona a la cúpula cubana para que se exilie, una explosión en Kiev dejó cuatro muertos, e Israel estrena gobierno con Eisenkot mientras Netanyahu convoca protestas. Y en tecnología, Bill Gates advierte que los ciberataques por inteligencia artificial serán semanales, NVIDIA se blinda contra el desvío de chips a China, y Tesla lanzó su robotaxi Cybercab en Miami. Buen viernes.",
-    "texto_en": "Good morning Charly. Friday opens with diplomatic tension: the United Kingdom is weighing seizing Argentine assets in retaliation for Milei's sanctions on oil companies around the Malvinas. In local politics, Karina Milei and Santiago Caputo are trying to calm the infighting within La Libertad Avanza, while the University of Buenos Aires elects a new rector today with Yacobitti as the frontrunner. On the economy, the government launched a tender to privatize two power plants, country risk climbed again to around 932 points even as Argentine stocks withstood a Wall Street selloff, and there's good news for the table: beef got cheaper ahead of the holidays. Around the world, the United States is pressing Cuba's leadership to go into exile, a car explosion in Kyiv left four dead, and Israel has a new government under Eisenkot while Netanyahu calls for protests. In tech, Bill Gates warns that AI-driven cyberattacks will happen weekly, NVIDIA is shielding its systems to stop chips from reaching China, and Tesla launched its Cybercab robotaxi in Miami. Have a great Friday.",
+    "texto_es": "Buenos días Charly. Arranca el sábado con la política caliente: Milei volvió a cargar contra la prensa en un acto ante su militancia, mientras el oficialismo logró dictaminar el Presupuesto 2027 en el Senado tras acordar con las universidades. En lo económico, los analistas del REM proyectan un dólar mayorista promedio de mil seiscientos dieciséis pesos para diciembre y una inflación anual cercana al treinta y uno por ciento. En el mundo, Gadi Eisenkot asumió como primer ministro de Israel y terminó la era Netanyahu, mientras Putin dijo que la toma del resto de Donetsk es inevitable y la Unión Europea aprobó casi tres mil millones de euros en ayuda para Ucrania. En inteligencia artificial, Google sumó los modelos de OpenAI y Anthropic a su agente Gemini y presentó los Gemini Minis, agentes que asumen tareas recurrentes. Y en tecnología, el Pixel 11 Pro XL roza su mínimo histórico. Que tengas un buen día.",
+    "texto_en": "Good morning Charly. The weekend opens with hot politics in Argentina: Milei again lashed out at the press at a rally, while his bloc managed to advance the 2027 budget in the Senate after a deal with the universities. On the economy, analysts project an average wholesale dollar of around sixteen hundred pesos for December and yearly inflation near thirty-one percent. Abroad, Gadi Eisenkot was sworn in as Israel's prime minister, ending the Netanyahu era, while Putin said taking the rest of Donetsk is inevitable and the European Union approved nearly three billion euros in aid for Ukraine. In artificial intelligence, Google brought OpenAI and Anthropic models into its Gemini agent and unveiled Gemini Minis, agents that handle recurring tasks. And in tech, Google's Pixel 11 Pro XL is nearing its all-time low price. Have a great day.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
