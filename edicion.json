@@ -1,23 +1,24 @@
 {
-  "fecha": "2026-12-13",
-  "fecha_larga": "Domingo 13 de diciembre de 2026",
+  "fecha": "2026-12-14",
+  "fecha_larga": "Lunes 14 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei al G20 y Karina a la Casa Rosada: el Gobierno divide su agenda en una semana clave",
-          "resumen": "Karina Milei se queda en Buenos Aires para negociar apoyos en el Congreso por el Presupuesto 2027 y la reforma electoral mientras el Presidente viaja al G20.",
+          "titulo": "Milei viaja al G20 y Karina se queda a tomar el control de la agenda política",
+          "resumen": "El Presidente parte a la cumbre del G20 en Estados Unidos mientras su hermana reordena la estrategia legislativa desde la Casa Rosada.",
           "fuente": "Canal 26",
           "url": "https://www.canal26.com/politica/2026/12/12/javier-milei-al-g20-y-karina-a-la-casa-rosada-el-gobierno-divide-su-agenda-en-una-semana-clave/",
-          "fuentes_extra": []
+          "fuentes_extra": [
+            "Perfil"
+          ]
         },
         {
-          "titulo": "Milei y sus medidas de Gobierno en vivo: anuncios, cierre legislativo y tensiones",
-          "resumen": "Cobertura minuto a minuto del oficialismo: aprobación en baja según Giacobbe, deterioro del mercado laboral y negociación de los apoyos para fin de año.",
+          "titulo": "Semana clave en el Congreso: el Gobierno empuja la reforma electoral y el Presupuesto 2027",
+          "resumen": "El oficialismo busca avanzar en Diputados con la suspensión de las PASO y el Presupuesto, con una reunión de referentes prevista para el martes.",
           "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-11-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261211072425",
-          "fuentes_extra": []
+          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-11-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261211072425"
         }
       ]
     },
@@ -25,27 +26,22 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Proyectan que la inflación de noviembre se ubicaría en torno al 2% y el año cerraría en un nivel similar al de 2025",
-          "resumen": "Las consultoras estiman un IPC mensual cercano al 2%, con proyecciones que ubican la inflación anual de 2026 por debajo del 32%.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/proyectan-que-la-inflacion-de-noviembre-se-ubicaria-en-torno-al-2-y-el-ano-cerraria-en-un-nivel-nid30112026/",
-          "fuentes_extra": [
-            "Perfil"
-          ]
+          "titulo": "Las consultoras ven mejor actividad pero no se animan a proyectar más allá de octubre",
+          "resumen": "El mercado espera menos inflación y estabilidad en el dólar y las tasas, aunque mantiene cautela sobre el segundo semestre.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/14/aunque-creen-que-cedio-el-riesgo-politico-interno-las-predicciones-de-las-consultoras-no-van-mas-alla-de-octubre/"
         },
         {
-          "titulo": "El Banco Central publica el REM de noviembre: qué esperan los analistas para la inflación y el dólar",
-          "resumen": "El Relevamiento de Expectativas de Mercado ubica la inflación mensual en torno al 1,8% y proyecta un dólar cercano a $1.590 para fin de año.",
-          "fuente": "Río Negro",
-          "url": "https://www.rionegro.com.ar/economia/el-banco-central-publica-el-rem-de-noviembre-2026-que-esperan-los-analistas-para-la-inflacion-y-el-dolar-4825527/",
-          "fuentes_extra": []
+          "titulo": "Qué puede pasar con el dólar en diciembre, según consultoras y bancos",
+          "resumen": "Los privados proyectan un dólar que recupera lentamente sin traslado a precios, con el techo de la banda cerca de $2.033 a fin de año.",
+          "fuente": "El Destape",
+          "url": "http://www.eldestapeweb.com/economia/puede-pasar-dolar-diciembre-2026-argentina-consultoras-bancos-privados-20261210163205"
         },
         {
-          "titulo": "El dólar subió 9,1% en 2026, mientras que la inflación acumuló 26,3% en el mismo período",
-          "resumen": "El tipo de cambio mayorista pasó de $1.480 a $1.615 entre enero y noviembre, por debajo de la inflación acumulada hasta octubre.",
-          "fuente": "El Objetivo",
-          "url": "https://elobjetivo.com.ar/contenido/103278/el-dolar-subio-91-en-2026-mientras-que-la-inflacion-acumulo-un-263-en-el-mismo-p",
-          "fuentes_extra": []
+          "titulo": "La inflación mensual no perforaría el 1,5% en seis meses y el mercado ya le puso precio al dólar",
+          "resumen": "El REM del Banco Central ve la inflación anual de 2026 en torno al 31% de cara al dato nacional de noviembre que se publica el martes.",
+          "fuente": "El Destape",
+          "url": "http://www.eldestapeweb.com/economia/inflacion-mensual-no-perforaria-1-5-seis-meses-mercado-puso-precio-dolar-20261205124441"
         }
       ]
     },
@@ -53,25 +49,25 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Trump anuncia pausas de fuego para las fiestas: Putin y Zelenski aceptan altos el fuego parciales",
-          "resumen": "El plan contempla treguas del 31 de diciembre al 2 de enero y del 6 al 8 de enero; se negocia una tercera pausa para Navidad.",
-          "fuente": "GlobeTV",
-          "url": "https://globetv.app/news/world-news-24-hours-december-12-2026",
-          "fuentes_extra": []
+          "titulo": "Trump abre la cumbre del G20 en su resort de Doral con 34 delegaciones",
+          "resumen": "Comercio, guerra y paz dominan la agenda; Putin participaría por video y Xi Jinping tendría una cena privada con Trump.",
+          "fuente": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+          "fuentes_extra": [
+            "Yahoo News",
+            "AS/COA"
+          ]
         },
         {
-          "titulo": "Ataques rusos sobre Zaporiyia y coche bomba en Kyiv matan a civiles y a un general ucraniano",
-          "resumen": "Bombardeos a colectivos dejan cerca de 20 muertos y un atentado en la capital mata a un alto oficial; Ucrania atribuye el ataque a Rusia.",
-          "fuente": "Blue Virginia",
-          "url": "https://bluevirginia.us/2026/12/saturday-12-12-news-roundup/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "ISW: evaluación de la campaña ofensiva rusa del 12 de diciembre de 2026",
-          "resumen": "El Instituto para el Estudio de la Guerra analiza los avances rusos y las conversaciones de paz en el marco de las pausas propuestas.",
-          "fuente": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/92807",
-          "fuentes_extra": []
+          "titulo": "Zelensky respalda las treguas de fin de año propuestas por Trump y el Kremlin",
+          "resumen": "El acuerdo contempla pausas en los combates entre fin de diciembre y enero y el regreso de más de 3.400 prisioneros, aunque las fechas siguen en negociación.",
+          "fuente": "France 24",
+          "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
+          "fuentes_extra": [
+            "RTÉ",
+            "Kyiv Independent",
+            "Axios"
+          ]
         }
       ]
     },
@@ -79,25 +75,25 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Google lanzó en todo el mundo su agente de IA para el trabajo y sumará modelos de Anthropic y OpenAI",
-          "resumen": "El agente de Gemini ejecuta tareas de varios pasos en Gmail, Docs y Chat; los administradores ya pueden activar Claude Opus 5.5 y Sonnet 5.5.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/10/google-lanzo-en-todo-el-mundo-su-agente-de-ia-para-el-trabajo-y-sumara-modelos-de-anthropic-y-openai/",
-          "fuentes_extra": []
+          "titulo": "Google abre su plataforma Gemini empresarial a modelos de OpenAI y Anthropic",
+          "resumen": "Los administradores podrán invocar Claude Opus 5.5 y Sonnet 5.5 dentro de Gemini, con modelos de OpenAI llegando en preview.",
+          "fuente": "Business A.M.",
+          "url": "https://businessamlive.com/google-opens-gemini-platform-to-openai-anthropic-models-in-enterprise-ai-drive/",
+          "fuentes_extra": [
+            "BigGo Finance"
+          ]
         },
         {
-          "titulo": "La IA comienza a mejorarse por sí sola; Anthropic advierte que aumenta el riesgo de una catástrofe",
-          "resumen": "Anthropic elevó su calificación de riesgo para la investigación y el desarrollo automatizados en IA de bajo a incierto.",
-          "fuente": "La Jornada",
-          "url": "https://jornada.com.mx/noticia/2026/12/11/economia/la-ia-comienza-a-mejorarse-por-si-sola-anthropic-advierte-que-aumenta-el-riesgo-de-una-catastrofe",
-          "fuentes_extra": []
+          "titulo": "Cómo funciona el cifrado y por qué la IA preocupa a los criptógrafos",
+          "resumen": "Los avances de los modelos reavivan el debate sobre la seguridad de los sistemas criptográficos que protegen las comunicaciones.",
+          "fuente": "Scientific American",
+          "url": "https://scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried"
         },
         {
-          "titulo": "OpenAI presenta GPT-6.3 Astra y una declaración conjunta con Anthropic sobre criptografía",
-          "resumen": "La compañía anuncia su nuevo modelo y, junto a Anthropic, alerta sobre debilidades matemáticas halladas en la criptografía que protege internet.",
-          "fuente": "OpenAI",
-          "url": "https://openai.com/news/",
-          "fuentes_extra": []
+          "titulo": "Balance semanal de IA: precios, lanzamientos y movimientos de las grandes",
+          "resumen": "Un repaso a la semana del sector con cambios de precios en las APIs y nuevos lanzamientos de OpenAI, Google y Anthropic.",
+          "fuente": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-weekly-roundup-13-dec-2026-anthropic-2-17x-openai-9-of-9/"
         }
       ]
     },
@@ -105,25 +101,33 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Apple lanza las terceras betas públicas de iOS 27.3 y recorta las consultas diarias de Siri",
-          "resumen": "Las nuevas betas de iOS, iPadOS y macOS 27.3 limitan Siri a 20 consultas diarias; el iPhone Duo supera en ventas a los plegables de Samsung.",
-          "fuente": "Headlines Briefing",
-          "url": "https://headlinesbriefing.substack.com/p/technology-friday-december-11-2026",
-          "fuentes_extra": []
+          "titulo": "Francia desconecta de urgencia los sistemas del Tesoro tras un ciberataque",
+          "resumen": "La Dirección General del Tesoro sufrió un acceso no autorizado en la noche del 9 al 10 de diciembre, según el Ministerio de Economía francés.",
+          "fuente": "Xataka",
+          "url": "https://xataka.com/seguridad/francia-apaga-sistemas-informaticos-tesoro-ciberataque"
         },
         {
-          "titulo": "Android amplía la compatibilidad: varios celulares ya usan AirDrop para compartir con iPhone",
-          "resumen": "Galaxy S24, S25, S26, los plegables Z y el A56 pueden compartir archivos con iPhone vía AirDrop; Quick Share ya respalda fotos en Windows.",
-          "fuente": "La Verdad Noticias",
-          "url": "https://laverdadnoticias.com/futuro-ahora/gadgets-que-importan/android-celulares-usan-airdrop",
-          "fuentes_extra": []
+          "titulo": "WhatsApp lanza 'Scam Alert', su aviso contra estafas de desconocidos",
+          "resumen": "La función opcional usa un modelo en el dispositivo para pausar chats sospechosos y mostrar datos del remitente antes de responder.",
+          "fuente": "Expansión",
+          "url": "https://expansion.mx/tecnologia/2026/12/09/whatsapp-lanza-alerta-de-estafa-como-se-activa",
+          "fuentes_extra": [
+            "Digital Trends",
+            "Ámbito"
+          ]
+        },
+        {
+          "titulo": "Las gangas del día: Pixel 10a a mínimo histórico, GTA VI para PS5 y más",
+          "resumen": "La selección diaria de ofertas de tecnología de Xataka para el lunes 14 de diciembre.",
+          "fuente": "Xataka",
+          "url": "https://xataka.com/seleccion/gangas-dia-hoy-lunes-14-diciembre-pixel-10a-a-minimo-gta-vi-para-ps5-zelda-ocarina-of-time-switch-2"
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el domingo con una semana clave para el Gobierno: Milei viaja al G20 mientras Karina se queda negociando en el Congreso el Presupuesto 2027 y la reforma electoral. En la economía, las consultoras proyectan una inflación de noviembre en torno al dos por ciento y un dólar que subió más del nueve por ciento en el año, por debajo de los precios. En el mundo, Trump anunció pausas de fuego para las fiestas que Putin y Zelenski aceptaron, aunque siguen los ataques en Ucrania y asumió un nuevo gobierno en Israel. Y en tecnología e inteligencia artificial, Google lanzó su agente de Gemini para el trabajo sumando modelos de Anthropic y OpenAI, mientras Anthropic advierte que la IA empieza a mejorarse sola y eleva su alerta de riesgo. Que tengas un buen domingo.",
-    "texto_en": "Good morning Charly. Sunday opens with a key week for the government: Milei heads to the G20 while Karina stays in Buenos Aires negotiating the 2027 budget and the electoral reform in Congress. On the economy, analysts project November inflation around two percent and a dollar that rose over nine percent this year, still below prices. Abroad, Trump announced holiday ceasefire pauses that Putin and Zelensky accepted, though strikes continue in Ukraine and a new government took office in Israel. In tech and AI, Google rolled out its Gemini work agent worldwide, adding Anthropic and OpenAI models, while Anthropic warns that AI is starting to improve itself and has raised its risk alert. Have a good Sunday.",
+    "texto_es": "Buenos días Charly. Arranca una semana cargada en política. Javier Milei viaja a Estados Unidos para la cumbre del G20 mientras Karina se queda tomando el control de la agenda en la Casa Rosada, con la reforma electoral y el Presupuesto 2027 en el centro de la pelea en el Congreso. En economía, las consultoras ven una actividad algo mejor pero no se animan a proyectar más allá de octubre; esperan menos inflación y un dólar más tranquilo, y mañana martes llega el dato nacional de inflación de noviembre. En el plano internacional, Trump abre el G20 en su resort de Doral con 34 delegaciones, y Zelensky respaldó las treguas de fin de año propuestas por Trump y el Kremlin, que incluirían el regreso de más de tres mil cuatrocientos prisioneros. En inteligencia artificial, Google abrió su plataforma Gemini empresarial a modelos de OpenAI y Anthropic. Y en tecnología, Francia tuvo que desconectar de urgencia los sistemas del Tesoro tras un ciberataque, mientras WhatsApp estrena una alerta contra estafas. Que tengas un buen lunes.",
+    "texto_en": "Good morning Charly. It's a busy week in politics. Javier Milei is flying to the United States for the G20 summit while his sister Karina stays behind to run the political agenda from the Casa Rosada, with electoral reform and the 2027 budget at the center of the fight in Congress. On the economy, consultancies see slightly better activity but won't project beyond October; they expect lower inflation and a calmer dollar, and tomorrow brings the national inflation figure for November. Internationally, Trump is opening the G20 at his Doral resort with 34 delegations, and Zelensky has backed the year-end ceasefires proposed by Trump and the Kremlin, which would include the return of more than three thousand four hundred prisoners. In artificial intelligence, Google opened its enterprise Gemini platform to OpenAI and Anthropic models. And in tech, France had to urgently disconnect its Treasury systems after a cyberattack, while WhatsApp is rolling out a new scam alert. Have a good Monday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
