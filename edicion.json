@@ -1,24 +1,37 @@
 {
-  "fecha": "2026-12-14",
-  "fecha_larga": "Lunes 14 de diciembre de 2026",
+  "fecha": "2026-12-15",
+  "fecha_larga": "Martes 15 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei viaja al G20 y Karina se queda a tomar el control de la agenda política",
-          "resumen": "El Presidente parte a la cumbre del G20 en Estados Unidos mientras su hermana reordena la estrategia legislativa desde la Casa Rosada.",
-          "fuente": "Canal 26",
-          "url": "https://www.canal26.com/politica/2026/12/12/javier-milei-al-g20-y-karina-a-la-casa-rosada-el-gobierno-divide-su-agenda-en-una-semana-clave/",
-          "fuentes_extra": [
-            "Perfil"
-          ]
+          "titulo": "Milei cerró su participación en el G20 alineado con Trump en energía e IA",
+          "resumen": "El Presidente respaldó no condicionar la explotación de recursos no renovables y evitar la regulación preventiva de la inteligencia artificial.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/15/tras-la-cena-de-lideres-milei-cerrara-su-participacion-en-el-g20-apoyando-la-respuestas-de-trump-a-la-crisis-energetica-y-la-evolucion-de-la-ia/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Semana clave en el Congreso: el Gobierno empuja la reforma electoral y el Presupuesto 2027",
-          "resumen": "El oficialismo busca avanzar en Diputados con la suspensión de las PASO y el Presupuesto, con una reunión de referentes prevista para el martes.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-11-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261211072425"
+          "titulo": "El Senado define el acuerdo comercial con Estados Unidos entre dudas de los aliados",
+          "resumen": "El oficialismo busca sumar a las bancadas dialoguistas de cara a la sesión extraordinaria del jueves, junto al Presupuesto 2027 y el Súper RIGI.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/15/senado-los-aliados-dudan-sobre-el-acuerdo-comercial-con-los-estados-unidos-de-cara-al-recinto/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Río Negro: María Emilia Soria se bajó de la carrera a la gobernación y se reconfigura el mapa 2027",
+          "resumen": "La intendenta de General Roca, primera dirigente peronista en lanzarse, declinó su candidatura y abrió la disputa por el liderazgo opositor.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/15/rio-negro-maria-emilia-soria-se-bajo-de-la-carrera-por-la-gobernacion-y-se-reconfigura-el-mapa-electoral-para-2027/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Tensión en la CGT por el paro de cuatro horas: más gremios quieren endurecer las protestas",
+          "resumen": "Crece la interna sindical mientras sectores del movimiento obrero reclaman medidas de fuerza más duras contra el Gobierno.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -26,22 +39,34 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Las consultoras ven mejor actividad pero no se animan a proyectar más allá de octubre",
-          "resumen": "El mercado espera menos inflación y estabilidad en el dólar y las tasas, aunque mantiene cautela sobre el segundo semestre.",
+          "titulo": "El riesgo país se acercó de nuevo a los 1.000 puntos y el BCRA no compró dólares por tercer día",
+          "resumen": "La presión financiera persiste de cara a los vencimientos de deuda de enero y limita la acumulación de reservas del Banco Central.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/14/aunque-creen-que-cedio-el-riesgo-politico-interno-las-predicciones-de-las-consultoras-no-van-mas-alla-de-octubre/"
+          "url": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/",
+          "fuentes_extra": [
+            "Página/12"
+          ]
         },
         {
-          "titulo": "Qué puede pasar con el dólar en diciembre, según consultoras y bancos",
-          "resumen": "Los privados proyectan un dólar que recupera lentamente sin traslado a precios, con el techo de la banda cerca de $2.033 a fin de año.",
-          "fuente": "El Destape",
-          "url": "http://www.eldestapeweb.com/economia/puede-pasar-dolar-diciembre-2026-argentina-consultoras-bancos-privados-20261210163205"
+          "titulo": "El dólar minorista opera estable en los bancos mientras bajan las cotizaciones financieras",
+          "resumen": "El billete se mantiene sin grandes cambios en la city porteña y retroceden el MEP y el contado con liquidación.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/14/el-dolar-minorista-opera-estable-en-los-bancos-y-bajan-las-cotizaciones-financieras/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "La inflación mensual no perforaría el 1,5% en seis meses y el mercado ya le puso precio al dólar",
-          "resumen": "El REM del Banco Central ve la inflación anual de 2026 en torno al 31% de cara al dato nacional de noviembre que se publica el martes.",
-          "fuente": "El Destape",
-          "url": "http://www.eldestapeweb.com/economia/inflacion-mensual-no-perforaria-1-5-seis-meses-mercado-puso-precio-dolar-20261205124441"
+          "titulo": "Esta semana se conoce la inflación de noviembre, dato clave para la agenda del Gobierno",
+          "resumen": "El INDEC publica el IPC y el oficialismo espera confirmar una baja, mientras proyecta el número de diciembre.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/14/inflacion-de-noviembre-el-dato-que-se-conocera-esta-semana-y-que-se-proyecta-para-diciembre/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Estados Unidos anunció un acuerdo de cooperación tecnológica con Argentina en IA, energía nuclear y espacio",
+          "resumen": "El entendimiento abarca inteligencia artificial, energía nuclear y exploración espacial, en paralelo a la reunión de Caputo con Scott Bessent.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/14/estados-unidos-anuncio-un-acuerdo-de-cooperacion-tecnologica-con-argentina-ia-energia-nuclear-y-exploracion-espacial/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -49,25 +74,32 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Trump abre la cumbre del G20 en su resort de Doral con 34 delegaciones",
-          "resumen": "Comercio, guerra y paz dominan la agenda; Putin participaría por video y Xi Jinping tendría una cena privada con Trump.",
-          "fuente": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-          "fuentes_extra": [
-            "Yahoo News",
-            "AS/COA"
-          ]
+          "titulo": "Trump y Xi Jinping escucharon juntos 'Por una cabeza' de Gardel en la cena del G20 en Mar-a-Lago",
+          "resumen": "Los líderes de EEUU y China pausaron su recorrido por la alfombra roja antes de la cena, en una cumbre centrada en energía e IA.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/15/el-momento-en-el-que-donald-trump-y-xi-jinping-escucharon-juntos-por-una-cabeza-de-carlos-gardel-en-la-cena-del-g20/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Zelensky respalda las treguas de fin de año propuestas por Trump y el Kremlin",
-          "resumen": "El acuerdo contempla pausas en los combates entre fin de diciembre y enero y el regreso de más de 3.400 prisioneros, aunque las fechas siguen en negociación.",
+          "titulo": "Guerra híbrida: qué es, cómo funciona y dónde se está desarrollando",
+          "resumen": "Ciberataques, desinformación, drones, presión económica e IA definen una nueva forma de confrontación entre Estados.",
           "fuente": "France 24",
-          "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
-          "fuentes_extra": [
-            "RTÉ",
-            "Kyiv Independent",
-            "Axios"
-          ]
+          "url": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261215-guerra-h%C3%ADbrida-qu%C3%A9-es-c%C3%B3mo-funciona-y-d%C3%B3nde-se-est%C3%A1-desarrollando",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Chile instaló una avanzada en Campo de Hielo Sur para frenar el ingreso irregular de turistas desde Argentina",
+          "resumen": "El puesto permanecerá abierto durante todo el verano en la zona de frontera aún no demarcada entre ambos países.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/14/chile-instalo-una-avanzada-en-campo-de-hielo-sur-para-impedir-el-ingreso-irregular-de-turistas-desde-argentina/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Argentina designó como terroristas a cinco carteles mexicanos, del Sinaloa al del Noreste",
+          "resumen": "La resolución oficial incorporó a las agrupaciones del Golfo y del Noreste al registro de seguridad nacional.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/15/del-cartel-de-sinaloa-al-cartel-del-noreste-suman-cinco-organizaciones-criminales-mexicanas-designadas-como-terroristas-por-el-gobierno-argentino/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -75,25 +107,32 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Google abre su plataforma Gemini empresarial a modelos de OpenAI y Anthropic",
-          "resumen": "Los administradores podrán invocar Claude Opus 5.5 y Sonnet 5.5 dentro de Gemini, con modelos de OpenAI llegando en preview.",
-          "fuente": "Business A.M.",
-          "url": "https://businessamlive.com/google-opens-gemini-platform-to-openai-anthropic-models-in-enterprise-ai-drive/",
-          "fuentes_extra": [
-            "BigGo Finance"
-          ]
+          "titulo": "Google lanza un agente de Gemini gratuito capaz de llamar a negocios, reservar citas y hacer compras",
+          "resumen": "El asistente puede ejecutar tareas del mundo real por el usuario, desde gestionar reservas hasta concretar compras.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/15/google-lanza-un-agente-de-gemini-gratuito-capaz-de-llamar-a-negocios-reservar-citas-y-hacer-compras/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Cómo funciona el cifrado y por qué la IA preocupa a los criptógrafos",
-          "resumen": "Los avances de los modelos reavivan el debate sobre la seguridad de los sistemas criptográficos que protegen las comunicaciones.",
-          "fuente": "Scientific American",
-          "url": "https://scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried"
+          "titulo": "Anthropic sube a 'incierto' el riesgo de su IA más potente: ya no garantiza su control",
+          "resumen": "La compañía advierte además que la IA podría descubrir en un año las fallas del cifrado que protege internet.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/14/alerta-en-anthropic-sube-a-incierto-el-riesgo-de-su-ia-mas-potente-ya-no-pueden-garantizar-su-control/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Balance semanal de IA: precios, lanzamientos y movimientos de las grandes",
-          "resumen": "Un repaso a la semana del sector con cambios de precios en las APIs y nuevos lanzamientos de OpenAI, Google y Anthropic.",
-          "fuente": "FourWeekMBA",
-          "url": "https://fourweekmba.com/ai-weekly-roundup-13-dec-2026-anthropic-2-17x-openai-9-of-9/"
+          "titulo": "OpenAI crea Skydive, un asistente que maneja la PC con la voz sin teclado ni ratón",
+          "resumen": "La herramienta permite controlar la computadora por comandos de voz y ejecutar tareas sin periféricos tradicionales.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/14/adios-al-teclado-y-al-raton-openai-crea-un-asistente-que-maneja-la-pc-con-la-voz-se-llama-skydive/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Corea del Sur lanzó una IA gratuita para toda su población con modelos propios",
+          "resumen": "El Estado surcoreano ofrece acceso abierto a modelos desarrollados localmente para ciudadanos y empresas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/14/corea-del-sur-lanzo-una-ia-gratuita-para-toda-su-poblacion-con-modelos-propios/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -101,33 +140,39 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Francia desconecta de urgencia los sistemas del Tesoro tras un ciberataque",
-          "resumen": "La Dirección General del Tesoro sufrió un acceso no autorizado en la noche del 9 al 10 de diciembre, según el Ministerio de Economía francés.",
-          "fuente": "Xataka",
-          "url": "https://xataka.com/seguridad/francia-apaga-sistemas-informaticos-tesoro-ciberataque"
+          "titulo": "Qué es el 6G y en qué se diferencia del 5G para transporte y medicina",
+          "resumen": "La próxima generación de redes promete latencia y capacidad que habilitarán usos críticos en movilidad y salud.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/15/que-es-6g-y-como-se-usara-a-diferencia-del-5g-para-transporte-y-medicina/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "WhatsApp lanza 'Scam Alert', su aviso contra estafas de desconocidos",
-          "resumen": "La función opcional usa un modelo en el dispositivo para pausar chats sospechosos y mostrar datos del remitente antes de responder.",
-          "fuente": "Expansión",
-          "url": "https://expansion.mx/tecnologia/2026/12/09/whatsapp-lanza-alerta-de-estafa-como-se-activa",
-          "fuentes_extra": [
-            "Digital Trends",
-            "Ámbito"
-          ]
+          "titulo": "Microsoft solucionó el fallo de Azure que paralizó vuelos, empresas y países de todo el mundo",
+          "resumen": "La interrupción del servicio en la nube afectó operaciones globales antes de ser resuelta por la compañía.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/14/microsoft-soluciona-el-fallo-de-azure-que-paralizo-vuelos-empresas-y-paises-de-todo-el-mundo/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Las gangas del día: Pixel 10a a mínimo histórico, GTA VI para PS5 y más",
-          "resumen": "La selección diaria de ofertas de tecnología de Xataka para el lunes 14 de diciembre.",
-          "fuente": "Xataka",
-          "url": "https://xataka.com/seleccion/gangas-dia-hoy-lunes-14-diciembre-pixel-10a-a-minimo-gta-vi-para-ps5-zelda-ocarina-of-time-switch-2"
+          "titulo": "Apple lanzaría en 2027 la mayor cantidad de nuevos productos de su historia",
+          "resumen": "La empresa prepara un año récord de lanzamientos mientras defiende su apuesta por Siri con IA.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/14/apple-lanzaria-en-2027-la-mayor-cantidad-de-nuevos-productos-de-su-historia/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "DoorDash sufrió un ciberataque con IA que expuso unos 2,74 millones de correos y direcciones de entrega",
+          "resumen": "El incidente comprometió datos de contacto y entregas de usuarios de la plataforma de delivery.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/14/doordash-sufrio-un-ciberataque-con-ia-que-expuso-unos-274-millones-de-correos-y-direcciones-de-entrega/",
+          "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca una semana cargada en política. Javier Milei viaja a Estados Unidos para la cumbre del G20 mientras Karina se queda tomando el control de la agenda en la Casa Rosada, con la reforma electoral y el Presupuesto 2027 en el centro de la pelea en el Congreso. En economía, las consultoras ven una actividad algo mejor pero no se animan a proyectar más allá de octubre; esperan menos inflación y un dólar más tranquilo, y mañana martes llega el dato nacional de inflación de noviembre. En el plano internacional, Trump abre el G20 en su resort de Doral con 34 delegaciones, y Zelensky respaldó las treguas de fin de año propuestas por Trump y el Kremlin, que incluirían el regreso de más de tres mil cuatrocientos prisioneros. En inteligencia artificial, Google abrió su plataforma Gemini empresarial a modelos de OpenAI y Anthropic. Y en tecnología, Francia tuvo que desconectar de urgencia los sistemas del Tesoro tras un ciberataque, mientras WhatsApp estrena una alerta contra estafas. Que tengas un buen lunes.",
-    "texto_en": "Good morning Charly. It's a busy week in politics. Javier Milei is flying to the United States for the G20 summit while his sister Karina stays behind to run the political agenda from the Casa Rosada, with electoral reform and the 2027 budget at the center of the fight in Congress. On the economy, consultancies see slightly better activity but won't project beyond October; they expect lower inflation and a calmer dollar, and tomorrow brings the national inflation figure for November. Internationally, Trump is opening the G20 at his Doral resort with 34 delegations, and Zelensky has backed the year-end ceasefires proposed by Trump and the Kremlin, which would include the return of more than three thousand four hundred prisoners. In artificial intelligence, Google opened its enterprise Gemini platform to OpenAI and Anthropic models. And in tech, France had to urgently disconnect its Treasury systems after a cyberattack, while WhatsApp is rolling out a new scam alert. Have a good Monday.",
+    "texto_es": "Buenos días Charly. Arranca el martes 15 de diciembre con la política marcada por el G20 en Mar-a-Lago: Milei cerró su participación alineado con Trump en energía e inteligencia artificial, y hubo postal del día con Trump y Xi escuchando a Gardel antes de la cena. En el Congreso, el Senado define entre dudas el acuerdo comercial con Estados Unidos, con sesión extraordinaria el jueves. En la economía, el riesgo país volvió a coquetear con los mil puntos, el Banco Central sigue sin comprar dólares y esta semana se conoce la inflación de noviembre. En tecnología e IA, Google lanzó un agente de Gemini que llama, reserva y compra por vos, OpenAI presentó Skydive para manejar la computadora con la voz, y Anthropic encendió alertas sobre el control de su modelo más potente. Afuera, Chile reforzó la frontera en Campo de Hielo Sur. Buen día.",
+    "texto_en": "Good morning Charly. It's Tuesday, December 15th. Politics revolves around the G20 at Mar-a-Lago: Milei wrapped up his appearance aligned with Trump on energy and artificial intelligence, and there was a striking moment as Trump and Xi paused to listen to Gardel before dinner. In Congress, the Senate is weighing the trade deal with the United States amid doubts, with a special session set for Thursday. On the economy, country risk edged back toward a thousand points, the central bank still isn't buying dollars, and November inflation lands this week. In tech and AI, Google launched a free Gemini agent that calls, books and shops for you, OpenAI unveiled Skydive to run your PC by voice, and Anthropic raised flags about controlling its most powerful model. Abroad, Chile reinforced its border at the Southern Ice Field. Have a good one.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
