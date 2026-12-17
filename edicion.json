@@ -1,43 +1,33 @@
 {
-  "fecha": "2026-12-16",
-  "fecha_larga": "Miércoles 16 de diciembre de 2026",
+  "fecha": "2026-12-17",
+  "fecha_larga": "Jueves 17 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Maratónica sesión en Diputados: el Gobierno se encamina a suspender las PASO y debatirá la Ley Malvinas",
-          "resumen": "La Reforma Política, con media sanción del Senado, es la prioridad de la Casa Rosada; también se tratan biocombustibles.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/16/en-una-maratonica-sesion-en-diputados-el-gobierno-se-encamina-a-suspender-las-paso-y-debatira-la-ley-malvinas/",
-          "fuentes_extra": []
+          "titulo": "El Presupuesto 2027 llega al Senado: dólar a $1.847, inflación de 18% y fondos para universidades en disputa",
+          "resumen": "El oficialismo busca sancionar el Presupuesto 2027, que proyecta 4% de crecimiento y un dólar oficial de $1.847,60 a fin de año, con el monto universitario como principal pelea.",
+          "fuente": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com/latinoamerica/argentina/presupuesto-2027-en-el-senado-el-dolar-y-la-inflacion-que-preve-milei-y-que-cambia-para-las-universidades/",
+          "fuentes_extra": [
+            "El Cronista"
+          ]
         },
         {
-          "titulo": "Ante empresarios de EEUU, Milei vaticinó su reelección y dijo que \"destruirá\" el riesgo país",
-          "resumen": "En el cierre del CEO Forum of the Americas, tras el G20, destacó la inflación de noviembre con tono electoral.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/16/ante-empresarios-de-eeuu-milei-vaticino-su-reeleccion-minimizo-sus-puteadas-y-dijo-que-destruira-el-riesgo-pais/",
-          "fuentes_extra": []
+          "titulo": "Milei convocó a sesiones extraordinarias por decreto: Presupuesto 2027, reforma electoral y Súper RIGI en el temario",
+          "resumen": "El Gobierno llamó a extraordinarias durante todo diciembre mediante el Decreto 1433/2026, con un temario que incluye el Presupuesto, la reforma electoral y el Súper RIGI.",
+          "fuente": "Ámbito",
+          "url": "https://www.ambito.com/politica/por-decreto-javier-milei-convoco-sesiones-extraordinarias-presupuesto-2027-la-reforma-electoral-y-el-super-rigi-el-temario-n6350630",
+          "fuentes_extra": [
+            "iProfesional"
+          ]
         },
         {
-          "titulo": "El Gobierno promulgó la Ley de Discapacidad: cuáles son los cambios clave",
-          "resumen": "Tras los cambios exigidos por la oposición, fija reglas permanentes de coberturas, prestaciones y compensaciones a prestadores.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/16/el-gobierno-promulgo-la-ley-de-discapacidad-cuales-son-los-cambios-clave/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Los bancarios se suman al paro de cuatro horas de la CGT del 21 de diciembre",
-          "resumen": "El gremio de Sergio Palazzo no atenderá al público de 13 a 15 y hará una interrupción de 13 a 17.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/16/los-bancarios-se-suman-al-paro-de-la-gct-de-cuatro-horas-el-21-de-diciembre-y-no-atenderan-al-publico-de-13-a-15/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "El crimen de Ramiro en San Fernando se mete en la discusión electoral, pero el Gobierno muestra cautela",
-          "resumen": "El niño de 10 años murió baleado en una plaza; en la Casa Rosada responsabilizan a Kicillof por la seguridad.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/16/el-crimen-de-ramiro-en-san-fernando-se-mete-en-la-discusion-electoral-pero-el-gobierno-muestra-cautela/",
+          "titulo": "Balance legislativo 2026: el Congreso le sancionó a Milei el 55% de sus leyes, la mayor proporción desde 2003",
+          "resumen": "Pese a las tensiones, el oficialismo logró el mayor nivel de aprobación de su agenda legislativa en más de dos décadas.",
+          "fuente": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/congreso-2026-el-nido-de-ratas-le-sanciono-a-milei-el-55-de-sus-leyes-la-mayor-proporcion-desde-2003/",
           "fuentes_extra": []
         }
       ]
@@ -46,40 +36,29 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "El mercado celebró la desinflación y mira su impacto en el poder adquisitivo y la imagen presidencial",
-          "resumen": "El dato de inflación de noviembre reavivó el optimismo financiero de cara al año electoral.",
+          "titulo": "El BCRA hizo su mayor compra de dólares del mes y las reservas superaron los US$50.000 millones",
+          "resumen": "El Banco Central adquirió USD 101 millones y las reservas brutas treparon a su nivel más alto desde principios de noviembre.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/16/el-mercado-celebro-la-desinflacion-y-mira-de-cerca-su-impacto-en-el-poder-adquisitivo-y-la-imagen-presidencial/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Las principales proyecciones del FMI para la Argentina en 2027",
-          "resumen": "El organismo publicó estimaciones de inflación y actividad, y advirtió riesgos de dólar, deuda y tensión electoral.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/16/inflacion-actividad-economica-y-proyecciones-las-principales-proyecciones-del-fmi-para-la-argentina-en-2027/",
+          "url": "https://www.infobae.com/economia/2026/12/15/el-banco-central-realizo-la-mayor-compra-de-dolares-del-mes-y-las-reservas-superaron-los-usd-50000-millones/",
           "fuentes_extra": [
-            "Infobae (riesgos FMI 2027)"
+            "Noticias Argentinas",
+            "Diario Panorama"
           ]
         },
         {
-          "titulo": "Los tres factores que blindaron a la Argentina frente a la caída global y bajaron el riesgo país",
-          "resumen": "El riesgo país se ubicó en torno a 947 puntos tras un nuevo retroceso en las últimas jornadas.",
+          "titulo": "El dólar bajó por primera vez en casi dos semanas pese a la presión devaluatoria del real brasileño",
+          "resumen": "El mayorista cerró en torno a $1.625 en una jornada de mayor distensión cambiaria, acumulando dos bajas consecutivas.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/16/los-tres-factores-que-blindaron-a-la-argentina-frente-a-la-caida-global-y-potenciaron-la-baja-del-riesgo-pais/",
-          "fuentes_extra": []
+          "url": "https://www.infobae.com/economia/2026/12/15/el-dolar-bajo-por-primera-vez-en-casi-dos-semanas-pese-a-la-tendencia-devaluatoria-del-real-brasileno/",
+          "fuentes_extra": [
+            "Ámbito"
+          ]
         },
         {
-          "titulo": "Una startup de EEUU operará el data center de IA en la Patagonia que comandará Pampa Energía",
-          "resumen": "El proyecto suma inversión tecnológica y energética en el sur argentino.",
+          "titulo": "El riesgo país cayó tras el encuentro de Caputo con Bessent y las acciones argentinas subieron hasta 7% en Wall Street",
+          "resumen": "La reunión del ministro de Economía con el secretario del Tesoro estadounidense impulsó un rally de los activos argentinos.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/16/una-startup-de-eeuu-es-la-elegida-para-construir-y-operar-el-data-center-de-ia-en-la-patagonia-que-comandara-pampa-energia/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Las ventas de 0 km se encaminan a cerrar el mejor diciembre de los últimos 6 años",
-          "resumen": "El mercado automotor muestra luces y sombras pero termina el año con fuerte repunte de patentamientos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/16/luces-y-sombras-del-mercado-de-autos-las-ventas-de-0-km-se-encaminan-a-cerrar-el-mejor-diciembre-de-los-ultimos-6-anos/",
+          "url": "https://www.infobae.com/economia/2026/12/15/el-riesgo-pais-cayo-tras-el-encuentro-entre-caputo-con-bessent-y-las-acciones-argentinas-subieron-hasta-7-en-wall-street/",
           "fuentes_extra": []
         }
       ]
@@ -88,32 +67,33 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Witkoff y Kushner llegaron a Bielorrusia para supervisar el canje de prisioneros entre Rusia y Ucrania",
-          "resumen": "El acuerdo alcanzará a 3.404 militares; coincidió con un ataque ruso con misiles sobre Kiev que dejó al menos siete muertos.",
+          "titulo": "Israel bombardeó \"por accidente\" a cascos azules de la ONU en Siria: cuatro militares nepalíes muertos",
+          "resumen": "La UE pidió una investigación exhaustiva y exigió a Israel respetar la zona de separación en el sur de Siria, mientras Damasco habló de violación de su soberanía.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/16/en-medio-de-nuevos-ataques-witkoff-y-kushner-viajan-a-bielorrusia-para-supervisar-el-canje-de-prisioneros-entre-rusia-y-ucrania/",
-          "fuentes_extra": []
+          "url": "https://www.infobae.com/america/agencias/2026/12/16/la-ue-toma-nota-del-caracter-accidental-del-bombardeo-israeli-que-ha-matado-a-cuatro-cascos-azules-en-siria/",
+          "fuentes_extra": [
+            "The Objective",
+            "SANA"
+          ]
         },
         {
-          "titulo": "Qatar y Estados Unidos reforzaron su coordinación diplomática para la seguridad en Medio Oriente",
-          "resumen": "Los mandatarios se reunieron al margen del G20 ante las amenazas de Irán sobre el golfo Pérsico.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/16/qatar-y-estados-unidos-reforzaron-su-coordinacion-diplomatica-para-reducir-las-tensiones-y-mejorar-la-seguridad-en-medio-oriente/",
-          "fuentes_extra": []
+          "titulo": "Rusia y Ucrania acuerdan treguas de fin de año, pero el Kremlin descarta negociar la paz antes de 2027",
+          "resumen": "Moscú anunció altos el fuego de 48 horas para las fiestas y Trump dijo evaluar pausas adicionales, aunque Peskov admitió que no hay fecha para retomar las negociaciones.",
+          "fuente": "Proceso",
+          "url": "https://www.proceso.com.mx/internacional/2026/12/14/habra-tregua-entre-rusia-y-ucrania-por-fiestas-de-fin-de-ano-385429.html",
+          "fuentes_extra": [
+            "The Objective"
+          ]
         },
         {
-          "titulo": "Una empresa rusa usó inteligencia artificial para reclutar extranjeros y enviarlos a combatir en Ucrania",
-          "resumen": "Anthropic, OpenAI y Meta denunciaron una operación dirigida a personas vulnerables de hasta 20 países.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/16/una-empresa-rusa-utilizo-inteligencia-artificial-para-reclutar-a-extranjeros-y-enviarlos-a-combatir-en-ucrania/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Hezbollah convocó a una protesta masiva en Beirut y anunció un discurso de su líder Naim Qasem",
-          "resumen": "La milicia chiíta cuestionará la incautación de más de media tonelada de explosivos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/16/el-grupo-terrorista-hezbollah-convoco-a-una-protesta-masiva-en-beirut-para-el-domingo-y-anuncio-un-discurso-de-su-lider-naim-qasem/",
-          "fuentes_extra": []
+          "titulo": "Venezuela anuncia la liberación de presos políticos y Trump reivindica la operación militar contra Maduro",
+          "resumen": "La presidenta interina Delcy Rodríguez anunció indultos para cerca de mil personas, casi un año después de la captura de Nicolás Maduro por fuerzas estadounidenses.",
+          "fuente": "El Nacional",
+          "url": "https://www.elnacional.com/2026/12/trump-reivindico-operacion-militar-contra-maduro-y-cuestiono-la-diplomacia-de-biden-hacia-venezuela/",
+          "fuentes_extra": [
+            "Confirmado",
+            "El Estímulo"
+          ]
         }
       ]
     },
@@ -121,39 +101,34 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Un estudio revela que los agentes de IA se distraen con los videojuegos y olvidan sus tareas",
-          "resumen": "La investigación expone límites de autonomía y foco en los agentes autónomos actuales.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/estudio-revela-que-los-agentes-de-ia-se-distraen-con-los-videojuegos-e-incluso-se-olvidan-de-sus-tareas/",
-          "fuentes_extra": []
+          "titulo": "OpenAI lanza GPT-6.3 Astra en medio de llamados a frenar la carrera de la IA",
+          "resumen": "El nuevo modelo se ubicó segundo en el ranking de Artificial Analysis, solo detrás de Claude Fable 5.2 de Anthropic, y llega menos de un mes después de su predecesor.",
+          "fuente": "France 24",
+          "url": "https://www.france24.com/es/minuto-a-minuto/20261214-openai-lanza-un-nuevo-modelo-en-medio-de-llamados-a-frenar-la-carrera-de-la-ia",
+          "fuentes_extra": [
+            "Bloomberg",
+            "Yahoo Noticias"
+          ]
         },
         {
-          "titulo": "Google lanzó Lyria 4, una IA que crea canciones y edita letras o instrumentos por partes",
-          "resumen": "El modelo permite composición musical granular y edición segmentada de pistas.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/google-lanzo-lyria-4-una-ia-que-crea-canciones-y-edita-letras-o-instrumentos-por-partes/",
-          "fuentes_extra": []
+          "titulo": "En el G20 de Miami, Trump rechazó regular la IA y Milei se alineó: \"Para innovar hay que ser libres\"",
+          "resumen": "Estados Unidos y Argentina defendieron la autorregulación, mientras Europa, Canadá y Brasil exigieron reglas comunes para frenar la carrera tecnológica.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/en-el-cierre-del-g20-milei-rechazo-la-regulacion-de-la-inteligencia-artificial-para-innovar-hay-que-nid15122026/",
+          "fuentes_extra": [
+            "Yahoo Noticias",
+            "Mangas Verdes"
+          ]
         },
         {
-          "titulo": "La ONU identificó los 10 riesgos de la IA para los niños",
-          "resumen": "El informe alerta sobre privacidad, manipulación y seguridad en el uso infantil de sistemas de IA.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/como-afecta-la-ia-a-los-ninos-estos-son-los-10-riesgos-que-acaba-de-identificar-la-onu/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "170 escritores exigen que las plataformas dejen de llamar \"libros\" al contenido generado por IA",
-          "resumen": "El reclamo busca distinguir la autoría humana del material producido automáticamente.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/170-escritores-exigen-que-las-plataformas-dejen-de-llamar-libros-al-contenido-generado-por-ia/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Wikipedia enfrenta un doble problema: equipos que cuestan el triple y bots de IA que saturan su web",
-          "resumen": "El tráfico automatizado y los costos operativos tensionan a la enciclopedia libre.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/wikipedia-enfrenta-un-doble-problema-sus-equipos-cuestan-el-triple-y-los-bots-de-ia-saturan-su-web/",
-          "fuentes_extra": []
+          "titulo": "Project Vellum: Meta planeaba comprar y destruir millones de libros para entrenar su IA",
+          "resumen": "Documentos judiciales revelan que Meta consideró gastar hasta USD 80 millones en escanear libros físicos para alimentar su familia de modelos Muse Spark.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia",
+          "fuentes_extra": [
+            "El Destape",
+            "Yahoo Noticias"
+          ]
         }
       ]
     },
@@ -161,46 +136,40 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Las acciones de Nvidia caen a su nivel más bajo desde mayo de 2025",
-          "resumen": "El retroceso reaviva las dudas sobre la valuación del sector ligado a la IA.",
+          "titulo": "Nvidia suspende envíos de chips de IA a China pese a que no están restringidos por EE.UU.",
+          "resumen": "La compañía frenó la venta de varios productos como el L20 y el RTX Pro 6000D que cumplen las normas de exportación, en medio de la presión política en Washington.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/acciones-de-nvidia-caen-a-su-nivel-mas-bajo-desde-mayo-de-2025/",
-          "fuentes_extra": []
+          "url": "https://www.infobae.com/tecno/2026/12/15/nvidia-suspende-envios-de-chips-de-ia-a-china-pese-a-que-no-estan-restringidos-por-ee-uu/",
+          "fuentes_extra": [
+            "CNBC",
+            "Xataka"
+          ]
         },
         {
-          "titulo": "SpaceX compró frecuencias de 800 MHz para que Starlink sea operadora de celulares en EEUU",
-          "resumen": "La movida apunta a conectividad móvil directa desde satélite en Estados Unidos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/spacex-compro-frecuencias-de-800-mhz-para-que-starlink-sea-operadora-de-celulares-en-estados-unidos/",
-          "fuentes_extra": []
+          "titulo": "Apple lanza iOS 27.3: app Salud rediseñada con \"edad biológica\", nuevas funciones de Siri AI y límites de uso",
+          "resumen": "La actualización estrena una pestaña Longevidad, control del hogar por voz y topes diarios para las funciones de Apple Intelligence que dependen de servidores.",
+          "fuente": "Applesfera",
+          "url": "https://www.applesfera.com/ios/oficial-apple-lanza-ios-27-3-estas-todas-novedades-que-llegan-al-iphone",
+          "fuentes_extra": [
+            "MacRumors",
+            "Xataka Móvil"
+          ]
         },
         {
-          "titulo": "Microsoft rehace la app de Xbox para PC: abre 84% más rápido y usa menos RAM",
-          "resumen": "La reescritura mejora rendimiento y consumo de memoria en Windows.",
+          "titulo": "WhatsApp prueba Zaps: fotos y videos con cámara rápida que desaparecen en un día",
+          "resumen": "La nueva función, detectada en la beta para Android, se suma a la integración con Google Calendar y Outlook para programar llamadas.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/microsoft-rehace-la-app-de-xbox-para-pc-ahora-abre-un-84-mas-rapido-y-usa-mucho-menos-memoria-ram/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Un protocolo del MIT resolvería uno de los mayores problemas de las supercomputadoras cuánticas",
-          "resumen": "El sistema QPA combina copias ruidosas de un estado cuántico para obtener una versión más limpia.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/16/un-protocolo-del-mit-resolveria-uno-de-los-mayores-problemas-de-las-supercomputadoras-del-futuro/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y Gemini",
-          "resumen": "La actualización renueva la interfaz y suma al asistente Gemini en el auto.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
-          "fuentes_extra": []
+          "url": "https://www.infobae.com/tecno/2026/12/17/whatsapp-tiene-ahora-fotos-y-videos-que-desaparecen-en-un-dia-nueva-funcion-con-camara/",
+          "fuentes_extra": [
+            "WABetaInfo"
+          ]
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el miércoles con el Congreso en el centro de la escena: Diputados debate una maratónica sesión en la que el Gobierno se encamina a suspender las PASO y tratar la Ley Malvinas. Milei, de vuelta del G20, les dijo a empresarios estadounidenses que va por la reelección y que va a destruir el riesgo país, que ya bajó a la zona de los novecientos cincuenta puntos. En lo económico, el mercado festejó la desinflación de noviembre y el Fondo publicó sus proyecciones para la Argentina en 2027, con advertencias sobre dólar, deuda y el año electoral. En el mundo, Witkoff y Kushner viajaron a Bielorrusia para supervisar un canje de más de tres mil prisioneros entre Rusia y Ucrania, en medio de un nuevo ataque con misiles sobre Kiev. Y en tecnología, las acciones de Nvidia cayeron a su nivel más bajo en más de un año, mientras Google presentó Lyria 4 y la ONU alertó sobre diez riesgos de la inteligencia artificial para los chicos. Que tengas un buen día.",
-    "texto_en": "Good morning Charly. The week's midpoint opens with Congress in focus: the lower house is holding a marathon session where the government looks set to suspend the primary elections and debate the Malvinas law. Back from the G20, Milei told US business leaders he is aiming for reelection and vowed to destroy the country risk index, which has already fallen to around nine hundred and fifty points. On the economy, markets cheered November's slowing inflation, while the IMF released its 2027 forecasts for Argentina, flagging risks tied to the dollar, debt and the election year. Abroad, Witkoff and Kushner traveled to Belarus to oversee a prisoner swap of more than three thousand troops between Russia and Ukraine, amid a fresh missile strike on Kyiv. And in tech, Nvidia shares dropped to their lowest level in over a year, Google unveiled Lyria 4, and the UN warned of ten risks that artificial intelligence poses to children. Have a great day.",
+    "texto_es": "Buenos días Charly. Hoy, jueves 17 de diciembre, el Presupuesto 2027 llega al Senado: el proyecto proyecta un crecimiento del cuatro por ciento, una inflación del dieciocho y un dólar oficial cerca de los mil ochocientos cincuenta pesos, con los fondos universitarios como principal pelea. En la economía, buenas noticias: el Banco Central hizo su mayor compra de dólares del mes y las reservas superaron los cincuenta mil millones, mientras el dólar bajó y el riesgo país cayó tras la reunión de Caputo con Bessent. En el mundo, Israel bombardeó por accidente a cascos azules de la ONU en Siria y mató a cuatro militares nepalíes; Rusia y Ucrania acordaron treguas de fin de año, pero Moscú descarta negociar la paz antes de dos mil veintisiete. En inteligencia artificial, OpenAI lanzó su modelo GPT seis punto tres Astra, y en el G20 de Miami, Trump y Milei rechazaron regular la IA frente a una Europa que pide reglas comunes. Y en tecnología, Nvidia frenó la venta de chips a China y Apple lanzó iOS veintisiete punto tres con una app de salud rediseñada. Que tengas un buen día.",
+    "texto_en": "Good morning Charly. Today, Thursday December seventeenth, Argentina's 2027 budget reaches the Senate, projecting four percent growth, eighteen percent inflation and an official dollar near eighteen hundred and fifty pesos, with university funding the main fight. On the economy, good news: the Central Bank made its biggest dollar purchase of the month and reserves topped fifty billion, while the dollar fell and country risk dropped after Caputo met with Bessent. Abroad, Israel accidentally bombed UN peacekeepers in Syria, killing four Nepali soldiers; Russia and Ukraine agreed to year-end truces, but Moscow rules out peace talks before twenty twenty-seven. In artificial intelligence, OpenAI released its GPT six point three Astra model, and at the Miami G20, Trump and Milei rejected regulating AI while Europe pushed for common rules. In tech, Nvidia halted AI chip shipments to China and Apple released iOS twenty-seven point three with a redesigned health app. Have a great day.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
