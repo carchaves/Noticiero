@@ -1,25 +1,23 @@
 {
-  "fecha": "2026-12-18",
-  "fecha_larga": "Viernes 18 de diciembre de 2026",
+  "fecha": "2026-12-19",
+  "fecha_larga": "Sábado 19 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei entra en una etapa decisiva: economía, desaprobación y desafíos políticos rumbo a 2027",
-          "resumen": "El Gobierno encara un período determinante para su programa, con la agenda de reformas y las presidenciales de 2027 como ejes.",
-          "fuente": "Diario Las Américas",
-          "url": "https://www.diariolasamericas.com/america-latina/milei-entra-una-etapa-decisiva-economia-desaprobacion-y-desafios-politicos-argentina-n5406681",
+          "titulo": "El Senado aprobó con cambios el Presupuesto 2027 y el Súper RIGI, que vuelven a Diputados, y sancionó la Ley Hojarasca",
+          "resumen": "La Cámara alta dio media sanción con modificaciones al Presupuesto y al régimen de inversiones, mientras el oficialismo postergó el debate del pacto comercial con Washington.",
+          "fuente": "El Destape",
+          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-18-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261218072338",
           "fuentes_extra": []
         },
         {
-          "titulo": "Milei y sus medidas de Gobierno en vivo: anuncios, decisiones y repercusiones",
-          "resumen": "Seguimiento minuto a minuto de los anuncios oficiales y la agenda legislativa del oficialismo en diciembre.",
+          "titulo": "Diputados aprobó el proyecto de Defensa de la Soberanía Nacional, la llamada Ley Malvinas",
+          "resumen": "La Cámara baja avanzó con la iniciativa en una jornada de fuerte actividad legislativa de cierre de año.",
           "fuente": "El Destape",
-          "url": "http://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-domingo-13-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261213101211",
-          "fuentes_extra": [
-            "Noticias Argentinas"
-          ]
+          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-17-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261217072349",
+          "fuentes_extra": []
         }
       ]
     },
@@ -27,31 +25,26 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Dólar hoy: a cuánto cotiza este viernes 18 de diciembre",
-          "resumen": "El blue opera en torno a $1.675/$1.695 y el oficial del Banco Nación a $1.595/$1.645, con el mayorista cerca de $1.642.",
-          "fuente": "Ámbito",
-          "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-18-diciembre-n6357243",
+          "titulo": "Argentina entró en recesión técnica: el PBI cayó 1,6% en el tercer trimestre",
+          "resumen": "El INDEC confirmó la contracción mientras Milei, desde Miami, sostuvo que el país 'continúa creciendo'.",
+          "fuente": "ABC Color",
+          "url": "https://abc.com.py/internacionales/2026/12/17/milei-afirma-que-argentina-continua-creciendo-en-2026-pese-a-entrar-en-recesion-tecnica",
           "fuentes_extra": [
-            "El Cronista",
-            "Clarín",
-            "El Destape"
+            "López Dóriga"
           ]
+        },
+        {
+          "titulo": "El dólar arrancó diciembre al alza y tocó un nuevo máximo nominal",
+          "resumen": "El mayorista escaló por encima de los $1.600 al comienzo del mes, aunque se mantiene por debajo del techo de la banda cambiaria.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/01/el-dolar-arranco-diciembre-al-alza-y-toco-un-nuevo-maximo-nominal/",
+          "fuentes_extra": []
         },
         {
           "titulo": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas",
-          "resumen": "El REM del BCRA proyecta el mayorista promedio de diciembre en torno a $1.616 y una inflación anual cercana al 31%.",
+          "resumen": "El mercado proyecta una inflación cercana al 31% acumulada en el año y un dólar promedio en torno a $1.616 para diciembre, según el REM del BCRA.",
           "fuente": "Infobae",
           "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
-          "fuentes_extra": [
-            "Bloomberg Línea",
-            "El Argentino"
-          ]
-        },
-        {
-          "titulo": "A cuánto puede subir el dólar en diciembre sin intervención, según la nueva banda cambiaria",
-          "resumen": "El mayorista se mantiene bastante por debajo del techo de la banda, cercano a los $2.000.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/a-cuanto-puede-subir-el-dolar-en-diciembre-2026-sin-intervencion-del-gobierno-segun-la-nueva-banda-nid02122026/",
           "fuentes_extra": []
         }
       ]
@@ -60,26 +53,26 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Rusia defiende la guerra contra Ucrania en el cierre del G20 mientras Trump se ofrece a mediar",
-          "resumen": "En la cumbre de Miami, Lavrov acusó a Zelenski y Putin, por videollamada, negó la invasión; la declaración final evitó mencionar la guerra.",
-          "fuente": "La Tercera",
-          "url": "https://www.latercera.com/mundo/noticia/rusia-defiende-la-guerra-contra-ucrania-en-la-jornada-final-del-g20-mientras-trump-se-ofrece-a-mediar-entre-putin-y-zelensky/",
-          "fuentes_extra": [
-            "Yahoo Noticias"
-          ]
-        },
-        {
-          "titulo": "La guerra en Ucrania y las críticas al proteccionismo marcan el inicio de la cumbre del G20 en EE. UU.",
-          "resumen": "El encuentro arrancó en Miami con tensiones entre los líderes por Ucrania y por el giro proteccionista de Washington.",
-          "fuente": "France 24",
-          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-la-guerra-en-ucrania-y-las-cr%C3%ADticas-al-proteccionismo-marcan-el-inicio-de-la-cumbre-del-g20-en-ee-uu",
+          "titulo": "Rusia y Ucrania iniciaron un intercambio de prisioneros de varios días mediado por EE.UU. y Emiratos",
+          "resumen": "Cada bando liberó a 500 prisioneros de guerra al abrir el canje, mientras Putin dijo estar abierto a un acuerdo de paz bajo ciertas condiciones.",
+          "fuente": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/16/headlines",
           "fuentes_extra": []
         },
         {
-          "titulo": "G20 en Miami: Ucrania y Rusia acuerdan una tregua para Navidad",
-          "resumen": "Trump anunció una pausa de hostilidades entre el 24 y el 26 de diciembre, confirmada por ambas partes.",
-          "fuente": "Directorio Cubano",
-          "url": "https://www.directoriocubano.info/acontecer/g20-miami-tregua-navidad-ucrania-actualizacion-20261214/",
+          "titulo": "Venezuela: la presidenta en ejercicio Delcy Rodríguez anunció el indulto a más de 1.000 presos",
+          "resumen": "Lo describió como el mayor perdón presidencial de la historia del país; en paralelo, un juez de Nueva York cuestionó la inmunidad soberana alegada por Maduro.",
+          "fuente": "Democracy Now",
+          "url": "https://www.democracynow.org/2026/12/16/headlines",
+          "fuentes_extra": [
+            "UPI"
+          ]
+        },
+        {
+          "titulo": "Gaza: avanza el acuerdo sobre fuerza policial civil impulsado por la 'Junta de Paz'",
+          "resumen": "El organismo que gobernará el enclave en lugar de Hamas firmó un pacto sobre seguridad; el entrenamiento de la nueva policía civil arrancaría en enero.",
+          "fuente": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/",
           "fuentes_extra": []
         }
       ]
@@ -88,26 +81,26 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Cuatro estados de EE. UU. demandan a OpenAI, Anthropic y Google por modelos de IA de alto riesgo",
-          "resumen": "Fiscales de Nuevo México, Rhode Island, Kentucky y New Hampshire piden frenar nuevos modelos hasta que se certifique su seguridad.",
-          "fuente": "Que.es",
-          "url": "https://que.es/2026/12/16/demanda-estados-ia-openai-meta",
-          "fuentes_extra": [
-            "La Ecuación Digital"
-          ]
-        },
-        {
-          "titulo": "OpenAI lanza GPT-6.3 Astra, Anthropic saca Claude Duet de preview y Google despliega los Gemini minis",
-          "resumen": "Semana intensa de lanzamientos: agentes de correo y calendario, modelos de trabajo prolongado y asistentes específicos.",
+          "titulo": "OpenAI lanzó GPT-6.3 Astra con comprensión nativa de audio y video",
+          "resumen": "El nuevo modelo suma procesamiento multimodal y mayor capacidad de trabajo autónomo; ChatGPT también intervendrá antes ante conversaciones de riesgo.",
           "fuente": "Open Data Science",
           "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Diciembre de 2026: subidas de precio y menos modelos en las grandes IA",
-          "resumen": "OpenAI, Google y Anthropic retiran modelos de sus APIs y encarecen tarifas en un mes de reacomodamiento.",
-          "fuente": "Foro3D",
-          "url": "https://foro3d.com/2026/diciembre/diciembre-de-2026-subidas-de-precio-y-menos-modelos-en-las-grandes-ia.html",
+          "titulo": "Anthropic sacó Claude Duet del preview de investigación y advirtió sobre riesgos de la IA autónoma",
+          "resumen": "Duet quedó disponible sin lista de espera para suscriptores Pro, Max, Ultra y Team; la empresa dijo que ya no puede describir como bajo el riesgo catastrófico de la I+D automatizada.",
+          "fuente": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+          "fuentes_extra": [
+            "Open Data Science"
+          ]
+        },
+        {
+          "titulo": "Google habilitó su agente Gemini para clientes empresariales en todo el mundo",
+          "resumen": "El despliegue global del agente se suma a nuevos lanzamientos de Google en ciberseguridad (Titanium) y en IA biomédica.",
+          "fuente": "Info-Tech",
+          "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
           "fuentes_extra": []
         }
       ]
@@ -116,30 +109,32 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Nvidia cierra el grifo de chips de IA a China, incluso los que cumplen las normas de EE. UU.",
-          "resumen": "La compañía frenó envíos de varios modelos (L20, RTX Pro 5000/6000D) pese a que Washington los permite, según Reuters.",
+          "titulo": "Nvidia perdió a Jensen Huang once días y su acción se desplomó",
+          "resumen": "El episodio reavivó el debate sobre cuántas tecnológicas dependen en exceso de su CEO; la acción acumula una fuerte caída en el año.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/nvidia-cierra-grifo-chips-ia-a-china-incluso-cumplen-normas-exportacion-eeuu",
-          "fuentes_extra": [
-            "Infobae",
-            "TechCrunch"
-          ]
+          "url": "https://www.xataka.com/empresas-y-economia/nvidia-perdio-a-huang-durante-once-dias-su-accion-se-desplomo-repasamos-que-otras-tecnologicas-dependen-demasiado-su-ceo",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Apple lanza iOS 27.3 con una app Salud rediseñada que calcula tu 'edad biológica'",
-          "resumen": "La nueva pestaña Longevidad usa datos del Apple Watch (VO₂ máx., sueño, frecuencia cardíaca) para estimar la edad biológica.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
-          "fuentes_extra": [
-            "Applesfera"
-          ]
+          "titulo": "Los televisores Samsung recibirán HDR10+ Gaming para jugar en la nube",
+          "resumen": "Samsung y Nvidia acordaron llevar HDR10+ Gaming y HDR10+ Adaptive a GeForce NOW, con lanzamiento previsto para la primera mitad de 2027.",
+          "fuente": "Xataka México",
+          "url": "https://www.xataka.com.mx/territorio-samsung-mexico/televisores-samsung-recibiran-mejora-para-jugar-nube-asi-funcionara-hdr10-gaming",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Apple se llevó 'el gordo' en los Premios Xataka 2026 con siete galardones",
+          "resumen": "La marca dominó la edición anual de premios tecnológicos, con Samsung y equipos basados en Nvidia también entre los ganadores.",
+          "fuente": "Applesfera",
+          "url": "https://www.applesfera.com/apple-1/apple-se-lleva-gordo-premios-xataka-verisure-2026-estos-han-sido-sus-siete-galardones",
+          "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arrancamos este viernes 18 de diciembre. En política, Milei entra en una etapa decisiva: con la economía, la desaprobación y las reformas en juego, el Gobierno ya mira las presidenciales de 2027. En economía, el dólar blue cotiza cerca de mil seiscientos noventa y cinco pesos y el oficial del Banco Nación ronda los mil seiscientos cuarenta y cinco; los analistas proyectan cerrar el año con una inflación cercana al treinta y uno por ciento. En el plano internacional, terminó la cumbre del G20 en Miami: Rusia defendió la guerra contra Ucrania, Trump se ofreció como mediador y se acordó una tregua navideña del 24 al 26 de diciembre. En inteligencia artificial, cuatro estados de Estados Unidos demandaron a OpenAI, Anthropic y Google para frenar modelos de alto riesgo, mientras OpenAI lanzó GPT seis punto tres y Anthropic sacó Claude Duet del preview. Y en tecnología, Nvidia cortó el suministro de chips de inteligencia artificial a China, y Apple lanzó iOS veintisiete punto tres con una app de Salud que calcula tu edad biológica. Que tengas un gran día.",
-    "texto_en": "Good morning Charly. Here's your brief for Friday, December eighteenth. In politics, Milei enters a decisive stage: with the economy, falling approval and key reforms at stake, the government is already looking toward the 2027 presidential race. In the economy, the blue dollar trades near one thousand six hundred ninety-five pesos and the official Banco Nación rate is around one thousand six hundred forty-five; analysts expect the year to close with inflation near thirty-one percent. Internationally, the G20 summit in Miami wrapped up: Russia defended its war on Ukraine, Trump offered to mediate, and a Christmas truce was agreed for December twenty-fourth to twenty-sixth. In artificial intelligence, four US states sued OpenAI, Anthropic and Google to halt high-risk models, while OpenAI launched GPT six point three and Anthropic took Claude Duet out of preview. And in tech, Nvidia cut off AI chip supplies to China, and Apple released iOS twenty-seven point three with a Health app that estimates your biological age. Have a great day.",
+    "texto_es": "Buenos días Charly. Arranca el sábado con un cierre legislativo movido: el Senado aprobó con cambios el Presupuesto 2027 y el Súper RIGI, que vuelven a Diputados, y sancionó la Ley Hojarasca, mientras Diputados dio luz verde a la Ley Malvinas de defensa de la soberanía. En lo económico, el INDEC confirmó que el país entró en recesión técnica con una caída del PBI del uno coma seis por ciento, aunque Milei insiste en que la economía sigue creciendo; el dólar arrancó diciembre tocando un nuevo máximo nominal. En el plano internacional, Rusia y Ucrania iniciaron un intercambio de prisioneros de varios días, Venezuela anunció el mayor indulto de su historia con más de mil presos, y avanza en Gaza el acuerdo para una nueva fuerza policial civil. En inteligencia artificial, OpenAI lanzó GPT seis punto tres Astra con audio y video nativos, Anthropic sacó Claude Duet del preview, y Google habilitó su agente Gemini para empresas en todo el mundo. Y en tecnología, Nvidia sufrió una fuerte caída tras la ausencia de once días de su CEO, y Apple arrasó en los Premios Xataka. Buen fin de semana.",
+    "texto_en": "Good morning Charly. Saturday opens with a busy end-of-year session in Congress: the Senate approved an amended 2027 budget and the Super RIGI investment regime, sending them back to the lower house, and passed the so-called Hojarasca law, while deputies greenlit the Malvinas sovereignty defense bill. On the economy, the statistics agency confirmed Argentina entered a technical recession with GDP down one point six percent, though Milei insists growth continues; the dollar started December at a fresh nominal high. Internationally, Russia and Ukraine began a multi-day prisoner exchange, Venezuela announced its largest-ever pardon of more than a thousand prisoners, and a deal for a new civilian police force advances in Gaza. In AI, OpenAI launched GPT six point three Astra with native audio and video, Anthropic took Claude Duet out of preview, and Google rolled out its Gemini agent to businesses worldwide. In tech, Nvidia's stock tumbled after its CEO was absent for eleven days, and Apple swept the Xataka Awards. Have a great weekend.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
