@@ -1,22 +1,38 @@
 {
-  "fecha": "2026-12-19",
-  "fecha_larga": "Sábado 19 de diciembre de 2026",
+  "fecha": "2026-12-20",
+  "fecha_larga": "Domingo 20 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "El Senado aprobó con cambios el Presupuesto 2027 y el Súper RIGI, que vuelven a Diputados, y sancionó la Ley Hojarasca",
-          "resumen": "La Cámara alta dio media sanción con modificaciones al Presupuesto y al régimen de inversiones, mientras el oficialismo postergó el debate del pacto comercial con Washington.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-18-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261218072338",
+          "titulo": "Milei cierra el año con un escenario favorable y apunta a sumar electorado para 2027",
+          "resumen": "Tras los triunfos legislativos, el Gobierno lee el fin de año como plataforma de cara a la reelección, aunque le queda un factor clave por resolver.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/19/milei-cierra-el-ano-con-un-escenario-favorable-y-quiere-sumar-electorado-pero-aun-debe-resolver-un-factor-clave/",
+          "fuentes_extra": [
+            "La Nación"
+          ]
+        },
+        {
+          "titulo": "Un diciembre libertario: Karina ganó poder y Milei simplificó piezas del tablero",
+          "resumen": "El mes dejó un reacomodamiento interno en La Libertad Avanza, con más peso para Karina Milei y un interrogante abierto hacia 2027.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/19/un-diciembre-libertario-karina-gano-poder-milei-simplifico-piezas-y-un-interrogante-abierto/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Diputados aprobó el proyecto de Defensa de la Soberanía Nacional, la llamada Ley Malvinas",
-          "resumen": "La Cámara baja avanzó con la iniciativa en una jornada de fuerte actividad legislativa de cierre de año.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-17-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261217072349",
+          "titulo": "Milei hablará por cadena nacional el martes 22 a las 20.30",
+          "resumen": "El Presidente confirmó su agenda de fin de año con cadena nacional y una entrevista en streaming, sosteniendo que 'defender la propiedad es terminar con la inflación'.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Milei, entre la satisfacción legislativa y el contraste económico",
+          "resumen": "El éxito en el Congreso con el Presupuesto 2027 y el Súper RIGI contrasta con números económicos que todavía no acompañan el discurso oficial.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/opinion/2026/12/18/milei-entre-la-satisfaccion-legislativa-y-el-contraste-economico/",
           "fuentes_extra": []
         }
       ]
@@ -25,26 +41,26 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Argentina entró en recesión técnica: el PBI cayó 1,6% en el tercer trimestre",
-          "resumen": "El INDEC confirmó la contracción mientras Milei, desde Miami, sostuvo que el país 'continúa creciendo'.",
-          "fuente": "ABC Color",
-          "url": "https://abc.com.py/internacionales/2026/12/17/milei-afirma-que-argentina-continua-creciendo-en-2026-pese-a-entrar-en-recesion-tecnica",
+          "titulo": "Dólar hoy y dólar blue: a cuánto cotizan el oficial y el paralelo",
+          "resumen": "El blue se ubicó en torno a $1.690 para la venta y el oficial del Banco Nación cerca de $1.650, con el paralelo a la baja en la última semana.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid18122026/",
           "fuentes_extra": [
-            "López Dóriga"
+            "Página/12"
           ]
         },
         {
-          "titulo": "El dólar arrancó diciembre al alza y tocó un nuevo máximo nominal",
-          "resumen": "El mayorista escaló por encima de los $1.600 al comienzo del mes, aunque se mantiene por debajo del techo de la banda cambiaria.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/01/el-dolar-arranco-diciembre-al-alza-y-toco-un-nuevo-maximo-nominal/",
+          "titulo": "El PBI cayó 1,6% en el tercer trimestre y la economía entró en recesión técnica",
+          "resumen": "El dato del INDEC marca el contraste entre el frente legislativo favorable del Gobierno y la actividad económica.",
+          "fuente": "El Destape",
+          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-18-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261218072338",
           "fuentes_extra": []
         },
         {
-          "titulo": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas",
-          "resumen": "El mercado proyecta una inflación cercana al 31% acumulada en el año y un dólar promedio en torno a $1.616 para diciembre, según el REM del BCRA.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
+          "titulo": "El dólar blue arranca diciembre en baja y el BCRA cerró noviembre con US$517 millones",
+          "resumen": "El paralelo inició el mes con tendencia descendente mientras el Banco Central mostró saldo positivo de compras en noviembre.",
+          "fuente": "Dólar Hoy",
+          "url": "https://dolarhoy.com/dolar/el-dolar-blue-arranca-diciembre-en-baja-y-el-bcra-cerro-noviembre-con-us-517-millones-202612111410",
           "fuentes_extra": []
         }
       ]
@@ -53,26 +69,29 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Rusia y Ucrania iniciaron un intercambio de prisioneros de varios días mediado por EE.UU. y Emiratos",
-          "resumen": "Cada bando liberó a 500 prisioneros de guerra al abrir el canje, mientras Putin dijo estar abierto a un acuerdo de paz bajo ciertas condiciones.",
-          "fuente": "Democracy Now",
-          "url": "https://www.democracynow.org/2026/12/16/headlines",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Venezuela: la presidenta en ejercicio Delcy Rodríguez anunció el indulto a más de 1.000 presos",
-          "resumen": "Lo describió como el mayor perdón presidencial de la historia del país; en paralelo, un juez de Nueva York cuestionó la inmunidad soberana alegada por Maduro.",
-          "fuente": "Democracy Now",
-          "url": "https://www.democracynow.org/2026/12/16/headlines",
+          "titulo": "Trump anuncia un alto el fuego navideño en Ucrania, sin confirmación de Rusia",
+          "resumen": "El mandatario estadounidense proclamó una pausa en los combates para fin de año y las fiestas, pero Moscú no confirmó todos los tramos del acuerdo.",
+          "fuente": "Moncloa",
+          "url": "https://www.moncloa.com/2026/12/15/alto-fuego-ucrania-trump-diciembre-3487208",
           "fuentes_extra": [
-            "UPI"
+            "El Diario (Ec)",
+            "Libertad Digital"
           ]
         },
         {
-          "titulo": "Gaza: avanza el acuerdo sobre fuerza policial civil impulsado por la 'Junta de Paz'",
-          "resumen": "El organismo que gobernará el enclave en lugar de Hamas firmó un pacto sobre seguridad; el entrenamiento de la nueva policía civil arrancaría en enero.",
-          "fuente": "UPI",
-          "url": "https://www.upi.com/Top_News/World-News/",
+          "titulo": "Siria celebra la declaración del Consejo de Seguridad por el ataque israelí a cascos azules",
+          "resumen": "Damasco recibió con agrado el pronunciamiento de la ONU tras la muerte de cuatro cascos azules nepalíes en la zona de separación con Israel.",
+          "fuente": "Naciones Unidas",
+          "url": "https://news.un.org/es/story/2026/12/1542308",
+          "fuentes_extra": [
+            "teleSUR"
+          ]
+        },
+        {
+          "titulo": "Medio Oriente en vivo: suben a unos 1.790 los muertos en Gaza por ataques israelíes",
+          "resumen": "Las lluvias inundan refugios de familias desplazadas y la ONU considera insuficientes las medidas de ingreso de ayuda humanitaria.",
+          "fuente": "El Destape",
+          "url": "https://www.eldestapeweb.com/internacionales/guerra-iran-estados-unidos-israel-yemen-vivo-ultimas-noticias-hoy-sabado-19-diciembre-conflicto-medio-oriente-20261219100212",
           "fuentes_extra": []
         }
       ]
@@ -81,26 +100,24 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "OpenAI lanzó GPT-6.3 Astra con comprensión nativa de audio y video",
-          "resumen": "El nuevo modelo suma procesamiento multimodal y mayor capacidad de trabajo autónomo; ChatGPT también intervendrá antes ante conversaciones de riesgo.",
-          "fuente": "Open Data Science",
-          "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/",
+          "titulo": "Extrabajadores alegan fallas de seguridad en OpenAI y Anthropic",
+          "resumen": "Antiguos empleados cuestionan las políticas de seguridad de ambas empresas; Anthropic discrepa y OpenAI afirma contar con medidas de control.",
+          "fuente": "NeoTeo",
+          "url": "https://neoteo.com/es/antiguos-empleados-alegan-fallos-de-seguridad-en-openai-y-anthropic",
           "fuentes_extra": []
         },
         {
-          "titulo": "Anthropic sacó Claude Duet del preview de investigación y advirtió sobre riesgos de la IA autónoma",
-          "resumen": "Duet quedó disponible sin lista de espera para suscriptores Pro, Max, Ultra y Team; la empresa dijo que ya no puede describir como bajo el riesgo catastrófico de la I+D automatizada.",
-          "fuente": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
-          "fuentes_extra": [
-            "Open Data Science"
-          ]
+          "titulo": "Carrera de modelos en diciembre: Anthropic, Google, OpenAI y más preparan lanzamientos",
+          "resumen": "El cierre de año concentra una ola de anuncios de nuevos modelos de las principales compañías de IA.",
+          "fuente": "KuCoin News",
+          "url": "https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Google habilitó su agente Gemini para clientes empresariales en todo el mundo",
-          "resumen": "El despliegue global del agente se suma a nuevos lanzamientos de Google en ciberseguridad (Titanium) y en IA biomédica.",
-          "fuente": "Info-Tech",
-          "url": "https://www.infotech.com/software-reviews/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
+          "titulo": "Novedades de IA de diciembre: Google amplía Gemini y Anthropic lleva Claude a Outlook",
+          "resumen": "El mes trae actualizaciones de disponibilidad general y nuevas integraciones de los asistentes de las grandes tecnológicas.",
+          "fuente": "Arrow AI",
+          "url": "https://arrow-ai.us/blog/ai-news-december-2026/",
           "fuentes_extra": []
         }
       ]
@@ -109,32 +126,32 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Nvidia perdió a Jensen Huang once días y su acción se desplomó",
-          "resumen": "El episodio reavivó el debate sobre cuántas tecnológicas dependen en exceso de su CEO; la acción acumula una fuerte caída en el año.",
+          "titulo": "Guía de los mejores móviles de 2026: el iPhone 18 Pro destaca por su chip A20 Pro",
+          "resumen": "Xataka actualiza su selección por tipo de uso, con el nuevo sistema de cámaras de apertura variable entre los puntos fuertes de la gama alta.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/empresas-y-economia/nvidia-perdio-a-huang-durante-once-dias-su-accion-se-desplomo-repasamos-que-otras-tecnologicas-dependen-demasiado-su-ceo",
+          "url": "https://www.xataka.com/seleccion/mejores-moviles",
           "fuentes_extra": []
         },
         {
-          "titulo": "Los televisores Samsung recibirán HDR10+ Gaming para jugar en la nube",
-          "resumen": "Samsung y Nvidia acordaron llevar HDR10+ Gaming y HDR10+ Adaptive a GeForce NOW, con lanzamiento previsto para la primera mitad de 2027.",
-          "fuente": "Xataka México",
-          "url": "https://www.xataka.com.mx/territorio-samsung-mexico/televisores-samsung-recibiran-mejora-para-jugar-nube-asi-funcionara-hdr10-gaming",
+          "titulo": "Primero Huawei, ahora Xiaomi: la apuesta por los chips propios en los móviles",
+          "resumen": "Los fabricantes chinos refuerzan sus procesadores internos, con nuevas submarcas y modelos Kirin 5G de gran batería.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/categoria/moviles",
           "fuentes_extra": []
         },
         {
-          "titulo": "Apple se llevó 'el gordo' en los Premios Xataka 2026 con siete galardones",
-          "resumen": "La marca dominó la edición anual de premios tecnológicos, con Samsung y equipos basados en Nvidia también entre los ganadores.",
-          "fuente": "Applesfera",
-          "url": "https://www.applesfera.com/apple-1/apple-se-lleva-gordo-premios-xataka-verisure-2026-estos-han-sido-sus-siete-galardones",
+          "titulo": "Los móviles más esperados: próximos modelos y fechas de lanzamiento",
+          "resumen": "Repaso a los lanzamientos previstos, con Motorola alistando el Razr Flex para el CES 2027.",
+          "fuente": "Xataka Móvil",
+          "url": "https://www.xatakamovil.com/nuevo/moviles-esperados-proximos-modelos-fecha",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el sábado con un cierre legislativo movido: el Senado aprobó con cambios el Presupuesto 2027 y el Súper RIGI, que vuelven a Diputados, y sancionó la Ley Hojarasca, mientras Diputados dio luz verde a la Ley Malvinas de defensa de la soberanía. En lo económico, el INDEC confirmó que el país entró en recesión técnica con una caída del PBI del uno coma seis por ciento, aunque Milei insiste en que la economía sigue creciendo; el dólar arrancó diciembre tocando un nuevo máximo nominal. En el plano internacional, Rusia y Ucrania iniciaron un intercambio de prisioneros de varios días, Venezuela anunció el mayor indulto de su historia con más de mil presos, y avanza en Gaza el acuerdo para una nueva fuerza policial civil. En inteligencia artificial, OpenAI lanzó GPT seis punto tres Astra con audio y video nativos, Anthropic sacó Claude Duet del preview, y Google habilitó su agente Gemini para empresas en todo el mundo. Y en tecnología, Nvidia sufrió una fuerte caída tras la ausencia de once días de su CEO, y Apple arrasó en los Premios Xataka. Buen fin de semana.",
-    "texto_en": "Good morning Charly. Saturday opens with a busy end-of-year session in Congress: the Senate approved an amended 2027 budget and the Super RIGI investment regime, sending them back to the lower house, and passed the so-called Hojarasca law, while deputies greenlit the Malvinas sovereignty defense bill. On the economy, the statistics agency confirmed Argentina entered a technical recession with GDP down one point six percent, though Milei insists growth continues; the dollar started December at a fresh nominal high. Internationally, Russia and Ukraine began a multi-day prisoner exchange, Venezuela announced its largest-ever pardon of more than a thousand prisoners, and a deal for a new civilian police force advances in Gaza. In AI, OpenAI launched GPT six point three Astra with native audio and video, Anthropic took Claude Duet out of preview, and Google rolled out its Gemini agent to businesses worldwide. In tech, Nvidia's stock tumbled after its CEO was absent for eleven days, and Apple swept the Xataka Awards. Have a great weekend.",
+    "texto_es": "Buenos días Charly. Arranca el domingo con un cierre de año político movido: el Gobierno celebra la aprobación del Presupuesto 2027 y el Súper RIGI en el Congreso, y Milei ya palpita la reelección, aunque los números económicos no acompañan del todo. De hecho, el INDEC confirmó una caída del PBI del uno coma seis por ciento en el tercer trimestre, lo que deja a la economía en recesión técnica. El dólar blue cerró la semana a la baja, cerca de los mil seiscientos noventa pesos. En el mundo, Trump anunció un alto el fuego navideño en Ucrania, todavía sin confirmación plena de Rusia, mientras en Gaza los muertos superan los mil setecientos y las lluvias castigan los refugios. Y en tecnología, diciembre llega cargado: las grandes de la inteligencia artificial preparan una ola de nuevos modelos para fin de año. Que tengas un buen domingo.",
+    "texto_en": "Good morning Charly. Sunday opens with a busy political year-end in Argentina: the government is celebrating the passage of the 2027 Budget and the Super RIGI in Congress, and Milei is already eyeing reelection, though the economic numbers don't fully back the mood. In fact, the statistics agency confirmed GDP fell one point six percent in the third quarter, pushing the economy into a technical recession. The parallel dollar ended the week lower, near one thousand six hundred ninety pesos. Abroad, Trump announced a Christmas ceasefire in Ukraine, still without full confirmation from Russia, while in Gaza the death toll tops one thousand seven hundred as rains batter the shelters. And in tech, December is packed: the big AI companies are lining up a wave of new model launches to close the year. Have a great Sunday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
