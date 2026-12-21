@@ -1,38 +1,40 @@
 {
-  "fecha": "2026-12-20",
-  "fecha_larga": "Domingo 20 de diciembre de 2026",
+  "fecha": "2026-12-21",
+  "fecha_larga": "Domingo 21 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei cierra el año con un escenario favorable y apunta a sumar electorado para 2027",
-          "resumen": "Tras los triunfos legislativos, el Gobierno lee el fin de año como plataforma de cara a la reelección, aunque le queda un factor clave por resolver.",
+          "titulo": "Senado: los libertarios hacen cuentas de cara a la última sesión por el acuerdo comercial con Estados Unidos",
+          "resumen": "Diputados dictaminaría hoy los cambios al Presupuesto 2027 y al Súper RIGI para llevarlos mañana al recinto; ambas Cámaras trabajan en simultáneo.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/19/milei-cierra-el-ano-con-un-escenario-favorable-y-quiere-sumar-electorado-pero-aun-debe-resolver-un-factor-clave/",
+          "url": "https://www.infobae.com/politica/2026/12/21/senado-libertarios-hacen-cuentas-de-cara-a-la-ultima-sesion-por-el-acuerdo-comercial-con-los-estados-unidos/",
           "fuentes_extra": [
-            "La Nación"
+            "El Destape"
           ]
         },
         {
-          "titulo": "Un diciembre libertario: Karina ganó poder y Milei simplificó piezas del tablero",
-          "resumen": "El mes dejó un reacomodamiento interno en La Libertad Avanza, con más peso para Karina Milei y un interrogante abierto hacia 2027.",
+          "titulo": "Promulgaron la ley contra la ludopatía: prohíben publicitar apuestas online y exigen controles biométricos",
+          "resumen": "Se publicaron siete legislaciones en el Boletín Oficial, que además modifican el IVA para derivados de mandioca e introducen cambios penales y judiciales.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/19/un-diciembre-libertario-karina-gano-poder-milei-simplifico-piezas-y-un-interrogante-abierto/",
+          "url": "https://www.infobae.com/politica/2026/12/21/promulgaron-la-ley-contra-la-ludopatia-prohiben-publicitar-apuestas-online-y-exigen-controles-biometricos/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Milei hablará por cadena nacional el martes 22 a las 20.30",
-          "resumen": "El Presidente confirmó su agenda de fin de año con cadena nacional y una entrevista en streaming, sosteniendo que 'defender la propiedad es terminar con la inflación'.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/",
-          "fuentes_extra": []
+          "titulo": "La agenda de Milei antes de Navidad: cadena nacional, entrevista con Rosemblat y una jornada clave en el Congreso",
+          "resumen": "El Presidente dará un mensaje por cadena nacional y encara el último tramo del año con fuerte exposición pública antes del receso parlamentario hasta 2027.",
+          "fuente": "Canal 26",
+          "url": "https://www.canal26.com/politica/2026/12/20/la-agenda-de-javier-milei-antes-de-navidad-cadena-nacional-entrevista-con-pedro-rosemblat-y-una-jornada-clave-en-el-congreso/",
+          "fuentes_extra": [
+            "Infobae"
+          ]
         },
         {
-          "titulo": "Milei, entre la satisfacción legislativa y el contraste económico",
-          "resumen": "El éxito en el Congreso con el Presupuesto 2027 y el Súper RIGI contrasta con números económicos que todavía no acompañan el discurso oficial.",
+          "titulo": "Oficializaron la designación del nuevo jefe de la Fuerza Aérea y de otros dos funcionarios clave",
+          "resumen": "El Boletín Oficial incluyó una sustitución militar, un nombramiento jurídico y la salida del titular de la agencia de recaudación impositiva.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/opinion/2026/12/18/milei-entre-la-satisfaccion-legislativa-y-el-contraste-economico/",
+          "url": "https://www.infobae.com/politica/2026/12/21/oficializaron-la-designacion-del-nuevo-jefe-de-la-fuerza-aerea-y-de-otros-dos-funcionarios-clave-en-el-gobierno/",
           "fuentes_extra": []
         }
       ]
@@ -41,26 +43,38 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Dólar hoy y dólar blue: a cuánto cotizan el oficial y el paralelo",
-          "resumen": "El blue se ubicó en torno a $1.690 para la venta y el oficial del Banco Nación cerca de $1.650, con el paralelo a la baja en la última semana.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid18122026/",
-          "fuentes_extra": [
-            "Página/12"
-          ]
-        },
-        {
-          "titulo": "El PBI cayó 1,6% en el tercer trimestre y la economía entró en recesión técnica",
-          "resumen": "El dato del INDEC marca el contraste entre el frente legislativo favorable del Gobierno y la actividad económica.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-viernes-18-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261218072338",
+          "titulo": "Caputo advirtió que el Banco Central \"se va a defender si lo atacan\" y detalló el blindaje financiero para 2027",
+          "resumen": "El ministro de Economía expuso la estrategia oficial para sostener el esquema cambiario de cara al año electoral.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El dólar blue arranca diciembre en baja y el BCRA cerró noviembre con US$517 millones",
-          "resumen": "El paralelo inició el mes con tendencia descendente mientras el Banco Central mostró saldo positivo de compras en noviembre.",
-          "fuente": "Dólar Hoy",
-          "url": "https://dolarhoy.com/dolar/el-dolar-blue-arranca-diciembre-en-baja-y-el-bcra-cerro-noviembre-con-us-517-millones-202612111410",
+          "titulo": "Caputo confirmó que el Gobierno hará operaciones de deuda: \"Si podemos recomprar a 65, lo vamos a hacer\"",
+          "resumen": "El Gobierno busca aprovechar los precios de los bonos para recomprar deuda. El dólar oficial cerró en torno a $1.650 y el riesgo país en 805 puntos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/21/caputo-confirmo-la-intencion-del-gobierno-de-hacer-operaciones-de-deuda-si-podemos-recomprar-a-65-lo-vamos-a-hacer/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El Gobierno quiere terminar de vender Enarsa antes del invierno: qué activos le quedan",
+          "resumen": "El primer trimestre de 2027 será decisivo para la privatización total de la empresa estatal creada en 2004.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/21/el-gobierno-quiere-terminar-de-vender-enarsa-antes-de-que-llegue-el-invierno-que-activos-le-quedan-y-por-que-corre-el-tiempo/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Luz, gas, agua y transporte: una familia del AMBA gasta casi $310.000 por mes",
+          "resumen": "El costo de los servicios más que duplicó la inflación del año, según un relevamiento sobre el gasto de los hogares.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/21/luz-gas-agua-y-transporte-una-familia-del-amba-gasta-casi-310000-por-mes-y-el-costo-mas-que-duplico-la-inflacion-del-ano/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "La inflación de noviembre fue de 1,5%, la más baja del año",
+          "resumen": "El INDEC informó una variación interanual del 31,9%; el dato de diciembre se publicará el 14 de enero y crece la expectativa por el cierre de 2026.",
+          "fuente": "Río Negro",
+          "url": "https://www.rionegro.com.ar/economia/inflacion-en-argentina-diciembre-comenzo-con-aumentos-minimos-y-crece-la-expectativa-por-el-cierre-del-2026-4829464/",
           "fuentes_extra": []
         }
       ]
@@ -69,29 +83,33 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Trump anuncia un alto el fuego navideño en Ucrania, sin confirmación de Rusia",
-          "resumen": "El mandatario estadounidense proclamó una pausa en los combates para fin de año y las fiestas, pero Moscú no confirmó todos los tramos del acuerdo.",
-          "fuente": "Moncloa",
-          "url": "https://www.moncloa.com/2026/12/15/alto-fuego-ucrania-trump-diciembre-3487208",
+          "titulo": "La OTAN se prepara para un 2027 de mayor tensión con Rusia y divisiones internas",
+          "resumen": "Los comandantes del bloque de 32 países vigilan las fronteras con Rusia, Bielorrusia y Ucrania tras un año de incidentes y acusaciones de sabotaje al Kremlin.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/21/la-otan-se-prepara-para-un-2027-de-mayor-tension-con-rusia-divisiones-internas-y-desafios-para-la-seguridad-de-europa/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Trump anunció una tregua navideña en Ucrania del 24 al 26 de diciembre",
+          "resumen": "El anuncio se hizo en la cumbre del G20 en Miami; Putin participó por videoconferencia y Zelenski no fue invitado.",
+          "fuente": "Noticias SIN",
+          "url": "https://noticiassin.com/mundo/2026/12/15/trump-anuncia-tregua-en-ucrania-del-24-al-26-de-diciembre-2189432/",
           "fuentes_extra": [
-            "El Diario (Ec)",
-            "Libertad Digital"
+            "Infobae"
           ]
         },
         {
-          "titulo": "Siria celebra la declaración del Consejo de Seguridad por el ataque israelí a cascos azules",
-          "resumen": "Damasco recibió con agrado el pronunciamiento de la ONU tras la muerte de cuatro cascos azules nepalíes en la zona de separación con Israel.",
-          "fuente": "Naciones Unidas",
-          "url": "https://news.un.org/es/story/2026/12/1542308",
-          "fuentes_extra": [
-            "teleSUR"
-          ]
+          "titulo": "Crisis política en Malasia: la principal coalición aliada de Anwar Ibrahim retiró su apoyo",
+          "resumen": "Barisan Nasional confirmó que todos sus ministros renunciarán, dejando al Gobierno con una mayoría ajustada y posibles elecciones anticipadas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/21/crisis-politica-en-malasia-la-principal-coalicion-aliada-de-anwar-ibrahim-retiro-su-apoyo-y-dejo-al-gobierno-con-una-mayoria-ajustada/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Medio Oriente en vivo: suben a unos 1.790 los muertos en Gaza por ataques israelíes",
-          "resumen": "Las lluvias inundan refugios de familias desplazadas y la ONU considera insuficientes las medidas de ingreso de ayuda humanitaria.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/internacionales/guerra-iran-estados-unidos-israel-yemen-vivo-ultimas-noticias-hoy-sabado-19-diciembre-conflicto-medio-oriente-20261219100212",
+          "titulo": "Los hutíes reivindicaron nuevos ataques contra dos puertos y el principal oleoducto de Arabia Saudita",
+          "resumen": "El grupo yemení apuntó a una estación de bombeo del oleoducto Este-Oeste, clave para exportar crudo tras el bloqueo del estrecho de Ormuz.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/20/los-huties-reivindicaron-nuevos-ataques-contra-dos-puertos-y-el-principal-oleoducto-de-arabia-saudita/",
           "fuentes_extra": []
         }
       ]
@@ -100,24 +118,24 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Extrabajadores alegan fallas de seguridad en OpenAI y Anthropic",
-          "resumen": "Antiguos empleados cuestionan las políticas de seguridad de ambas empresas; Anthropic discrepa y OpenAI afirma contar con medidas de control.",
-          "fuente": "NeoTeo",
-          "url": "https://neoteo.com/es/antiguos-empleados-alegan-fallos-de-seguridad-en-openai-y-anthropic",
+          "titulo": "Un Nobel de economía y un execonomista jefe del FMI advierten que la IA aún no se ve en la productividad",
+          "resumen": "Sostienen que el auge de la inteligencia artificial todavía no impacta en los datos de productividad y podría derivar en una recesión global.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Carrera de modelos en diciembre: Anthropic, Google, OpenAI y más preparan lanzamientos",
-          "resumen": "El cierre de año concentra una ola de anuncios de nuevos modelos de las principales compañías de IA.",
-          "fuente": "KuCoin News",
-          "url": "https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models",
+          "titulo": "Un exploit permite incrementar hasta un 94% el rendimiento de las GeForce RTX 20, 30 y 40 en IA",
+          "resumen": "Desarrolladores independientes eludieron las limitaciones que Nvidia impone por defecto a sus GPU de consumo en operaciones matemáticas para IA.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/categoria/inteligencia-artificial",
           "fuentes_extra": []
         },
         {
-          "titulo": "Novedades de IA de diciembre: Google amplía Gemini y Anthropic lleva Claude a Outlook",
-          "resumen": "El mes trae actualizaciones de disponibilidad general y nuevas integraciones de los asistentes de las grandes tecnológicas.",
-          "fuente": "Arrow AI",
-          "url": "https://arrow-ai.us/blog/ai-news-december-2026/",
+          "titulo": "'Slopaganda', palabra del año: anatomía de la nueva manipulación digital con IA",
+          "resumen": "El término describe la ola de contenido generado por IA de baja calidad usado para manipular la conversación pública.",
+          "fuente": "ImpactoTIC",
+          "url": "https://impactotic.co/inteligencia-artificial/",
           "fuentes_extra": []
         }
       ]
@@ -126,32 +144,39 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Guía de los mejores móviles de 2026: el iPhone 18 Pro destaca por su chip A20 Pro",
-          "resumen": "Xataka actualiza su selección por tipo de uso, con el nuevo sistema de cámaras de apertura variable entre los puntos fuertes de la gama alta.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/seleccion/mejores-moviles",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Primero Huawei, ahora Xiaomi: la apuesta por los chips propios en los móviles",
-          "resumen": "Los fabricantes chinos refuerzan sus procesadores internos, con nuevas submarcas y modelos Kirin 5G de gran batería.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/categoria/moviles",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Los móviles más esperados: próximos modelos y fechas de lanzamiento",
-          "resumen": "Repaso a los lanzamientos previstos, con Motorola alistando el Razr Flex para el CES 2027.",
+          "titulo": "Android se blinda contra las estafas telefónicas con tres novedades en diciembre",
+          "resumen": "Google sumó funciones antiestafa al sistema, aunque solo una de las tres llega por ahora a España.",
           "fuente": "Xataka Móvil",
-          "url": "https://www.xatakamovil.com/nuevo/moviles-esperados-proximos-modelos-fecha",
+          "url": "https://www.xatakamovil.com/sistemas-operativos/android-se-blinda-estafas-telefonicas-tres-novedades-diciembre-solo-ellas-aterriza-espana",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "La gran actualización de Google de diciembre lleva \"tocar para compartir\" a más teléfonos",
+          "resumen": "La función, antes limitada a la serie Pixel, se extiende a más dispositivos Android.",
+          "fuente": "Xataka Móvil",
+          "url": "https://www.xatakamovil.com/sistemas-operativos/gran-actualizacion-google-diciembre-trae-regalo-tocar-para-compartir-llega-a-telefonos",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Plegables, IA y hardware sin pantalla: los hitos tecnológicos de 2026",
+          "resumen": "Un repaso del año marcado por la consolidación de los móviles plegables y la irrupción de dispositivos de IA sin pantalla.",
+          "fuente": "Noticias SIN",
+          "url": "https://noticiassin.com/tecnologia/2026/12/20/plegables-ia-y-hardware-sin-pantalla-los-hitos-de-2026-2192640",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Guía de regalos para Navidad 2026: ideas tech para todos los presupuestos",
+          "resumen": "Una selección de dispositivos y accesorios tecnológicos para regalar en estas fiestas, ordenados por gustos y presupuesto.",
+          "fuente": "Xataka México",
+          "url": "https://www.xataka.com.mx/seleccion/guia-regalos-para-navidad-2026-lista-ideas-tech-para-todos-presupuestos-gustos",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el domingo con un cierre de año político movido: el Gobierno celebra la aprobación del Presupuesto 2027 y el Súper RIGI en el Congreso, y Milei ya palpita la reelección, aunque los números económicos no acompañan del todo. De hecho, el INDEC confirmó una caída del PBI del uno coma seis por ciento en el tercer trimestre, lo que deja a la economía en recesión técnica. El dólar blue cerró la semana a la baja, cerca de los mil seiscientos noventa pesos. En el mundo, Trump anunció un alto el fuego navideño en Ucrania, todavía sin confirmación plena de Rusia, mientras en Gaza los muertos superan los mil setecientos y las lluvias castigan los refugios. Y en tecnología, diciembre llega cargado: las grandes de la inteligencia artificial preparan una ola de nuevos modelos para fin de año. Que tengas un buen domingo.",
-    "texto_en": "Good morning Charly. Sunday opens with a busy political year-end in Argentina: the government is celebrating the passage of the 2027 Budget and the Super RIGI in Congress, and Milei is already eyeing reelection, though the economic numbers don't fully back the mood. In fact, the statistics agency confirmed GDP fell one point six percent in the third quarter, pushing the economy into a technical recession. The parallel dollar ended the week lower, near one thousand six hundred ninety pesos. Abroad, Trump announced a Christmas ceasefire in Ukraine, still without full confirmation from Russia, while in Gaza the death toll tops one thousand seven hundred as rains batter the shelters. And in tech, December is packed: the big AI companies are lining up a wave of new model launches to close the year. Have a great Sunday.",
+    "texto_es": "Buenos días Charly. Hoy, domingo 21 de diciembre, arranca una semana caliente en el Congreso: los libertarios cuentan votos en el Senado por el acuerdo comercial con Estados Unidos, mientras Diputados define los cambios al Presupuesto 2027 y al Súper RIGI. Milei prepara una cadena nacional antes de Navidad y ya se promulgó la ley contra la ludopatía. En lo económico, Caputo detalló el blindaje financiero para 2027 y dijo que el Banco Central se va a defender si lo atacan; el dólar oficial se mueve en torno a los mil seiscientos cincuenta pesos. En el mundo, la OTAN se prepara para un 2027 de más tensión con Rusia y Trump anunció una tregua navideña en Ucrania del 24 al 26. Y en tecnología, un Nobel de economía advierte que la inteligencia artificial todavía no se nota en la productividad y hasta podría empujar una recesión global. Buen domingo.",
+    "texto_en": "Good morning Charly. Today, Sunday December 21st, a busy week kicks off in Congress: lawmakers are counting votes in the Senate over the trade deal with the United States, while the lower house settles changes to the 2027 budget and the Super RIGI. Milei is preparing a national address before Christmas, and a new law against gambling addiction has just been enacted. On the economy, Economy Minister Caputo laid out the financial shield for 2027 and said the Central Bank will defend itself if attacked; the official dollar is trading around sixteen hundred and fifty pesos. Abroad, NATO is bracing for a more tense 2027 with Russia, and Trump announced a Christmas truce in Ukraine from the 24th to the 26th. And in tech, a Nobel economist warns that artificial intelligence still isn't showing up in productivity and could even trigger a global recession. Have a great Sunday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
