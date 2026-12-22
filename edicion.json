@@ -1,40 +1,43 @@
 {
-  "fecha": "2026-12-21",
-  "fecha_larga": "Domingo 21 de diciembre de 2026",
+  "fecha": "2026-12-22",
+  "fecha_larga": "Martes 22 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Senado: los libertarios hacen cuentas de cara a la última sesión por el acuerdo comercial con Estados Unidos",
-          "resumen": "Diputados dictaminaría hoy los cambios al Presupuesto 2027 y al Súper RIGI para llevarlos mañana al recinto; ambas Cámaras trabajan en simultáneo.",
+          "titulo": "Diputados aprobó el Súper RIGI y el Presupuesto 2027 con más fondos para universidades",
+          "resumen": "La \"ley de leyes\" se sancionó con 144 votos a favor, 6 en contra y 85 abstenciones; el nuevo régimen de inversiones exige una cuota del 20% para proveedores nacionales.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/21/senado-libertarios-hacen-cuentas-de-cara-a-la-ultima-sesion-por-el-acuerdo-comercial-con-los-estados-unidos/",
-          "fuentes_extra": [
-            "El Destape"
-          ]
-        },
-        {
-          "titulo": "Promulgaron la ley contra la ludopatía: prohíben publicitar apuestas online y exigen controles biométricos",
-          "resumen": "Se publicaron siete legislaciones en el Boletín Oficial, que además modifican el IVA para derivados de mandioca e introducen cambios penales y judiciales.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/21/promulgaron-la-ley-contra-la-ludopatia-prohiben-publicitar-apuestas-online-y-exigen-controles-biometricos/",
+          "url": "https://www.infobae.com/politica/2026/12/22/la-camara-de-diputados-aprobo-el-super-rigi-y-el-presupuesto-2027-con-mas-fondos-para-las-universidades/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La agenda de Milei antes de Navidad: cadena nacional, entrevista con Rosemblat y una jornada clave en el Congreso",
-          "resumen": "El Presidente dará un mensaje por cadena nacional y encara el último tramo del año con fuerte exposición pública antes del receso parlamentario hasta 2027.",
-          "fuente": "Canal 26",
-          "url": "https://www.canal26.com/politica/2026/12/20/la-agenda-de-javier-milei-antes-de-navidad-cadena-nacional-entrevista-con-pedro-rosemblat-y-una-jornada-clave-en-el-congreso/",
-          "fuentes_extra": [
-            "Infobae"
-          ]
+          "titulo": "Tras el revés con el acuerdo comercial, el Gobierno negó un deterioro del vínculo con EEUU",
+          "resumen": "En la Casa Rosada confirmaron una nueva invitación de Trump pero aclararon que la visita no está en agenda porque el Presidente acaba de viajar a Miami.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/22/tras-el-reves-con-el-acuerdo-comercial-el-gobierno-nego-un-deterioro-del-vinculo-con-estados-unidos/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Oficializaron la designación del nuevo jefe de la Fuerza Aérea y de otros dos funcionarios clave",
-          "resumen": "El Boletín Oficial incluyó una sustitución militar, un nombramiento jurídico y la salida del titular de la agencia de recaudación impositiva.",
+          "titulo": "El Senado no consiguió quórum para tratar el acuerdo comercial con Estados Unidos",
+          "resumen": "La Libertad Avanza no reunió los 37 senadores necesarios y Bullrich anunció que se posterga el debate por \"razones de carácter político\".",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/21/oficializaron-la-designacion-del-nuevo-jefe-de-la-fuerza-aerea-y-de-otros-dos-funcionarios-clave-en-el-gobierno/",
+          "url": "https://www.infobae.com/politica/2026/12/22/senado-en-vivo-las-ultimas-noticias-sobre-el-debate-del-acuerdo-comercial-entre-argentina-y-estados-unidos/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "La reforma laboral sumó otro revés judicial: suspendieron dos artículos",
+          "resumen": "Un juzgado contencioso administrativo federal frenó los artículos 10 y 56 de la Ley 27.802 a pedido de un Colegio Público de Abogados.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/22/la-reforma-laboral-sumo-otro-reves-judicial-dos-articulos-fueron-suspendidos-a-pedido-de-un-colegio-publico-de-abogados/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Lula invitó a Villarruel y el Gobierno respondió: \"Tiene un rol institucional importante\"",
+          "resumen": "La convocatoria de Brasil para el 5 de enero profundiza el distanciamiento entre Milei y su vice, que aún no confirmó su presencia.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/22/la-respuesta-del-gobierno-a-la-invitacion-de-lula-a-villarruel-tiene-un-rol-institucional-que-es-importante/",
           "fuentes_extra": []
         }
       ]
@@ -43,38 +46,24 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Caputo advirtió que el Banco Central \"se va a defender si lo atacan\" y detalló el blindaje financiero para 2027",
-          "resumen": "El ministro de Economía expuso la estrategia oficial para sostener el esquema cambiario de cara al año electoral.",
+          "titulo": "El Gobierno activó su plan B para garantizar el pago de la deuda en 2027 y bajar el riesgo país",
+          "resumen": "Ante la dificultad para colocar nuevos bonos en dólares en plena antesala electoral, el equipo económico armó un esquema financiero alternativo.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/",
+          "url": "https://www.infobae.com/economia/2026/12/22/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Caputo confirmó que el Gobierno hará operaciones de deuda: \"Si podemos recomprar a 65, lo vamos a hacer\"",
-          "resumen": "El Gobierno busca aprovechar los precios de los bonos para recomprar deuda. El dólar oficial cerró en torno a $1.650 y el riesgo país en 805 puntos.",
+          "titulo": "El riesgo país perforó el piso de los 800 puntos y las acciones argentinas volvieron a subir",
+          "resumen": "El índice tocó su menor nivel desde fines de octubre y los papeles locales extendieron el rebote tras el respaldo de Estados Unidos.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/21/caputo-confirmo-la-intencion-del-gobierno-de-hacer-operaciones-de-deuda-si-podemos-recomprar-a-65-lo-vamos-a-hacer/",
+          "url": "https://www.infobae.com/economia/2026/12/21/el-riesgo-pais-perforo-el-piso-de-los-800-puntos-y-las-acciones-argentinas-volvieron-a-subir/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El Gobierno quiere terminar de vender Enarsa antes del invierno: qué activos le quedan",
-          "resumen": "El primer trimestre de 2027 será decisivo para la privatización total de la empresa estatal creada en 2004.",
+          "titulo": "El Gobierno adjudicó una licitación clave para la Base Naval Integrada de Ushuaia",
+          "resumen": "El muelle militar de unos 600 metros, parte del Plan Pujato, costará casi $200.000 millones y empezará a construirse en enero de 2027.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/21/el-gobierno-quiere-terminar-de-vender-enarsa-antes-de-que-llegue-el-invierno-que-activos-le-quedan-y-por-que-corre-el-tiempo/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Luz, gas, agua y transporte: una familia del AMBA gasta casi $310.000 por mes",
-          "resumen": "El costo de los servicios más que duplicó la inflación del año, según un relevamiento sobre el gasto de los hogares.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/21/luz-gas-agua-y-transporte-una-familia-del-amba-gasta-casi-310000-por-mes-y-el-costo-mas-que-duplico-la-inflacion-del-ano/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "La inflación de noviembre fue de 1,5%, la más baja del año",
-          "resumen": "El INDEC informó una variación interanual del 31,9%; el dato de diciembre se publicará el 14 de enero y crece la expectativa por el cierre de 2026.",
-          "fuente": "Río Negro",
-          "url": "https://www.rionegro.com.ar/economia/inflacion-en-argentina-diciembre-comenzo-con-aumentos-minimos-y-crece-la-expectativa-por-el-cierre-del-2026-4829464/",
+          "url": "https://www.infobae.com/politica/2026/12/22/el-gobierno-adjudico-una-licitacion-clave-para-la-base-naval-integrada-de-ushuaia-costara-casi-200000-millones/",
           "fuentes_extra": []
         }
       ]
@@ -83,33 +72,38 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "La OTAN se prepara para un 2027 de mayor tensión con Rusia y divisiones internas",
-          "resumen": "Los comandantes del bloque de 32 países vigilan las fronteras con Rusia, Bielorrusia y Ucrania tras un año de incidentes y acusaciones de sabotaje al Kremlin.",
+          "titulo": "Tras una llamada con Trump, Zelensky anunció que EEUU enviará más interceptores Patriot",
+          "resumen": "El mandatario ucraniano dijo que Washington autorizó apoyo para la defensa aérea, aunque la Casa Blanca no confirmó de inmediato el contacto.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/21/la-otan-se-prepara-para-un-2027-de-mayor-tension-con-rusia-divisiones-internas-y-desafios-para-la-seguridad-de-europa/",
+          "url": "https://www.infobae.com/america/mundo/2026/12/22/tras-una-llamada-con-trump-zelensky-anuncio-que-estados-unidos-enviara-mas-interceptores-patriot/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Trump anunció una tregua navideña en Ucrania del 24 al 26 de diciembre",
-          "resumen": "El anuncio se hizo en la cumbre del G20 en Miami; Putin participó por videoconferencia y Zelenski no fue invitado.",
-          "fuente": "Noticias SIN",
-          "url": "https://noticiassin.com/mundo/2026/12/15/trump-anuncia-tregua-en-ucrania-del-24-al-26-de-diciembre-2189432/",
-          "fuentes_extra": [
-            "Infobae"
-          ]
-        },
-        {
-          "titulo": "Crisis política en Malasia: la principal coalición aliada de Anwar Ibrahim retiró su apoyo",
-          "resumen": "Barisan Nasional confirmó que todos sus ministros renunciarán, dejando al Gobierno con una mayoría ajustada y posibles elecciones anticipadas.",
+          "titulo": "Israel condicionó la reconstrucción de Gaza al desarme de Hamas",
+          "resumen": "El ministro de Defensa Avigdor Liberman recorrió el enclave y ordenó preparar a las fuerzas ante la posibilidad de que las milicias no entreguen sus armas.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/21/crisis-politica-en-malasia-la-principal-coalicion-aliada-de-anwar-ibrahim-retiro-su-apoyo-y-dejo-al-gobierno-con-una-mayoria-ajustada/",
+          "url": "https://www.infobae.com/america/mundo/2026/12/22/el-ministro-de-defensa-de-israel-condiciono-la-reconstruccion-de-gaza-al-desarme-de-hamas/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Los hutíes reivindicaron nuevos ataques contra dos puertos y el principal oleoducto de Arabia Saudita",
-          "resumen": "El grupo yemení apuntó a una estación de bombeo del oleoducto Este-Oeste, clave para exportar crudo tras el bloqueo del estrecho de Ormuz.",
+          "titulo": "León XIV pidió redoblar los esfuerzos contra los abusos y deslizó críticas a la Curia",
+          "resumen": "El Papa reclamó mayor firmeza frente a los abusos y apuntó contra las internas dentro de la Curia romana.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/leon-xiv-pidio-redoblar-los-esfuerzos-contra-los-abusos-y-deslizo-criticas-a-las-internas-en-la-nid21122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Señalan a Irán por los reiterados ataques contra petroleros frente a la costa de Irak",
+          "resumen": "Siete buques fueron alcanzados en una semana cerca de Basora, en coincidencia con el intento de Bagdad de desarmar a las milicias proiraníes.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/20/los-huties-reivindicaron-nuevos-ataques-contra-dos-puertos-y-el-principal-oleoducto-de-arabia-saudita/",
+          "url": "https://www.infobae.com/america/mundo/2026/12/22/senalan-a-iran-por-los-reiterados-ataques-contra-petroleros-frente-a-la-costa-de-irak/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "La tormenta Diane dejó un muerto y varios heridos tras su paso por España y Portugal",
+          "resumen": "El temporal provocó daños en la península ibérica, con fuertes vientos y lluvias que afectaron a distintas regiones.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/la-tormenta-diane-dejo-un-muerto-y-varios-heridos-tras-su-paso-por-espana-y-portugal-nid21122026/",
           "fuentes_extra": []
         }
       ]
@@ -118,24 +112,38 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Un Nobel de economía y un execonomista jefe del FMI advierten que la IA aún no se ve en la productividad",
-          "resumen": "Sostienen que el auge de la inteligencia artificial todavía no impacta en los datos de productividad y podría derivar en una recesión global.",
+          "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con nuevas restricciones de seguridad",
+          "resumen": "Los nuevos modelos llegan con límites de seguridad reforzados, en medio del debate sobre el control de los sistemas más capaces.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
+          "url": "https://www.infobae.com/tecno/2026/12/22/anthropic-lanza-claude-opus-56-y-sonnet-56-con-nuevas-restricciones-de-seguridad/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Un exploit permite incrementar hasta un 94% el rendimiento de las GeForce RTX 20, 30 y 40 en IA",
-          "resumen": "Desarrolladores independientes eludieron las limitaciones que Nvidia impone por defecto a sus GPU de consumo en operaciones matemáticas para IA.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/categoria/inteligencia-artificial",
+          "titulo": "Un estudio advierte que Anthropic no puede detectar agentes de IA \"descontrolados\"",
+          "resumen": "La investigación señala límites en la capacidad de las empresas para identificar comportamientos autónomos no deseados de sus agentes.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/anthropic-no-tiene-la-capacidad-para-detectar-agentes-de-ia-descontrolados-segun-estudio/",
           "fuentes_extra": []
         },
         {
-          "titulo": "'Slopaganda', palabra del año: anatomía de la nueva manipulación digital con IA",
-          "resumen": "El término describe la ola de contenido generado por IA de baja calidad usado para manipular la conversación pública.",
-          "fuente": "ImpactoTIC",
-          "url": "https://impactotic.co/inteligencia-artificial/",
+          "titulo": "Los agentes de IA pueden exponer tu información personal por un simple enlace roto",
+          "resumen": "Un estudio advierte que fallas tan básicas como un link caído pueden derivar en fugas de datos personales de los usuarios.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/los-agentes-de-ia-pueden-poner-en-riesgo-tu-informacion-personal-por-un-simple-enlace-roto-advierte-un-estudio/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Startups como Perplexity y Harvey abandonan los modelos más caros de OpenAI y Anthropic",
+          "resumen": "Las empresas de IA buscan reducir pérdidas migrando a modelos más baratos para sostener sus márgenes.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/startups-de-ia-como-perplexity-y-harvey-comienzan-a-abandonar-los-modelos-mas-caros-de-openai-y-anthropic-para-reducir-sus-perdidas/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Amazon compra toda la electricidad de una central nuclear y financiará 12 reactores para la IA",
+          "resumen": "La compañía asegura energía para sus centros de datos y apuesta por la nuclear ante la creciente demanda eléctrica de la IA.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/amazon-compra-toda-la-electricidad-de-una-central-nuclear-y-financiara-la-construccion-de-12-reactores-para-impulsar-la-ia/",
           "fuentes_extra": []
         }
       ]
@@ -144,39 +152,46 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Android se blinda contra las estafas telefónicas con tres novedades en diciembre",
-          "resumen": "Google sumó funciones antiestafa al sistema, aunque solo una de las tres llega por ahora a España.",
-          "fuente": "Xataka Móvil",
-          "url": "https://www.xatakamovil.com/sistemas-operativos/android-se-blinda-estafas-telefonicas-tres-novedades-diciembre-solo-ellas-aterriza-espana",
+          "titulo": "Copilot: tenés hasta el 31 de diciembre para migrar a la nueva app y no perder tus chats",
+          "resumen": "Microsoft no podrá trasladar después de esa fecha el contenido pendiente de la versión anterior; ya se retiraron los chats grupales y dos funciones.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/como-no-perder-tus-chats-de-copilot-tienes-hasta-el-31-de-diciembre-para-entrar-a-la-nueva-app/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La gran actualización de Google de diciembre lleva \"tocar para compartir\" a más teléfonos",
-          "resumen": "La función, antes limitada a la serie Pixel, se extiende a más dispositivos Android.",
-          "fuente": "Xataka Móvil",
-          "url": "https://www.xatakamovil.com/sistemas-operativos/gran-actualizacion-google-diciembre-trae-regalo-tocar-para-compartir-llega-a-telefonos",
+          "titulo": "MrBeast usó 1.107 cámaras, hizo colapsar Adobe y ahora cambiarán el software",
+          "resumen": "El volumen de material superó la capacidad del editor de video, lo que motivará ajustes en la herramienta.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/mrbeast-uso-1107-camaras-hizo-que-colapsara-adobe-y-ahora-cambiaran-el-software/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Plegables, IA y hardware sin pantalla: los hitos tecnológicos de 2026",
-          "resumen": "Un repaso del año marcado por la consolidación de los móviles plegables y la irrupción de dispositivos de IA sin pantalla.",
-          "fuente": "Noticias SIN",
-          "url": "https://noticiassin.com/tecnologia/2026/12/20/plegables-ia-y-hardware-sin-pantalla-los-hitos-de-2026-2192640",
+          "titulo": "Cinco apps falsas de Muse, la IA de Meta, robaron cuentas de Facebook desde la App Store",
+          "resumen": "Las aplicaciones fraudulentas se hicieron pasar por la IA de Meta para apropiarse de credenciales de los usuarios.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/cinco-apps-falsas-de-muse-la-ia-de-meta-robaron-cuentas-de-facebook-desde-la-tienda-de-apple/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Guía de regalos para Navidad 2026: ideas tech para todos los presupuestos",
-          "resumen": "Una selección de dispositivos y accesorios tecnológicos para regalar en estas fiestas, ordenados por gustos y presupuesto.",
-          "fuente": "Xataka México",
-          "url": "https://www.xataka.com.mx/seleccion/guia-regalos-para-navidad-2026-lista-ideas-tech-para-todos-presupuestos-gustos",
+          "titulo": "La PlayStation 5 ya puede ejecutar Windows 11 sin emuladores",
+          "resumen": "Un avance técnico permite correr el sistema operativo de Microsoft directamente en la consola de Sony.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/playstation-5-ya-puede-ejecutar-windows-11-sin-necesidad-de-emuladores/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Un ciberataque dejó sin web ni app a 2,6 millones de clientes del banco público de Portugal",
+          "resumen": "El ataque interrumpió los servicios digitales de la entidad, afectando a millones de usuarios.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/22/un-ciberataque-dejo-sin-sitio-web-ni-aplicacion-a-26-millones-de-clientes-del-banco-publico-de-portugal/",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Hoy, domingo 21 de diciembre, arranca una semana caliente en el Congreso: los libertarios cuentan votos en el Senado por el acuerdo comercial con Estados Unidos, mientras Diputados define los cambios al Presupuesto 2027 y al Súper RIGI. Milei prepara una cadena nacional antes de Navidad y ya se promulgó la ley contra la ludopatía. En lo económico, Caputo detalló el blindaje financiero para 2027 y dijo que el Banco Central se va a defender si lo atacan; el dólar oficial se mueve en torno a los mil seiscientos cincuenta pesos. En el mundo, la OTAN se prepara para un 2027 de más tensión con Rusia y Trump anunció una tregua navideña en Ucrania del 24 al 26. Y en tecnología, un Nobel de economía advierte que la inteligencia artificial todavía no se nota en la productividad y hasta podría empujar una recesión global. Buen domingo.",
-    "texto_en": "Good morning Charly. Today, Sunday December 21st, a busy week kicks off in Congress: lawmakers are counting votes in the Senate over the trade deal with the United States, while the lower house settles changes to the 2027 budget and the Super RIGI. Milei is preparing a national address before Christmas, and a new law against gambling addiction has just been enacted. On the economy, Economy Minister Caputo laid out the financial shield for 2027 and said the Central Bank will defend itself if attacked; the official dollar is trading around sixteen hundred and fifty pesos. Abroad, NATO is bracing for a more tense 2027 with Russia, and Trump announced a Christmas truce in Ukraine from the 24th to the 26th. And in tech, a Nobel economist warns that artificial intelligence still isn't showing up in productivity and could even trigger a global recession. Have a great Sunday.",
+    "texto_es": "Buenos días Charly. Arranca el martes 22 de diciembre con el Congreso como protagonista: Diputados le dio sanción definitiva al Presupuesto 2027 y al Súper RIGI, con más fondos para las universidades, mientras el Senado no logró quórum para tratar el acuerdo comercial con Estados Unidos. En lo económico, el riesgo país perforó los 800 puntos, su nivel más bajo desde octubre, y el Gobierno activó un plan B para asegurar el pago de la deuda del año que viene. En el mundo, Zelensky anunció más interceptores Patriot tras hablar con Trump, Israel condicionó la reconstrucción de Gaza al desarme de Hamas y el papa León catorce pidió más firmeza contra los abusos. Y en tecnología, jornada cargada con inteligencia artificial: Anthropic lanzó Claude Opus y Sonnet cinco punto seis con más restricciones de seguridad, varios estudios encendieron alarmas sobre los agentes de IA, y Amazon se aseguró energía nuclear para alimentar sus centros de datos. Que tengas un buen día.",
+    "texto_en": "Good morning Charly. This Tuesday, December 22nd, Congress takes center stage in Argentina: the lower house gave final approval to the 2027 budget and the Super RIGI investment regime, with more funding for universities, while the Senate failed to reach quorum to debate the trade deal with the United States. On the economy, country risk broke below 800 points, its lowest since October, and the government activated a backup plan to secure next year's debt payments. Around the world, Zelensky announced more Patriot interceptors after a call with Trump, Israel tied Gaza's reconstruction to the disarmament of Hamas, and Pope Leo the fourteenth called for firmer action against abuse. In tech, a busy day for artificial intelligence: Anthropic released Claude Opus and Sonnet five point six with tighter safety limits, several studies raised alarms about AI agents, and Amazon locked in nuclear power to feed its data centers. Have a great day.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
