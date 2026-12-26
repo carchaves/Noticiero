@@ -1,31 +1,39 @@
 {
-  "fecha": "2026-12-25",
-  "fecha_larga": "Viernes 25 de diciembre de 2026",
+  "fecha": "2026-12-26",
+  "fecha_larga": "Sábado 26 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei cierra filas y prepara 2027 en modo campaña",
-          "resumen": "El Gobierno ya planifica la estrategia electoral con recorridas de Javier y Karina Milei por las provincias.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/politica/milei-cierra-filas-prepara-2027-modo-campana-20261225092823",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Repercusiones de la entrevista de Milei: avanza un nuevo pedido de juicio político por $LIBRA",
-          "resumen": "Milei admitió errores sobre Malvinas y $LIBRA; Paulón anunció que ampliará su pedido de juicio político.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
+          "titulo": "Milei convocó al Congreso a sesiones extraordinarias para tratar el Presupuesto 2027, las PASO y la ley de Malvinas",
+          "resumen": "Por decreto, el Gobierno habilitó un temario de 11 iniciativas para diciembre, con el Presupuesto 2027 como prioridad.",
+          "fuente": "elDiarioAR",
+          "url": "https://www.eldiarioar.com/politica/milei-convoco-sesiones-extraordinarias-tratar-presupuesto-paso-ley-malvinas_1_13706768.html",
           "fuentes_extra": [
-            "Noticias Argentinas"
+            "Perfil",
+            "Economis"
           ]
         },
         {
-          "titulo": "Milei nombró por decreto a tres jueces y una defensora, y pidió al gabinete descansar en enero",
-          "resumen": "Designaciones judiciales en el Boletín Oficial tras el balance económico por cadena nacional.",
-          "fuente": "Noticias Argentinas",
-          "url": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-24-de-diciembre-de-2026_a6b2ce1db646f63353c7dfa69",
+          "titulo": "Milei lanzó la campaña bonaerense en Mar del Plata: \"Ganamos la batalla cultural\"",
+          "resumen": "El Presidente apuntó contra el peronismo entre protestas y prometió \"pintar de violeta\" la provincia.",
+          "fuente": "Letra P",
+          "url": "https://www.letrap.com.ar/politica/javier-milei-lanzo-la-campana-bonaerense-vamos-pintar-violeta-la-provincia-n5427597",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "CFK y Kicillof buscan una cumbre en La Plata con un temario político sobre la mesa",
+          "resumen": "El peronismo intenta ordenar su interna y definir el rumbo de cara a 2027.",
+          "fuente": "Página/12",
+          "url": "https://www.pagina12.com.ar/2026/12/21/cumbre-cfk-kicillof-en-la-plata-quieren-que-sea-con-un-temario-politico-sobre-la-mesa/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Milei y sus medidas, en vivo: las repercusiones del arco político tras su entrevista",
+          "resumen": "Seguimiento de las reacciones oficialistas y opositoras a los últimos anuncios y definiciones del Presidente.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
           "fuentes_extra": []
         }
       ]
@@ -34,27 +42,30 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "A cuánto cerrarán el dólar y la inflación en 2026, según los principales analistas",
-          "resumen": "El mercado espera una inflación anual en torno al 31% y un dólar mayorista promedio cercano a $1.616 en diciembre.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/05/a-cuanto-cerraran-el-dolar-y-la-inflacion-en-2026-segun-los-principales-analistas-del-pais/",
+          "titulo": "El dólar blue cerró en $1.705 y el riesgo país perforó los 800 puntos antes de Navidad",
+          "resumen": "El oficial quedó en torno a $1.655 y el índice de riesgo aflojó a unos 792 puntos en la última rueda previa a las fiestas.",
+          "fuente": "Opinando San Nicolás",
+          "url": "https://www.opinandosannicolas.ar/2026/12/dolar-riesgo-pais-cierre-23-diciembre-2026/",
           "fuentes_extra": [
-            "mnews"
+            "Noticias Argentinas",
+            "Sumario"
           ]
         },
         {
-          "titulo": "Dólar e inflación: qué prevén las consultoras para diciembre según el REM del BCRA",
-          "resumen": "El último relevamiento proyecta 1,9% de inflación mensual y un dólar cercano a $1.645 hacia enero.",
-          "fuente": "Bloomberg Línea",
-          "url": "https://www.bloomberglinea.com/latinoamerica/argentina/dolar-e-inflacion-que-preven-los-expertos-para-diciembre-de-2026-segun-el-rem-del-bcra-y-bancos/",
+          "titulo": "Inflación en torno al 15% y reservas sobre los US$51.000 millones conviven con recesión técnica y desempleo",
+          "resumen": "Un análisis describe la divergencia entre la foto financiera favorable y la debilidad de la economía real.",
+          "fuente": "Ámbito",
+          "url": "https://ambito.com/opiniones/inflacion-15-y-reservas-arriba-us51000-millones-conviven-recesion-tecnica-y-desempleo-83-n6357784",
           "fuentes_extra": []
         },
         {
-          "titulo": "Bandas cambiarias: el techo superaría los $2.000 en diciembre",
-          "resumen": "La actualización se rige por la inflación de octubre (2,17%); el mayorista acumula una suba del 11% en 2026, por debajo de los precios.",
-          "fuente": "El Destape",
-          "url": "https://www.eldestapeweb.com/economia/cuanto-va-llegar-dolar-diciembre-2026-argentina-informe-consultoras-bancos-privados-20261207121442",
-          "fuentes_extra": []
+          "titulo": "El riesgo país bajó a 791 puntos, pero subieron todas las cotizaciones del dólar",
+          "resumen": "Jornada dispar en los mercados: alivio en la deuda soberana y presión sobre las distintas variantes del dólar.",
+          "fuente": "El Tribuno",
+          "url": "https://www.eltribuno.com/nacionales/2026-12-21-19-58-0-el-riesgo-pais-bajo-a-791-puntos-pero-subieron-todas-las-cotizaciones-del-dolar",
+          "fuentes_extra": [
+            "El Liberal"
+          ]
         }
       ]
     },
@@ -62,26 +73,29 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Rusia y Ucrania se acusan de violar la tregua navideña de 48 horas",
-          "resumen": "Es la primera de tres pausas previstas; el Kremlin rechazó de hecho un alto el fuego más prolongado propuesto por Zelensky.",
-          "fuente": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/93901",
+          "titulo": "Rusia retomó los ataques contra Kiev tras el fin de la tregua navideña con Ucrania",
+          "resumen": "Explosiones y misiles balísticos golpearon la capital horas después del alto el fuego; se reportan muertos y cortes de servicios.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/guerra-en-ucrania-rusia-lanzo-un-poderoso-ataque-contra-kiev-tras-el-alto-al-fuego-por-navidad-nid25122026/",
           "fuentes_extra": [
-            "Xinhua"
+            "Infobae",
+            "BioBioChile"
           ]
         },
         {
-          "titulo": "Ataques rusos horas antes de la tregua dejan al menos 19 muertos",
-          "resumen": "Misiles y drones golpearon Kyiv, Zaporiyia y otras ciudades; un dron dañó la sede del CICR en la capital ucraniana.",
-          "fuente": "Xinhua",
-          "url": "https://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html",
-          "fuentes_extra": []
+          "titulo": "Trump calificó la captura de Maduro como uno de sus principales logros de 2026",
+          "resumen": "En su mensaje navideño aseguró haber \"tomado el control\" de Venezuela y advirtió con nuevas medidas contra Caracas e Irán.",
+          "fuente": "La Jornada",
+          "url": "https://www.jornada.com.mx/noticia/2026/12/25/mundo/trump-asegura-que-incursionar-en-venezuela-y-derrocar-a-maduro-fue-uno-de-sus-principales-logros-de-2026",
+          "fuentes_extra": [
+            "El Nacional"
+          ]
         },
         {
-          "titulo": "Los hutíes reivindican ataques contra instalaciones energéticas saudíes y EE.UU. y China extienden su tregua comercial",
-          "resumen": "Golpes a plantas de gas y refinerías en Arabia Saudita, protestas de Hezbollah en Beirut y seis meses más de pausa arancelaria entre Washington y Pekín.",
-          "fuente": "GlobeTV",
-          "url": "https://globetv.app/news/world-news-24-hours-december-24-2026",
+          "titulo": "Un informe sitúa a Israel incumpliendo el plan de paz de Trump en Gaza al limitar la ayuda humanitaria",
+          "resumen": "Registros militares israelíes muestran siete meses de ayuda por debajo de los 600 camiones diarios pactados.",
+          "fuente": "Moncloa",
+          "url": "https://moncloa.com/2026/12/25/israel-incumple-plan-paz-gaza-trump-3493898",
           "fuentes_extra": []
         }
       ]
@@ -90,27 +104,30 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6",
-          "resumen": "Nuevos modelos tope de gama tras sacar a Claude Duet de preview; la empresa marcó como 'incierto' su riesgo de I+D automatizada.",
+          "titulo": "Semana intensa de lanzamientos: OpenAI presenta GPT-6.3 Astra, Anthropic saca Claude Duet del preview y Google despliega los Gemini Minis",
+          "resumen": "Las tres grandes empresas de IA aceleraron sus anuncios de modelos y agentes en la segunda semana de diciembre.",
           "fuente": "Open Data Science",
           "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Google lanza Gemini 4 Live mientras OpenAI abre sus agentes Dots al mundo",
+          "resumen": "Nuevas funciones de voz y traducción en tiempo real, y agentes proactivos que se expanden en ChatGPT.",
+          "fuente": "AI Compass",
+          "url": "https://ashutoshai.com/ai-compass/2026/12/02/",
           "fuentes_extra": [
-            "SoftwareReviews"
+            "CellCog"
           ]
         },
         {
-          "titulo": "OpenAI despliega GPT-6.3 Astra en ChatGPT, Codex y la API",
-          "resumen": "Disponible para planes pagos; en paralelo previsualizó GPT-Ada vía acceso temprano Voyager, sin fecha de lanzamiento amplio.",
-          "fuente": "Open Data Science",
-          "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Google lanza Gemini Helium como modelo por defecto de su nuevo agente",
-          "resumen": "Se despliega en la app Gemini y en AI Mode para suscriptores Pro y Ultra, junto a avances en seguridad con Gemini Titanium.",
-          "fuente": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
-          "fuentes_extra": []
+          "titulo": "La IA cierra 2026 como sector geoestratégico: entre agentes autónomos y nuevas amenazas",
+          "resumen": "Balance de fin de año: los sistemas pasan de generar contenido a ejecutar tareas, con desafíos de ciberseguridad y supervisión.",
+          "fuente": "El Diario (Venezuela)",
+          "url": "https://eldiario.com/2026/12/20/2026-ia-avanza-pasos-agigantados-sector-estrategico/",
+          "fuentes_extra": [
+            "Extra",
+            "Vanguardia MX"
+          ]
         }
       ]
     },
@@ -118,32 +135,32 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Apple amplía su alianza con Micron para fabricar memoria en EE.UU.",
-          "resumen": "Acuerdo para producir memoria destinada a los módems celulares propios de Apple en la planta de Micron en Virginia.",
-          "fuente": "MacDailyNews",
-          "url": "https://macdailynews.com/2026/12/23/how-apples-virginia-memory-deal-with-micron-targets-cellular-independence",
+          "titulo": "Xiaomi 18 Pro Max, análisis: un telefonazo con gran autonomía y cámara, empañado por la publicidad de HyperOS",
+          "resumen": "Llega con Android 17 y HyperOS 4.0.7; destaca por batería y fotografía, pero molesta la cantidad de anuncios de la capa.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones",
           "fuentes_extra": []
         },
         {
-          "titulo": "Apple inicia el ensamblaje del Mac mini en Houston con chips M6 y M5 Pro",
-          "resumen": "Las primeras unidades fabricadas en EE.UU. llegarían a clientes la próxima semana.",
-          "fuente": "Verak World",
-          "url": "https://verakworld.com/today-technology-news-december-17-2026-60-latest-tech-updates-in-ai-smartphones-chips-india/",
+          "titulo": "Premios Xataka 2026: el iPhone 18 Pro Max gana en premium y el Nothing Phone (4a) Pro en calidad-precio",
+          "resumen": "La redacción y los lectores eligieron a los mejores dispositivos del año; el Xiaomi 17 Ultra se llevó el premio de la comunidad.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/seleccion/donde-comprar-barato-dispositivos-ganadores-premios-xataka-verisure-2026",
           "fuentes_extra": []
         },
         {
-          "titulo": "Chips en el centro de la agenda: tregua Trump-Xi y nuevos pactos de seguridad de IA",
-          "resumen": "Microsoft y Amazon se suman al pacto voluntario de seguridad de IA de la Casa Blanca mientras los semiconductores dominan la negociación comercial.",
-          "fuente": "KillTheAI",
-          "url": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
+          "titulo": "Mejores móviles de 2026: cuál comprar según el uso y seis modelos recomendados",
+          "resumen": "Guía actualizada de compra con el Samsung Galaxy S26 Ultra como favorito si hay que quedarse con uno solo.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/seleccion/mejores-moviles",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Hoy es Navidad y las noticias vienen tranquilas, pero con varios frentes abiertos. En política, Milei ya entró en modo campaña pensando en 2027, con recorridas por las provincias, mientras crecen las repercusiones por su entrevista: admitió errores sobre Malvinas y la causa Libra, y avanza un nuevo pedido de juicio político. En lo económico, los analistas ven la inflación de 2026 cerrando cerca del treinta y uno por ciento, con el dólar mayorista rondando los mil seiscientos pesos y el techo de la banda acercándose a los dos mil. En el mundo, Rusia y Ucrania se acusan mutuamente de violar la tregua de Navidad, después de ataques que dejaron al menos diecinueve muertos; además, los hutíes golpearon instalaciones energéticas saudíes y Estados Unidos y China extendieron su tregua comercial. En tecnología e inteligencia artificial, semana intensa: Anthropic lanzó Claude Opus y Sonnet cinco punto seis, OpenAI desplegó GPT seis punto tres Astra, Google presentó Gemini Helium, y Apple reforzó su producción en Estados Unidos con un acuerdo de memoria junto a Micron y el ensamblaje del Mac mini en Houston. Buen día y felices fiestas.",
-    "texto_en": "Good morning Charly. It's Christmas Day, and the news is calm but with several fronts open. In Argentine politics, Milei has shifted into campaign mode ahead of 2027, touring the provinces, while fallout from his interview grows: he admitted mistakes over the Malvinas and the Libra case, and a fresh impeachment request is moving forward. On the economy, analysts see 2026 inflation closing near thirty-one percent, with the wholesale dollar around sixteen hundred pesos and the currency band ceiling approaching two thousand. Internationally, Russia and Ukraine accuse each other of breaking the Christmas truce after strikes that killed at least nineteen people, Houthis hit Saudi energy sites, and the United States and China extended their trade truce by six months. In tech and AI, it's been a busy week: Anthropic released Claude Opus and Sonnet five point six, OpenAI shipped GPT six point three Astra, Google launched Gemini Helium, and Apple boosted US production with a memory deal alongside Micron and Mac mini assembly in Houston. Have a great day and happy holidays.",
+    "texto_es": "Buenos días Charly. Arranca el sábado 26 de diciembre con la política metida de lleno en el Congreso: Milei convocó a sesiones extraordinarias para empujar el Presupuesto 2027, las PASO y la ley de Malvinas, mientras lanzaba en Mar del Plata su campaña bonaerense y el peronismo busca ordenarse entre Cristina y Kicillof. En la economía, el dólar blue cerró cerca de los mil setecientos cinco pesos antes de Navidad y el riesgo país aflojó por debajo de los ochocientos puntos, con una inflación en torno al quince por ciento que convive con recesión técnica. En el mundo, Rusia volvió a atacar Kiev apenas terminó la tregua navideña, dejando muertos y cortes de servicios; Trump se jactó de la captura de Maduro como su gran logro del año y amenazó a Venezuela e Irán, y un informe acusa a Israel de incumplir el plan de paz en Gaza. En inteligencia artificial, semana de lanzamientos fuertes: OpenAI presentó GPT seis punto tres, Anthropic sacó a Claude Duet del preview y Google desplegó sus Gemini Minis y el modo Gemini cuatro en vivo. Y en tecnología, Xataka analizó el Xiaomi 18 Pro Max y entregó sus premios del año, con el iPhone 18 Pro Max como mejor gama alta. Que tengas un buen día.",
+    "texto_en": "Good morning Charly. It's Saturday, December 26th. In Argentine politics, Milei called Congress into extraordinary sessions to push the 2027 budget, the primary elections and the Malvinas law, while launching his Buenos Aires province campaign in Mar del Plata, and the Peronist camp tries to regroup around Cristina and Kicillof. On the economy, the blue dollar closed near seventeen hundred pesos before Christmas and country risk eased below eight hundred points, with inflation around fifteen percent coexisting with a technical recession. Around the world, Russia resumed strikes on Kyiv just as the Christmas truce ended, leaving people dead and services cut; Trump boasted about capturing Maduro as his main achievement of the year and warned Venezuela and Iran, while a report accuses Israel of breaching Trump's Gaza peace plan. In artificial intelligence, a big week of launches: OpenAI unveiled GPT six point three, Anthropic took Claude Duet out of preview, and Google rolled out its Gemini Minis and Gemini four Live. And in tech, Xataka reviewed the Xiaomi 18 Pro Max and handed out its yearly awards, with the iPhone 18 Pro Max named best premium phone. Have a great day.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
