@@ -1,40 +1,39 @@
 {
-  "fecha": "2026-12-26",
-  "fecha_larga": "Sábado 26 de diciembre de 2026",
+  "fecha": "2026-12-27",
+  "fecha_larga": "Domingo 27 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei convocó al Congreso a sesiones extraordinarias para tratar el Presupuesto 2027, las PASO y la ley de Malvinas",
-          "resumen": "Por decreto, el Gobierno habilitó un temario de 11 iniciativas para diciembre, con el Presupuesto 2027 como prioridad.",
-          "fuente": "elDiarioAR",
-          "url": "https://www.eldiarioar.com/politica/milei-convoco-sesiones-extraordinarias-tratar-presupuesto-paso-ley-malvinas_1_13706768.html",
+          "titulo": "Círculo rojo: Milei, el pragmatismo de fin de año y las incógnitas de cara a la campaña",
+          "resumen": "El Gobierno cierra 2026 con conflictos saldados y gestos al sindicalismo, pero con interrogantes sobre Bullrich, las provincias y la pelea con Kicillof.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/27/circulo-rojo-milei-el-pragmatismo-de-fin-de-ano-y-las-incognitas-de-cara-a-la-campana/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El verano electoral de los Milei: cómo se prepara el Gobierno para una campaña que empezará en febrero",
+          "resumen": "Neuquén abrirá el calendario en mes y medio y la Casa Rosada arma un cronograma de recorridas por el interior.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/27/el-verano-electoral-de-los-milei-como-se-prepara-el-gobierno-para-una-campana-que-empezara-en-febrero/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El Senado en 2026: agilidad en extraordinarias, meses frenados y récord en pliegos judiciales",
+          "resumen": "La Cámara alta prestó 608 acuerdos, un récord en nombramientos judiciales, con victorias de Bullrich y un traspié final por el tratado con EE.UU.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/27/el-senado-en-2026-agilidad-en-extraordinarias-meses-frenados-por-adorni-y-el-record-en-pliegos-judiciales/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Conflicto político por El Niño: Karina Milei viajará a las zonas inundadas y la oposición reclama fondos",
+          "resumen": "La Agencia Federal de Emergencias cuenta 18.141 afectados en seis provincias; UxP pide $1,2 billones y el Gobierno giró $19.500 millones.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/27/karina-milei-viajara-a-las-zonas-inundadas-por-el-fenomeno-el-nino-junto-a-varios-ministros/",
           "fuentes_extra": [
-            "Perfil",
-            "Economis"
+            "Infobae"
           ]
-        },
-        {
-          "titulo": "Milei lanzó la campaña bonaerense en Mar del Plata: \"Ganamos la batalla cultural\"",
-          "resumen": "El Presidente apuntó contra el peronismo entre protestas y prometió \"pintar de violeta\" la provincia.",
-          "fuente": "Letra P",
-          "url": "https://www.letrap.com.ar/politica/javier-milei-lanzo-la-campana-bonaerense-vamos-pintar-violeta-la-provincia-n5427597",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "CFK y Kicillof buscan una cumbre en La Plata con un temario político sobre la mesa",
-          "resumen": "El peronismo intenta ordenar su interna y definir el rumbo de cara a 2027.",
-          "fuente": "Página/12",
-          "url": "https://www.pagina12.com.ar/2026/12/21/cumbre-cfk-kicillof-en-la-plata-quieren-que-sea-con-un-temario-politico-sobre-la-mesa/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Milei y sus medidas, en vivo: las repercusiones del arco político tras su entrevista",
-          "resumen": "Seguimiento de las reacciones oficialistas y opositoras a los últimos anuncios y definiciones del Presidente.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
-          "fuentes_extra": []
         }
       ]
     },
@@ -42,30 +41,39 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "El dólar blue cerró en $1.705 y el riesgo país perforó los 800 puntos antes de Navidad",
-          "resumen": "El oficial quedó en torno a $1.655 y el índice de riesgo aflojó a unos 792 puntos en la última rueda previa a las fiestas.",
-          "fuente": "Opinando San Nicolás",
-          "url": "https://www.opinandosannicolas.ar/2026/12/dolar-riesgo-pais-cierre-23-diciembre-2026/",
-          "fuentes_extra": [
-            "Noticias Argentinas",
-            "Sumario"
-          ]
-        },
-        {
-          "titulo": "Inflación en torno al 15% y reservas sobre los US$51.000 millones conviven con recesión técnica y desempleo",
-          "resumen": "Un análisis describe la divergencia entre la foto financiera favorable y la debilidad de la economía real.",
-          "fuente": "Ámbito",
-          "url": "https://ambito.com/opiniones/inflacion-15-y-reservas-arriba-us51000-millones-conviven-recesion-tecnica-y-desempleo-83-n6357784",
+          "titulo": "La recesión técnica llegó a su fin en el cuarto trimestre y el desafío es consolidar el envión",
+          "resumen": "El año cierra con inflación en baja, tenue recuperación del consumo y menor riesgo país, pero con riesgos para el escenario preelectoral.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El riesgo país bajó a 791 puntos, pero subieron todas las cotizaciones del dólar",
-          "resumen": "Jornada dispar en los mercados: alivio en la deuda soberana y presión sobre las distintas variantes del dólar.",
-          "fuente": "El Tribuno",
-          "url": "https://www.eltribuno.com/nacionales/2026-12-21-19-58-0-el-riesgo-pais-bajo-a-791-puntos-pero-subieron-todas-las-cotizaciones-del-dolar",
-          "fuentes_extra": [
-            "El Liberal"
-          ]
+          "titulo": "La baja del riesgo país descomprimió tensiones",
+          "resumen": "El retroceso del riesgo país alivió el clima financiero y dio aire al programa económico de cara a 2027.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/la-baja-del-riesgo-pais-descomprimio-tensiones-nid27122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Las reformas estructurales que se necesitan para crecer a tasas más altas",
+          "resumen": "Economistas marcan la agenda pendiente -laboral, impositiva y fiscal- para sostener un crecimiento más alto el año próximo.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/las-reformas-estructurales-que-se-necesitan-para-crecer-a-tasas-mas-altas-nid27122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Caputo, el ministro de Economía que más duró en el cargo en 20 años",
+          "resumen": "Con 1113 días de gestión, el ministro integra el reducido grupo que superó los 1000 días desde el regreso de la democracia.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/caputo-se-convirtio-en-el-ministro-de-economia-que-mas-duro-en-el-cargo-en-20-anos-nid26122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Qué economía se espera para 2027",
+          "resumen": "El economista Diego Coatz advierte que, pese a un contexto externo favorable, persiste el deterioro de la actividad.",
+          "fuente": "Página/12",
+          "url": "https://www.pagina12.com.ar/2026/12/23/que-economia-se-espera-para-2027/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -73,29 +81,40 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Rusia retomó los ataques contra Kiev tras el fin de la tregua navideña con Ucrania",
-          "resumen": "Explosiones y misiles balísticos golpearon la capital horas después del alto el fuego; se reportan muertos y cortes de servicios.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/guerra-en-ucrania-rusia-lanzo-un-poderoso-ataque-contra-kiev-tras-el-alto-al-fuego-por-navidad-nid25122026/",
+          "titulo": "Israel: Eisenkot liderará una junta del Consejo de Seguridad tras protestas en Tel Aviv con 100 detenidos",
+          "resumen": "El primer ministro convocó una reunión especial ante los disturbios y denunció una campaña de desinformación contra su gobierno.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/27/eisenkot-liderara-una-junta-del-consejo-de-seguridad-israeli-tras-las-protestas-en-tel-aviv-que-dejaron-100-detenidos/",
           "fuentes_extra": [
-            "Infobae",
-            "BioBioChile"
+            "Infobae"
           ]
         },
         {
-          "titulo": "Trump calificó la captura de Maduro como uno de sus principales logros de 2026",
-          "resumen": "En su mensaje navideño aseguró haber \"tomado el control\" de Venezuela y advirtió con nuevas medidas contra Caracas e Irán.",
-          "fuente": "La Jornada",
-          "url": "https://www.jornada.com.mx/noticia/2026/12/25/mundo/trump-asegura-que-incursionar-en-venezuela-y-derrocar-a-maduro-fue-uno-de-sus-principales-logros-de-2026",
-          "fuentes_extra": [
-            "El Nacional"
-          ]
+          "titulo": "A 12 meses de las protestas, la Guardia Revolucionaria consolidó el control en el año más turbulento de Irán",
+          "resumen": "Tras la guerra con EE.UU. e Israel y la muerte de Khamenei, el aparato de seguridad transformó la crisis en cohesión.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/27/a-12-meses-de-las-protestas-como-la-guardia-revolucionaria-consolido-el-control-en-el-ano-mas-turbulento-de-iran/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Un informe sitúa a Israel incumpliendo el plan de paz de Trump en Gaza al limitar la ayuda humanitaria",
-          "resumen": "Registros militares israelíes muestran siete meses de ayuda por debajo de los 600 camiones diarios pactados.",
-          "fuente": "Moncloa",
-          "url": "https://moncloa.com/2026/12/25/israel-incumple-plan-paz-gaza-trump-3493898",
+          "titulo": "Retórica, presión o intervención: las opciones de Trump frente a Cuba",
+          "resumen": "La presión de EE.UU. se tradujo en ejercicios militares en el Caribe; analistas repasan hasta dónde podría llegar Washington.",
+          "fuente": "France 24",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ret%C3%B3rica-mayor-presi%C3%B3n-o-intervenci%C3%B3n-las-opciones-de-trump-frente-a-cuba",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Serbia vota a su futuro presidente a la sombra de una explosión mortal y el fin de la era Vucic",
+          "resumen": "La elección, con solo tres candidatos -la cifra más baja en 25 años-, llega tras la caída del partido dominante.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/27/los-serbios-votan-por-su-futuro-presidente-a-la-sombra-de-la-mortal-explosion-en-una-fabrica-y-el-fin-de-la-era-vucic/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Dinamarca creará los 'Rangers', una unidad militar para reforzar la defensa en Groenlandia",
+          "resumen": "El nuevo cuerpo hará vigilancia y patrullaje en zonas remotas de la isla, en plena tensión por el interés de EE.UU.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/27/dinamarca-creara-a-los-rangers-una-unidad-en-sus-fuerzas-armadas-para-reforzar-la-defensa-y-capacidad-en-groenlandia/",
           "fuentes_extra": []
         }
       ]
@@ -104,30 +123,32 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Semana intensa de lanzamientos: OpenAI presenta GPT-6.3 Astra, Anthropic saca Claude Duet del preview y Google despliega los Gemini Minis",
-          "resumen": "Las tres grandes empresas de IA aceleraron sus anuncios de modelos y agentes en la segunda semana de diciembre.",
-          "fuente": "Open Data Science",
-          "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/",
+          "titulo": "Un atacante de habla china usó IA para vulnerar 81 servidores públicos de EE.UU. en menos de 13 horas",
+          "resumen": "Entre los equipos afectados hay dispositivos de agencias federales, tribunales y gobiernos locales.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/27/un-atacante-de-habla-china-uso-ia-para-vulnerar-81-servidores-publicos-de-estados-unidos-en-menos-de-13-horas/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Google lanza Gemini 4 Live mientras OpenAI abre sus agentes Dots al mundo",
-          "resumen": "Nuevas funciones de voz y traducción en tiempo real, y agentes proactivos que se expanden en ChatGPT.",
-          "fuente": "AI Compass",
-          "url": "https://ashutoshai.com/ai-compass/2026/12/02/",
-          "fuentes_extra": [
-            "CellCog"
-          ]
+          "titulo": "'¿Estamos destruyendo más de lo que construimos?': el CEO de Microsoft advierte por ciberataques con IA",
+          "resumen": "Satya Nadella pidió que los equipos de defensa accedan antes que nadie a los modelos de IA más potentes.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/27/estamos-destruyendo-mas-cosas-de-las-que-construimos-ceo-de-microsoft-lanza-advertencia-por-ciberataques-con-ia/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "La IA cierra 2026 como sector geoestratégico: entre agentes autónomos y nuevas amenazas",
-          "resumen": "Balance de fin de año: los sistemas pasan de generar contenido a ejecutar tareas, con desafíos de ciberseguridad y supervisión.",
-          "fuente": "El Diario (Venezuela)",
-          "url": "https://eldiario.com/2026/12/20/2026-ia-avanza-pasos-agigantados-sector-estrategico/",
-          "fuentes_extra": [
-            "Extra",
-            "Vanguardia MX"
-          ]
+          "titulo": "Las 10 claves para entender la revolución de la IA en 2027",
+          "resumen": "Un repaso de las tendencias que definirán el próximo salto de la inteligencia artificial en la economía.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/las-10-claves-para-entender-la-revolucion-de-la-ia-en-2027-nid27122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "La IA gana espacio en la moda y preocupa a las agencias de modelos",
+          "resumen": "El uso de avatares en tiendas digitales crece como alternativa a las sesiones de fotos y amenaza puestos de trabajo.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/26/la-ia-gana-espacio-en-la-moda-y-preocupa-a-las-agencias-de-modelos/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -135,32 +156,39 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Xiaomi 18 Pro Max, análisis: un telefonazo con gran autonomía y cámara, empañado por la publicidad de HyperOS",
-          "resumen": "Llega con Android 17 y HyperOS 4.0.7; destaca por batería y fotografía, pero molesta la cantidad de anuncios de la capa.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones",
+          "titulo": "Nueva York promulga la ley de centros de datos más estricta de EE.UU. y congela nuevos proyectos hasta fines de 2027",
+          "resumen": "La norma exige energía renovable, audiencias comunitarias y fondos de compensación para las localidades.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/26/nueva-york-promulga-la-ley-de-centros-de-datos-mas-estricta-de-estados-unidos-y-congela-nuevos-proyectos-hasta-finales-de-2027/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Premios Xataka 2026: el iPhone 18 Pro Max gana en premium y el Nothing Phone (4a) Pro en calidad-precio",
-          "resumen": "La redacción y los lectores eligieron a los mejores dispositivos del año; el Xiaomi 17 Ultra se llevó el premio de la comunidad.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/seleccion/donde-comprar-barato-dispositivos-ganadores-premios-xataka-verisure-2026",
+          "titulo": "Nvidia consigue algo de oxígeno en Wall Street ante una posible compra de chips por Anthropic",
+          "resumen": "El fabricante rebota desde su nivel más bajo desde mayo de 2025 mientras las firmas de IA recuperan terreno.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/17/nvidia-consigue-algo-de-oxigeno-en-wall-street-ante-una-posible-compra-de-chips-por-anthropic/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Mejores móviles de 2026: cuál comprar según el uso y seis modelos recomendados",
-          "resumen": "Guía actualizada de compra con el Samsung Galaxy S26 Ultra como favorito si hay que quedarse con uno solo.",
+          "titulo": "Corea del Sur investiga un ciberataque con IA contra su portal de aduanas",
+          "resumen": "La intrusión podría haber expuesto datos de unas 860.000 personas, incluidos nombres, fechas de nacimiento y pasaportes.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/26/corea-del-sur-investiga-un-ciberataque-con-inteligencia-artificial-contra-su-portal-de-aduanas/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Tu móvil Pixel: cómo quitar las recomendaciones de Google en pocos pasos",
+          "resumen": "Una guía rápida para desactivar las sugerencias que Google muestra en los teléfonos Pixel.",
           "fuente": "Xataka",
-          "url": "https://www.xataka.com/seleccion/mejores-moviles",
+          "url": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el sábado 26 de diciembre con la política metida de lleno en el Congreso: Milei convocó a sesiones extraordinarias para empujar el Presupuesto 2027, las PASO y la ley de Malvinas, mientras lanzaba en Mar del Plata su campaña bonaerense y el peronismo busca ordenarse entre Cristina y Kicillof. En la economía, el dólar blue cerró cerca de los mil setecientos cinco pesos antes de Navidad y el riesgo país aflojó por debajo de los ochocientos puntos, con una inflación en torno al quince por ciento que convive con recesión técnica. En el mundo, Rusia volvió a atacar Kiev apenas terminó la tregua navideña, dejando muertos y cortes de servicios; Trump se jactó de la captura de Maduro como su gran logro del año y amenazó a Venezuela e Irán, y un informe acusa a Israel de incumplir el plan de paz en Gaza. En inteligencia artificial, semana de lanzamientos fuertes: OpenAI presentó GPT seis punto tres, Anthropic sacó a Claude Duet del preview y Google desplegó sus Gemini Minis y el modo Gemini cuatro en vivo. Y en tecnología, Xataka analizó el Xiaomi 18 Pro Max y entregó sus premios del año, con el iPhone 18 Pro Max como mejor gama alta. Que tengas un buen día.",
-    "texto_en": "Good morning Charly. It's Saturday, December 26th. In Argentine politics, Milei called Congress into extraordinary sessions to push the 2027 budget, the primary elections and the Malvinas law, while launching his Buenos Aires province campaign in Mar del Plata, and the Peronist camp tries to regroup around Cristina and Kicillof. On the economy, the blue dollar closed near seventeen hundred pesos before Christmas and country risk eased below eight hundred points, with inflation around fifteen percent coexisting with a technical recession. Around the world, Russia resumed strikes on Kyiv just as the Christmas truce ended, leaving people dead and services cut; Trump boasted about capturing Maduro as his main achievement of the year and warned Venezuela and Iran, while a report accuses Israel of breaching Trump's Gaza peace plan. In artificial intelligence, a big week of launches: OpenAI unveiled GPT six point three, Anthropic took Claude Duet out of preview, and Google rolled out its Gemini Minis and Gemini four Live. And in tech, Xataka reviewed the Xiaomi 18 Pro Max and handed out its yearly awards, with the iPhone 18 Pro Max named best premium phone. Have a great day.",
+    "texto_es": "Buenos días Charly. Arranca el domingo con la política en modo campaña: Milei cierra el año saldando conflictos y ya prepara un verano electoral que empieza en febrero, mientras el fenómeno El Niño deja más de dieciocho mil afectados y abre una pelea por los fondos. En la economía hay un respiro: terminó la recesión técnica en el cuarto trimestre, bajó el riesgo país y Caputo se convirtió en el ministro que más duró en veinte años. En el mundo, Israel vive otra jornada de protestas con cien detenidos, Serbia vota presidente tras el fin de la era Vucic, e Irán cumple un año de su revuelta con la Guardia Revolucionaria más fuerte. Y en tecnología, la inteligencia artificial domina la agenda: ciberataques potenciados con IA contra servidores de Estados Unidos y Corea del Sur, la advertencia del CEO de Microsoft, y Nueva York frenando los centros de datos. Que tengas un buen domingo.",
+    "texto_en": "Good morning Charly. Sunday opens with Argentine politics in campaign mode: Milei closes the year settling conflicts and already prepping an electoral summer that kicks off in February, while the El Niño weather event leaves more than eighteen thousand people affected and sparks a fight over relief funds. On the economy there is some relief: the technical recession ended in the fourth quarter, country risk dropped, and Caputo became the longest-serving economy minister in twenty years. Abroad, Israel faces another day of protests with a hundred arrests, Serbia votes for a president as the Vucic era ends, and Iran marks a year since its uprising with a stronger Revolutionary Guard. In tech, artificial intelligence dominates: AI-powered cyberattacks against servers in the United States and South Korea, a warning from Microsoft's CEO, and New York freezing new data centers. Have a great Sunday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
