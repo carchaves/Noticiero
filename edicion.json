@@ -1,29 +1,43 @@
 {
-  "fecha": "2026-12-28",
-  "fecha_larga": "Lunes 28 de diciembre de 2026",
+  "fecha": "2026-12-29",
+  "fecha_larga": "Lunes 29 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei dice que Argentina apoyará la \"liberación\" de Cuba ante el \"fracaso del socialismo\"",
-          "resumen": "El presidente respaldó públicamente la presión de EE.UU. sobre Cuba, lo que generó críticas de la oposición.",
-          "fuente": "BioBioChile",
-          "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/27/milei-dice-que-argentina-apoyara-la-liberacion-de-cuba-ante-el-fracaso-del-socialismo.shtml",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "El Congreso cerró un 2026 histórico con leyes clave para el Gobierno de Milei",
-          "resumen": "Reforma laboral, Súper RIGI y Presupuesto 2027 coronaron un año legislativo favorable a La Libertad Avanza.",
-          "fuente": "El Esquiú",
-          "url": "https://www.elesquiu.com/politica/2026/12/27/el-congreso-cerro-un-2026-historico-con-leyes-clave-para-el-gobierno-de-milei-608749.html",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "La última reforma que Milei prepara antes de las elecciones y el Congreso \"violeta\" que busca en 2027",
-          "resumen": "Karina Milei negocia con casi una docena de provincias fechas y acuerdos de cara a las legislativas.",
+          "titulo": "Milei llegó a Estados Unidos para respaldar a Trump en medio de la ofensiva contra Cuba",
+          "resumen": "El Presidente tendrá una nueva foto con Trump en Mar-a-Lago, horas después del ataque a instalaciones militares en La Habana.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/27/la-ultima-reforma-que-milei-prepara-antes-de-las-elecciones-y-el-congreso-violeta-que-podria-conseguir-en-2027/",
+          "url": "https://www.infobae.com/politica/2026/12/29/javier-milei-viaja-a-estados-unidos-para-respaldar-a-trump-en-medio-de-la-ofensiva-contra-cuba/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El oficialismo logró su mejor año en el Senado con mediación estratégica de Bullrich",
+          "resumen": "La Casa Rosada dejó atrás el 'todo o nada' y pasó de derrotas y vetos a un período ordenado en la Cámara alta.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/29/el-oficialismo-logro-su-mejor-ano-en-el-senado-oposicion-dialoguista-clave-y-mediacion-estrategica-de-bullrich/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El PJ pospuso su tercera cumbre para 2027 en medio del desorden interno",
+          "resumen": "El optimismo de las encuestas queda eclipsado por la interna; miradas de reojo a Kicillof y la pelea con los Kirchner.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/29/el-pj-pospuso-su-tercera-cumbre-para-2027-el-optimismo-de-las-encuestas-que-se-eclipsa-por-el-desorden-interno/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El Gobierno autorizó recontratar empleados públicos que accedieron a bajas acordadas",
+          "resumen": "El decreto mantiene una incorporación por cada dos bajas y exige aval previo para recontratar antes de los 12 meses.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/29/el-gobierno-autorizo-la-recontratacion-de-empleados-publicos-que-hayan-sido-desvinculados-pero-impuso-estrictas-condiciones/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Qué cambia para obtener la ciudadanía argentina por inversión",
+          "resumen": "Dos decretos permiten iniciar el trámite antes de invertir y fijan en $225.000 las residencias permanentes y temporarias.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/29/que-cambia-para-obtener-la-ciudadania-argentina-por-inversion-y-cuanto-costaran-las-residencias/",
           "fuentes_extra": []
         }
       ]
@@ -32,27 +46,39 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "El Congreso de Argentina aprueba la ley de Presupuesto 2027",
-          "resumen": "Diputados convalidó la versión del Senado, que amplió fondos para universidades y organismos de ciencia y técnica.",
-          "fuente": "swissinfo (EFE)",
-          "url": "https://www.swissinfo.ch/spa/el-congreso-de-argentina-aprueba-la-ley-de-presupuesto-2027/92586138",
+          "titulo": "La Argentina termina el año con calma cambiaria y financiera pese a las dudas globales",
+          "resumen": "El dólar se mantuvo estable y el mercado proyecta el pago de deuda de enero, mientras Wall Street opera con cautela.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/29/la-argentina-termina-el-ano-con-calma-cambiaria-y-financiera-pese-a-las-dudas-globales-por-una-ley-clave-de-eeuu/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Presupuesto 2027: el dólar y la inflación que prevé Milei y qué cambia para las universidades",
-          "resumen": "El Gobierno proyecta inflación del 18% interanual y un dólar a $1.847 para fin de 2027.",
-          "fuente": "Bloomberg Línea",
-          "url": "https://www.bloomberglinea.com/latinoamerica/argentina/presupuesto-2027-en-el-senado-el-dolar-y-la-inflacion-que-preve-milei-y-que-cambia-para-las-universidades/",
+          "titulo": "La inflación de diciembre podría ser la más baja para ese mes en diez años",
+          "resumen": "Las expectativas privadas apuntan a un cierre de año con un registro inédito para el último mes.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/la-inflacion-de-diciembre-podria-ser-la-mas-baja-para-ese-mes-en-diez-anos-nid28122026/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza el 28 de diciembre",
-          "resumen": "Semana de calma cambiaria, con el mercado atento a las compras del BCRA y los vencimientos de enero.",
-          "fuente": "C5N",
-          "url": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-28-diciembre-n225069",
-          "fuentes_extra": [
-            "Ámbito"
-          ]
+          "titulo": "Las exportaciones argentinas superarán los USD 100.000 millones, impulsadas por el petróleo",
+          "resumen": "Las ventas externas acumulan un salto de USD 38.300 millones en tres años, el mayor de las últimas dos décadas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Caputo suma otros US$250 millones de un organismo regional para pagar la deuda",
+          "resumen": "El Gobierno refuerza su posición de cara a los vencimientos próximos.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/caputo-suma-otros-us250-millones-de-un-organismo-regional-para-pagar-la-deuda-nid28122026/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Las ventas en supermercados subieron por primera vez desde mayo, pero cerrarían el año en rojo",
+          "resumen": "El repunte no alcanza a revertir la caída acumulada del consumo en 2026.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/las-ventas-en-supermercados-subieron-por-primera-vez-desde-mayo-pero-cerrarian-el-ano-en-rojo-nid28122026/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -60,19 +86,33 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Trump advirtió a Venezuela e Irán: \"Ojalá se porten bien\"",
-          "resumen": "El mandatario estadounidense lanzó una amenaza velada a casi un año de la captura de Maduro.",
-          "fuente": "La Patilla",
-          "url": "https://lapatilla.com/2026/12/23/trump-advirtio-venezuela-iran-ojala-se-porten-bien/",
+          "titulo": "La Unión Europea pidió 'máxima contención' tras la operación militar de EEUU contra Cuba",
+          "resumen": "Kaja Kallas expresó preocupación por la acción militar y los Veintiséis instaron a reducir las tensiones.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/29/la-union-europea-pidio-maxima-contencion-para-evitar-una-escalada-militar-tras-la-operacion-de-eeuu-contra-cuba/",
           "fuentes_extra": [
-            "Telemundo"
+            "La Nación"
           ]
         },
         {
-          "titulo": "Trump responde a la invitación de Zelensky: \"En cuanto haya paz, iré a Kiev\"",
-          "resumen": "El presidente de EE.UU. condicionó una eventual visita a Ucrania al fin de la guerra con Rusia.",
-          "fuente": "El Comercio",
-          "url": "https://elcomercio.pe/mundo/eeuu/guerra-rusia-ucrania-donald-trump-responde-a-invitacion-de-volodymyr-zelensky-a-kiev-en-cuanto-haya-paz-ire-vladimir-putin-estados-unidos-ultimas-noticia/",
+          "titulo": "Putin admitió que el misil interceptado en Finlandia era ruso y lo atribuyó a una falla técnica",
+          "resumen": "El presidente finlandés exigió explicaciones detalladas y cooperación de Moscú con las pesquisas locales.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/29/putin-admitio-que-el-misil-interceptado-en-finlandia-era-ruso-y-atribuyo-el-incidente-a-una-falla-tecnica/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Ejecutaron en Japón al autor del asesinato de 19 personas con discapacidad",
+          "resumen": "Satoshi Uematsu, de 36 años, fue ahorcado el mismo día que otro condenado a muerte por un crimen de 1992.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/29/ejecutaron-en-japon-al-hombre-que-asesino-a-19-personas-con-discapacidad-en-un-centro-de-cuidado-y-nunca-se-arrepintio/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Ucrania traslada en secreto 783 obras de museo al Louvre y a instituciones de Lituania e Islandia",
+          "resumen": "El operativo confidencial busca resguardar el patrimonio artístico ante los bombardeos rusos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/cultura/2026/12/28/en-medio-de-la-guerra-con-rusia-ucrania-traslada-en-secreto-783-obras-de-museo-al-louvre-y-a-instituciones-de-lituania-e-islandia/",
           "fuentes_extra": []
         }
       ]
@@ -81,26 +121,38 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Google se une a Anthropic y OpenAI para restringir el uso de IA en el quiebre de cifrados",
-          "resumen": "Nueve empresas firmaron una declaración conjunta que limita el uso de modelos para romper criptografía.",
-          "fuente": "KuCoin News",
-          "url": "https://www.kucoin.com/news/flash/google-joins-anthropic-and-openai-in-restricting-ai-use-for-breaking-encryption",
+          "titulo": "Exinvestigadores de OpenAI y Anthropic declararon que las empresas redujeron controles de seguridad",
+          "resumen": "Las acusaciones figuran en documentos judiciales de cuatro estados; ambas compañías niegan haber omitido evaluaciones.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/28/exinvestigadores-de-openai-y-anthropic-declararon-que-las-empresas-redujeron-controles-de-seguridad-de-sus-modelos/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Anthropic y OpenAI lanzan nuevos modelos con mayores capacidades cibernéticas ofensivas",
-          "resumen": "Los lanzamientos llegan días después de que Google presentara Gemini Titanium.",
-          "fuente": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-          "fuentes_extra": [
-            "Fox News"
-          ]
+          "titulo": "OpenAI no llegaría a su meta de ingresos y habría perdido USD 13.500 millones en un trimestre",
+          "resumen": "Las acciones de Nebius y CoreWeave, que alquilan servidores a la compañía, cayeron cerca de 4%.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/28/openai-no-llegaria-a-su-meta-de-ingresos-y-habria-perdido-usd-13500-millones-en-un-trimestre/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "En 2026, la IA avanza a pasos agigantados y se consolida como un sector estratégico",
-          "resumen": "Balance de fin de año: asistentes autónomos capaces de reorganizar agendas y procesos empresariales.",
-          "fuente": "Vanguardia (EFE)",
-          "url": "https://vanguardia.com.mx/tech/en-2026-la-ia-avanza-a-pasos-agigantados-y-se-consolida-como-un-sector-estrategico-LG25675592",
+          "titulo": "Satya Nadella cuestiona el auge de la IA: 'Nuestra ambición debería ser mejorar la vida'",
+          "resumen": "El CEO de Microsoft comparó la era actual de la inteligencia artificial con el Renacimiento.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/28/satya-nadella-cuestiona-el-auge-de-la-ia-nuestra-ambicion-deberia-ser-mejorar-la-vida-de-quienes-estamos-aqui/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Una IA podría anticipar la fecha de parto tras una simple ecografía",
+          "resumen": "Un estudio en cuatro hospitales públicos de Chile validó la herramienta en 2.550 embarazos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/29/como-funciona-la-ia-que-podria-anticipar-la-fecha-de-parto-tras-una-simple-ecografia/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Un atacante de habla china usó IA para vulnerar 81 servidores públicos de EEUU en menos de 13 horas",
+          "resumen": "Entre los equipos afectados hay dispositivos de agencias federales, tribunales y gobiernos locales.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/27/un-atacante-de-habla-china-uso-ia-para-vulnerar-81-servidores-publicos-de-estados-unidos-en-menos-de-13-horas/",
           "fuentes_extra": []
         }
       ]
@@ -109,32 +161,46 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "CES 2027 en Las Vegas: fechas, novedades y lanzamientos de producto",
-          "resumen": "Los plegables y la IA agéntica en dispositivos serán los protagonistas de la feria del 6 al 9 de enero.",
-          "fuente": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/CES-2027-in-Las-Vegas-Dates-News-and-Product-Launches.1194081.0.html",
+          "titulo": "Tras la ley contra la ludopatía, Google prohibió los anuncios de apuestas online en Argentina",
+          "resumen": "El nuevo reglamento revoca certificaciones de operadores de seis jurisdicciones y alcanza a los sitios que comparan casas de juego.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/25/tras-la-sancion-de-la-nueva-ley-contra-la-ludopatia-en-argentina-google-prohibio-los-anuncios-de-apuestas-online/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Smartphones: las tendencias clave que se esperan en el CES 2027",
-          "resumen": "Motorola anticipa un nuevo Razr para el 6 de enero y la serie Galaxy Z Fold8 superó en ventas al iPhone Duo.",
-          "fuente": "Counterpoint Research",
-          "url": "https://counterpointresearch.com/en/insights/smartphones-key-trends-and-expectations-from-ces-2027",
+          "titulo": "Bitchat, la app que permite enviar mensajes sin internet en medio del apagón en Cuba",
+          "resumen": "Combina comunicación local por Bluetooth con conexión a internet cuando esta vuelve a estar disponible.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/28/ni-whatsapp-ni-telegram-en-cuba-la-aplicacion-que-permite-enviar-mensajes-sin-internet/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Samsung se lleva 19 premios en el CES 2027, con el Galaxy Z Fold8 destacado",
-          "resumen": "El plegable obtuvo el Best of Innovation entre los reconocimientos de la feria.",
-          "fuente": "Analytics Insight",
-          "url": "https://www.analyticsinsight.net/gadgets/samsung-mobile-innovations-recognized-at-ces-2027-what-to-watch",
+          "titulo": "Tim Sweeney lleva a Epic Games hacia una apuesta total por la IA en videojuegos",
+          "resumen": "El fundador de Fortnite dice que usará estas herramientas para acelerar tareas de código y creación visual.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/28/tim-sweeney-lleva-a-epic-games-hacia-una-apuesta-total-por-la-inteligencia-artificial-en-videojuegos/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El agotamiento mental por la IA eleva la intención de renunciar entre los empleados",
+          "resumen": "Un estudio de Boston Consulting Group halló que usar cuatro o más herramientas desploma la productividad.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/28/el-agotamiento-mental-provocado-por-la-ia-eleva-la-intencion-de-renunciar-entre-los-empleados/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Mariah Carey deja de liderar Spotify en Navidad tras nueve años de dominio",
+          "resumen": "Una canción terminó con casi una década de reinado del clásico navideño en la plataforma.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/27/mariah-carey-deja-de-liderar-spotify-en-navidad-la-cancion-que-termino-con-nueve-anos-de-dominio/",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. El cierre del año encuentra a la política argentina marcada por Javier Milei: el Congreso aprobó el Presupuesto 2027 y coronó un año legislativo con reforma laboral y el Súper RIGI, mientras el Gobierno ya negocia con las provincias de cara a las elecciones. En lo económico, el presupuesto proyecta una inflación del 18 por ciento y un dólar cerca de los mil ochocientos cincuenta pesos para fin del año que viene, en una semana de calma cambiaria. En el plano internacional, Trump volvió a presionar a Venezuela e Irán y dijo que visitaría Kiev sólo cuando llegue la paz. En inteligencia artificial, Google, Anthropic y OpenAI acordaron restringir el uso de sus modelos para romper cifrados, y el año cierra con la IA consolidada como sector estratégico. Y en tecnología, ya se palpita el CES 2027: plegables e inteligencia artificial en el centro de la escena.",
-    "texto_en": "Good morning Charly. The year ends with Argentine politics dominated by Javier Milei: Congress passed the 2027 budget, capping a legislative year that included labor reform and the Super RIGI, while the government is already negotiating with provinces ahead of next year's elections. On the economy, the budget projects 18 percent inflation and a dollar near 1,850 pesos by the end of next year, amid a calm week for the exchange rate. Internationally, Trump again pressured Venezuela and Iran, and said he would visit Kyiv only once there is peace. In AI, Google, Anthropic and OpenAI agreed to restrict the use of their models for breaking encryption, as the year closes with AI firmly established as a strategic sector. And in tech, CES 2027 is around the corner, with foldables and artificial intelligence taking center stage.",
+    "texto_es": "Buenos días Charly. Arranca la última semana del año con la política mirando a Estados Unidos: Milei viajó a Mar-a-Lago para respaldar a Trump justo después de la ofensiva militar norteamericana contra Cuba, y la Unión Europea ya pidió máxima contención para evitar una escalada. En lo económico, buenas señales de cierre de año: el dólar sigue tranquilo, las exportaciones superarían los cien mil millones de dólares impulsadas por el petróleo, y la inflación de diciembre podría ser la más baja para ese mes en una década. En tecnología e inteligencia artificial, un día movido: exinvestigadores de OpenAI y Anthropic acusaron a las empresas de haber bajado sus controles de seguridad, se habla de pérdidas millonarias en OpenAI, y en el país Google prohibió los anuncios de apuestas online tras la nueva ley contra la ludopatía. Un buen día para vos.",
+    "texto_en": "Good morning Charly. The last week of the year opens with politics looking toward the United States: Milei flew to Mar-a-Lago to back Trump right after the American military operation against Cuba, and the European Union has already called for maximum restraint to avoid an escalation. On the economy, there are upbeat year-end signals: the dollar remains calm, exports would top one hundred billion dollars driven by oil, and December's inflation could be the lowest for that month in a decade. In tech and artificial intelligence, a busy day: former OpenAI and Anthropic researchers accused the companies of lowering their safety controls, there's talk of massive quarterly losses at OpenAI, and at home Google banned online betting ads after the new anti-gambling-addiction law. Have a great day.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
