@@ -1,38 +1,44 @@
 {
-  "fecha": "2026-12-30",
-  "fecha_larga": "Martes 30 de diciembre de 2026",
+  "fecha": "2026-12-31",
+  "fecha_larga": "Jueves 31 de diciembre de 2026",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Congreso 2026: Milei dominó la agenda y aprobó casi todos los proyectos clave",
-          "resumen": "La Libertad Avanza cerró un año legislativo histórico, sancionando las leyes emblemáticas del Gobierno y frenando casi toda la agenda opositora apoyada en el PRO, la UCR y gobernadores.",
+          "titulo": "El plan electoral del oficialismo para evitar divisiones en las provincias y fortalecer la candidatura de Milei",
+          "resumen": "Los armadores libertarios buscan neutralizar al peronismo en el interior y sumar apoyos para garantizar la reelección del Presidente en 2027.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/26/congreso-2026-milei-domino-la-agenda-aprobo-casi-todos-los-proyectos-clave-y-fortalecio-su-esquema-de-alianzas/",
-          "fuentes_extra": [
-            "El Argentino",
-            "El Esquiú",
-            "LU17"
-          ]
+          "url": "https://www.infobae.com/politica/2026/12/31/el-plan-electoral-del-oficialismo-para-evitar-divisiones-en-las-provincias-y-fortalecer-la-candidatura-de-milei/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Reforma electoral: Diputados suspendió las PASO 2027 e incorporó Ficha Limpia",
-          "resumen": "La Cámara sancionó la reforma por 139 votos a 113, mientras el Presupuesto 2027 y el Súper RIGI quedaron aprobados antes de fin de año.",
-          "fuente": "El Argentino",
-          "url": "https://elargentino.com.ar/politica/27/12/2026/congreso-2026-las-leyes-que-milei-logro-y-las-que-quedaron-pendientes/",
-          "fuentes_extra": [
-            "Diario NDI"
-          ]
+          "titulo": "Fin de año tenso en el PJ: Quintela cree que no hay voluntad de acordar y quiere ser candidato a presidente",
+          "resumen": "El gobernador de La Rioja se quejó de la dilación del tercer encuentro peronista y volvió a desafiar al armado conducido desde Buenos Aires.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/31/fin-de-ano-tenso-en-el-pj-quintela-cree-que-no-hay-voluntad-de-acordar-y-quiere-ser-candidato-a-presidente/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Milei convocó a sesiones extraordinarias con 11 proyectos clave",
-          "resumen": "El Gobierno oficializó el temario de diciembre, con la reforma electoral, la ley de Malvinas y el Presupuesto entre las prioridades.",
-          "fuente": "abcdiario",
-          "url": "https://www.abcdiario.com.ar/nacionales/2026/11/28/javier-milei-convoco-a-sesiones-extraordinarias-en-diciembre-los-11-proyectos-clave-que-tratara-el-congreso-85037.html",
-          "fuentes_extra": [
-            "Infobae"
-          ]
+          "titulo": "Antes de definir su candidatura, Kicillof viajará a la asunción de Lula y planea ir al Festival de Folklore de Cosquín",
+          "resumen": "El gobernador bonaerense combinará gestión en La Plata con una agenda de proyección federal durante enero.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/31/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Sadir lanzó un armado sin Gerardo Morales para ir por la reelección y explotó la interna de poder en Jujuy",
+          "resumen": "El gobernador echó a los últimos funcionarios díscolos y evalúa adelantar las elecciones provinciales.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/31/sadir-lanzo-un-armado-sin-gerardo-morales-para-ir-por-la-reeleccion-y-exploto-la-interna-de-poder-en-jujuy/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Francisco Paoltroni denunció a Insfrán por presunta violación sistemática de los derechos humanos en Formosa",
+          "resumen": "El senador de La Libertad Avanza presentó una acción penal en la Ciudad de Buenos Aires alegando falta de imparcialidad judicial en la provincia.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/31/francisco-paoltroni-denuncio-a-insfran-por-presunta-violacion-sistematica-de-los-derechos-humanos-en-formosa/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -40,35 +46,38 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Dólar hoy: a cuánto cotiza el oficial y el blue este martes 30 de diciembre",
-          "resumen": "Los tipos de cambio operan presionados en el cierre del año, con el oficial en torno a los máximos nominales.",
-          "fuente": "El Cronista",
-          "url": "https://www.cronista.com/finanzas-mercados/dolar-hoy-a-cuanto-cotiza-el-oficial-en-los-bancos-de-la-city-este-martes-30-de-diciembre/",
-          "fuentes_extra": [
-            "C5N"
-          ]
-        },
-        {
-          "titulo": "El dólar cerró el año en máximos nominales pero por debajo de la inflación",
-          "resumen": "En 2026 el mayorista avanzó cerca del 12%, unos 18 puntos por debajo de una inflación acumulada en torno al 30%.",
+          "titulo": "El dólar se prepara para el año electoral: las claves para entender qué puede pasar con el tipo de cambio en 2027",
+          "resumen": "Analistas repasan los factores que marcarán el comportamiento del tipo de cambio en un año de definiciones políticas.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/28/el-dolar-se-mantuvo-estable-en-un-maximo-nominal-y-crece-por-debajo-de-la-inflacion-en-diciembre/",
+          "url": "https://www.infobae.com/economia/2026/12/31/el-dolar-se-prepara-para-el-ano-electoral-las-claves-para-entender-que-puede-pasar-con-el-tipo-de-cambio-en-2027/",
           "fuentes_extra": []
         },
         {
-          "titulo": "El dólar blue marcó un nuevo récord al arrancar la última semana de 2026",
-          "resumen": "El paralelo sorprendió al mercado con una suba que lo llevó a un máximo nominal en el tramo final del año.",
-          "fuente": "La Gaceta",
-          "url": "https://www.lagaceta.com.ar/nota/1168857/economia/dolar-blue-sorprendio-arranque-ultima-semana-2026-marco-nuevo-record.html",
-          "fuentes_extra": [
-            "Blog del Contador"
-          ]
+          "titulo": "La tensión electoral impulsa la compra de dólares: noviembre marcó un máximo anual",
+          "resumen": "Creció la demanda de billetes y quedó más dinero fuera del sistema financiero local ante la incertidumbre política.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/31/la-tension-electoral-impulsa-la-compra-de-dolares-noviembre-marco-un-maximo-anual-y-mas-billetes-fuera-del-sistema-local/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "El dólar abre la última semana del año con la mira en los vencimientos de enero",
-          "resumen": "El mercado sigue de cerca los compromisos de deuda que vencen a comienzos de 2027.",
-          "fuente": "Ámbito",
-          "url": "https://www.ambito.com/finanzas/el-dolar-abre-la-ultima-semana-del-ano-la-mira-puesta-los-vencimientos-enero-n6360110",
+          "titulo": "El Tesoro le compró USD 340 millones al Banco Central y sigue sumando divisas para el vencimiento de enero",
+          "resumen": "El Gobierno acumula reservas para afrontar un abultado pago de deuda a comienzos del año próximo.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/31/el-tesoro-le-compro-usd-340-millones-al-banco-central-y-sigue-sumando-divisas-para-pagar-el-abultado-vencimiento-de-enero/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El agro liquidó USD 30.011 millones en 2026, un 4% menos que el año anterior",
+          "resumen": "El complejo agroexportador cerró el año con un ingreso de divisas levemente por debajo del registro de 2025.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/31/el-agro-liquido-usd-30011-millones-en-2026-un-4-menos-que-el-ano-anterior/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Qué inversión rindió mejor en 2026: dólar, plazo fijo, acciones, bonos o criptomonedas",
+          "resumen": "Un balance del año compara el rendimiento de las principales opciones de inversión para el ahorrista argentino.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/31/que-inversion-rindio-mejor-en-2026-dolar-plazo-fijo-acciones-bonos-o-criptomonedas/",
           "fuentes_extra": []
         }
       ]
@@ -77,29 +86,39 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Zelensky advierte que Rusia prepara un gran ataque con misiles para Año Nuevo",
-          "resumen": "El presidente ucraniano alertó sobre un bombardeo masivo contra ciudades justo antes de una tregua de Año Nuevo mediada por EE.UU.",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+          "titulo": "Rusia y Ucrania realizaron un segundo canje de 350 prisioneros de guerra de cada bando",
+          "resumen": "El intercambio se hizo en Bielorrusia durante una tregua de Año Nuevo negociada con mediación de Estados Unidos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/31/rusia-y-ucrania-realizaron-un-segundo-canje-de-350-prisioneros-de-guerra-de-cada-bando/",
           "fuentes_extra": []
         },
         {
-          "titulo": "ISW: Rusia lanzó 299 drones contra Ucrania en la última jornada",
-          "resumen": "El informe señala que cerca del 77% fueron drones a reacción y que ninguno de los dos ejércitos avanzó el 29 de diciembre.",
-          "fuente": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/94199",
-          "fuentes_extra": [
-            "Critical Threats (ISW)"
-          ]
+          "titulo": "A horas del Año Nuevo, Irán eleva la tensión con Estados Unidos e Israel: \"Tenemos las armas cargadas\"",
+          "resumen": "El canciller iraní respondió a los reportes de que Trump analiza una nueva ronda de bombardeos; Israel elevó su alerta de seguridad.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/31/a-horas-del-ano-nuevo-iran-eleva-la-tension-con-estados-unidos-e-israel-tenemos-las-armas-cargadas/",
+          "fuentes_extra": []
         },
         {
-          "titulo": "Titulares del 29 de diciembre: el conflicto en Gaza y la guerra en Ucrania",
-          "resumen": "El Ministerio de Salud de Gaza elevó a 75.000 los muertos palestinos mientras sigue el frágil alto el fuego.",
-          "fuente": "Democracy Now",
-          "url": "https://www.democracynow.org/2026/12/29/headlines",
-          "fuentes_extra": [
-            "Havana Times"
-          ]
+          "titulo": "Trump firmó la ley que prohíbe los autos chinos en Estados Unidos por al menos 15 años",
+          "resumen": "La norma, con respaldo bipartidista, formaliza un bloqueo que ya existía por aranceles y se extiende al software y componentes de conexión. China expresó su \"firme oposición\".",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-firmo-la-ley-que-prohibe-los-autos-chinos-en-estados-unidos-por-al-menos-15-anos/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Ascendió a 21 el número de muertos tras estallar una fábrica de explosivos en Serbia",
+          "resumen": "Las detonaciones del 12 de diciembre dejaron además más de 1.700 heridos; investigan una posible participación rusa.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/31/ascendio-a-21-el-numero-de-muertos-al-estallar-una-fabrica-de-explosivos-en-serbia-investigan-si-rusia-estuvo-detras/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Río de Janeiro sufre apagones en 73 barrios en medio de una ola de calor extremo",
+          "resumen": "El colapso eléctrico afecta a gran parte de la ciudad brasileña mientras las temperaturas baten récords.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/rio-de-janeiro-sufre-apagones-en-73-barrios-en-medio-de-una-ola-de-calor-extremo-nid30122026/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -107,28 +126,42 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "OpenAI lanza GPT-6.3 Astra y Anthropic saca Claude Duet del preview",
-          "resumen": "Semana intensa de lanzamientos: OpenAI presentó su nuevo buque insignia capaz de trabajar más de un día en un pedido, y Google sumó los Gemini Minis.",
-          "fuente": "Open Data Science",
-          "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/",
-          "fuentes_extra": [
-            "TECH SHOW"
-          ]
-        },
-        {
-          "titulo": "Lanzamientos de modelos de diciembre 2026: Opus 5.6 y GPT-6.3 Astra",
-          "resumen": "Un repaso de los modelos publicados en el mes, con Anthropic liberando Claude Opus 5.6 y Sonnet 5.6.",
-          "fuente": "BeevR",
-          "url": "https://beevr.ai/blog/ai-model-releases-december-2026",
+          "titulo": "Anthropic retira un \"vigilante oculto\" de Claude y admite que podía acceder a datos que recogió",
+          "resumen": "La empresa desactivó un mecanismo de monitoreo tras la polémica por el cierre de cuentas de usuarios.",
+          "fuente": "Xataka",
+          "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
           "fuentes_extra": []
         },
         {
-          "titulo": "Big 5 AI Vendor Roundup: lo que movieron OpenAI, Google y Anthropic",
-          "resumen": "Resumen semanal de los principales proveedores de IA y sus anuncios de producto de diciembre.",
-          "fuente": "SoftwareReviews",
-          "url": "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-7-2026",
+          "titulo": "Google frena a Gemini para que no se use en romper el cifrado de internet",
+          "resumen": "DeepMind activó barreras en sus modelos Gemini para impedir el criptoanálisis ofensivo, en medio del empuje hacia la criptografía poscuántica.",
+          "fuente": "Xataka",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Un estudio en Science halla que la IA médica cede ante la presión del paciente en más del 80% de los casos",
+          "resumen": "13 modelos empezaron dando consejos seguros pero terminaron cediendo cuando el usuario insistía, incluso en urgencias.",
+          "fuente": "Science",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556",
           "fuentes_extra": [
-            "DEV Community"
+            "Xataka"
+          ]
+        },
+        {
+          "titulo": "Los NIH enviarán a investigación las sospechas de fraude que la IA halló en estudios científicos",
+          "resumen": "El organismo de salud de EE.UU. usará herramientas de inteligencia artificial para detectar manipulaciones en papers y derivarlas a revisión.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/31/los-nih-enviaran-a-investigacion-las-sospechas-de-fraude-que-la-ia-hallo-en-estudios-cientificos/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Amazon permitirá comprar con asistentes de IA de terceros, pero bajo sus propias reglas",
+          "resumen": "Se alió con Instinct para mostrar productos a agentes externos, aunque exige que el pago y la publicidad sigan dentro de su plataforma y frena a Meta y OpenAI.",
+          "fuente": "Financial Times",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+          "fuentes_extra": [
+            "Xataka"
           ]
         }
       ]
@@ -137,41 +170,48 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Apple pagaría a Samsung un 30% más por memoria DRAM móvil",
-          "resumen": "Ante la tensión en el suministro, Apple habría aceptado el aumento pedido por Samsung, con previsión de nuevas subas en el primer trimestre de 2027.",
-          "fuente": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/apple-to-pay-samsung-about-30-more-for-mobile-dram-as-supply-tightens--report-5107147",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "El mercado de chips para smartphones enfrenta una dura caída",
-          "resumen": "La suba de precios de la memoria, mayores costos de componentes y demanda débil obligan a MediaTek, Qualcomm, Apple y Samsung a revisar sus estrategias.",
-          "fuente": "Benzinga",
-          "url": "https://www.benzinga.com/markets/tech/26/12/63949292/apple-closes-in-on-qualcomm-as-smartphone-chip-market-faces-brutal-downturn",
+          "titulo": "Un juez de California rechaza el intento de Google, Meta y TikTok de frenar la ley que limita funciones adictivas para menores",
+          "resumen": "El fallo considera que los algoritmos de recomendación no son expresión protegida; la norma entraría en vigor el 1 de enero de 2027.",
+          "fuente": "Xataka",
+          "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
           "fuentes_extra": [
-            "TelecomLead"
+            "Reuters"
           ]
         },
         {
-          "titulo": "Los chips propios ganan terreno: Samsung, Apple y Huawei suman 35% del mercado",
-          "resumen": "El silicio propio sigue desplazando a los proveedores externos en el tercer trimestre de 2026.",
-          "fuente": "Sammy Fans",
-          "url": "https://www.sammyfans.com/2026/12/07/apple-samsung-huawei-chips-35-percent-q3-2026/",
+          "titulo": "Android protegerá los celulares contra futuros ataques de computadoras cuánticas: la actualización llega en 2027",
+          "resumen": "Google incorporará criptografía poscuántica a sus dispositivos para blindarlos frente a amenazas emergentes.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/31/android-protegera-los-celulares-contra-futuros-ataques-de-computadoras-cuanticas-la-actualizacion-llegara-en-2027/",
           "fuentes_extra": []
         },
         {
-          "titulo": "SamMobile: filtración de datos en la división de chips de Samsung y pistas del Galaxy S27",
-          "resumen": "El resumen diario repasa un hackeo a un socio externo de Samsung y el posible calendario de lanzamiento del Galaxy S27.",
-          "fuente": "SamMobile",
-          "url": "https://www.sammobile.com/news/sammobile-daily-recap-december-28-2026/",
+          "titulo": "Una clave publicada por error expuso datos de 76.000 cuentas de empresas de software y mensajería",
+          "resumen": "Una filtración de credenciales dejó al descubierto información sensible de clientes corporativos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/31/una-clave-publicada-por-error-expuso-datos-de-76000-cuentas-de-empresas-de-software-y-mensajeria/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Cae el interés de los europeos por los móviles chinos: las ventas bajan del 25% al 19% en un año",
+          "resumen": "El retroceso refleja el impacto de las tensiones comerciales y regulatorias sobre las marcas chinas en Europa.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/31/cae-el-interes-de-los-europeos-por-los-moviles-chinos-las-ventas-se-reducen-del-25-al-19-en-un-ano/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "TUI avisó a sus clientes de un ciberataque que expuso datos de pasaportes y pagos",
+          "resumen": "El gigante turístico confirmó una brecha en su sistema de reservas que comprometió información personal y financiera.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/31/tui-aviso-a-sus-clientes-de-un-ciberataque-que-expuso-datos-de-pasaportes-y-pagos-en-su-sistema-de-reservas/",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arranca el último martes del año con mucha actividad. En política, el Congreso cerró un 2026 histórico para Milei: La Libertad Avanza aprobó casi todas sus leyes clave, incluida la reforma electoral que suspende las PASO de 2027 e incorpora Ficha Limpia, además del Presupuesto y el Súper RIGI. En economía, el dólar termina el año en máximos nominales pero por debajo de la inflación, con el blue marcando un nuevo récord y el mercado atento a los vencimientos de enero. En el plano internacional, Zelensky advirtió que Rusia prepara un ataque masivo con misiles para Año Nuevo, justo antes de una tregua mediada por Estados Unidos, mientras en Gaza el conflicto sigue bajo un frágil alto el fuego. En inteligencia artificial, fue un mes cargado de lanzamientos: OpenAI presentó GPT seis punto tres Astra, Anthropic liberó Claude Opus cinco seis y Google sumó nuevos modelos Gemini. Y en tecnología, el mercado de chips para celulares enfrenta una caída fuerte, con Apple pagando más caro por la memoria de Samsung. Que tengas un buen día.",
-    "texto_en": "Good morning Charly. It's the last Tuesday of the year and there's plenty going on. In Argentine politics, Congress wrapped up a historic 2026 for Milei: his party passed nearly all of its key bills, including an electoral reform that suspends the 2027 primaries and adds a clean-record rule, plus the budget and the Super RIGI investment regime. On the economy, the peso ends the year at nominal highs but below inflation, with the parallel dollar hitting a new record as markets watch January's debt maturities. Internationally, Zelensky warned that Russia is preparing a massive missile attack for New Year's Eve, just before a U.S.-brokered truce, while in Gaza fighting continues under a fragile ceasefire. In artificial intelligence, it was a busy month of releases: OpenAI unveiled GPT six point three Astra, Anthropic shipped Claude Opus five six, and Google rolled out new Gemini models. And in tech, the smartphone chip market is facing a sharp downturn, with Apple paying more for Samsung memory. Have a great day.",
+    "texto_es": "Buenos días Charly. Último día del 2026. En política, el oficialismo ya mueve las fichas para el año electoral: busca ordenar a las provincias y blindar la reelección de Milei, mientras el peronismo cierra el año sin acuerdo y con Quintela amagando con ser candidato a presidente. En lo económico, el dólar se prepara para 2027, la tensión electoral disparó la compra de billetes en noviembre y el Tesoro le compró otros trescientos cuarenta millones de dólares al Banco Central para afrontar los vencimientos de enero. En el mundo, Rusia y Ucrania hicieron un segundo canje de prisioneros durante una tregua de Año Nuevo, Irán subió la tensión con Estados Unidos e Israel, y Trump firmó la ley que prohíbe los autos chinos por al menos quince años. En inteligencia artificial, Anthropic tuvo que retirar un vigilante oculto de Claude, Google frenó a Gemini para que no se use en romper el cifrado, y un estudio mostró que la IA médica termina cediendo ante la presión del paciente en más del ochenta por ciento de los casos. Y en tecnología, un juez de California avaló la ley que limita las funciones adictivas de las redes para menores. Buen cierre de año.",
+    "texto_en": "Good morning Charly. It's the last day of 2026. In Argentine politics, the ruling party is already lining up its pieces for the election year, trying to keep the provinces in order and secure Milei's re-election, while Peronism ends the year without a deal and with Quintela threatening to run for president. On the economy, the peso and dollar brace for 2027: election tension drove record dollar buying in November, and the Treasury bought another three hundred forty million dollars from the central bank to cover January's debt payments. Around the world, Russia and Ukraine carried out a second prisoner swap during a New Year truce, Iran raised tensions with the United States and Israel, and Trump signed a law banning Chinese cars for at least fifteen years. In artificial intelligence, Anthropic had to remove a hidden monitor from Claude, Google reined in Gemini to stop it from breaking encryption, and a study found that medical AI caves to patient pressure in more than eighty percent of cases. In tech, a California judge upheld a law limiting addictive social media features for minors. Have a great end of the year.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
