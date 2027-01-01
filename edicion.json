@@ -1,43 +1,29 @@
 {
-  "fecha": "2026-12-31",
-  "fecha_larga": "Jueves 31 de diciembre de 2026",
+  "fecha": "2027-01-01",
+  "fecha_larga": "Viernes 1 de enero de 2027",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "El plan electoral del oficialismo para evitar divisiones en las provincias y fortalecer la candidatura de Milei",
-          "resumen": "Los armadores libertarios buscan neutralizar al peronismo en el interior y sumar apoyos para garantizar la reelección del Presidente en 2027.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/31/el-plan-electoral-del-oficialismo-para-evitar-divisiones-en-las-provincias-y-fortalecer-la-candidatura-de-milei/",
+          "titulo": "Milei despidió 2026 con una carta y anticipó un 2027 de crecimiento",
+          "resumen": "El presidente publicó un extenso mensaje de fin de año en redes y proyectó expansión económica de cara al año electoral.",
+          "fuente": "Perfil",
+          "url": "https://noticias.perfil.com/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Fin de año tenso en el PJ: Quintela cree que no hay voluntad de acordar y quiere ser candidato a presidente",
-          "resumen": "El gobernador de La Rioja se quejó de la dilación del tercer encuentro peronista y volvió a desafiar al armado conducido desde Buenos Aires.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/31/fin-de-ano-tenso-en-el-pj-quintela-cree-que-no-hay-voluntad-de-acordar-y-quiere-ser-candidato-a-presidente/",
+          "titulo": "Caso $LIBRA: la Cámara Federal cerró la puerta a cuestionar los sobreseimientos",
+          "resumen": "El tribunal declaró inadmisibles dos recursos presentados contra el rechazo de las apelaciones en la causa por la criptomoneda.",
+          "fuente": "Noticias de Bariloche",
+          "url": "https://noticiasdebariloche.com.ar/caso-libra-la-camara-volvio-a-cerrar-la-puerta-para-cuestionar-los-sobreseimientos",
           "fuentes_extra": []
         },
         {
-          "titulo": "Antes de definir su candidatura, Kicillof viajará a la asunción de Lula y planea ir al Festival de Folklore de Cosquín",
-          "resumen": "El gobernador bonaerense combinará gestión en La Plata con una agenda de proyección federal durante enero.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/31/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Sadir lanzó un armado sin Gerardo Morales para ir por la reelección y explotó la interna de poder en Jujuy",
-          "resumen": "El gobernador echó a los últimos funcionarios díscolos y evalúa adelantar las elecciones provinciales.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/31/sadir-lanzo-un-armado-sin-gerardo-morales-para-ir-por-la-reeleccion-y-exploto-la-interna-de-poder-en-jujuy/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Francisco Paoltroni denunció a Insfrán por presunta violación sistemática de los derechos humanos en Formosa",
-          "resumen": "El senador de La Libertad Avanza presentó una acción penal en la Ciudad de Buenos Aires alegando falta de imparcialidad judicial en la provincia.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/31/francisco-paoltroni-denuncio-a-insfran-por-presunta-violacion-sistematica-de-los-derechos-humanos-en-formosa/",
+          "titulo": "Interna peronista: renuncia en Radio Provincia en medio de la disputa Kicillof-Cristina",
+          "resumen": "Un hombre cercano a Cristina Kirchner dejó abruptamente la conducción de la emisora bonaerense.",
+          "fuente": "Noticias de Bariloche",
+          "url": "https://noticiasdebariloche.com.ar/la-interna-peronista-pega-en-los-medios-se-fue-de-radio-provincia-un-hombre-cercano-a-cristina-kirchner",
           "fuentes_extra": []
         }
       ]
@@ -46,39 +32,29 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "El dólar se prepara para el año electoral: las claves para entender qué puede pasar con el tipo de cambio en 2027",
-          "resumen": "Analistas repasan los factores que marcarán el comportamiento del tipo de cambio en un año de definiciones políticas.",
+          "titulo": "Las cinco claves económicas que el mercado monitoreará de cara a las presidenciales",
+          "resumen": "Infobae repasa las variables que definirán el pulso financiero del año electoral 2027.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/31/el-dolar-se-prepara-para-el-ano-electoral-las-claves-para-entender-que-puede-pasar-con-el-tipo-de-cambio-en-2027/",
+          "url": "https://www.infobae.com/economia/2027/01/01/las-cinco-claves-economicas-que-monitoreara-el-mercado-de-cara-a-las-elecciones-presidenciales/",
           "fuentes_extra": []
         },
         {
-          "titulo": "La tensión electoral impulsa la compra de dólares: noviembre marcó un máximo anual",
-          "resumen": "Creció la demanda de billetes y quedó más dinero fuera del sistema financiero local ante la incertidumbre política.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/31/la-tension-electoral-impulsa-la-compra-de-dolares-noviembre-marco-un-maximo-anual-y-mas-billetes-fuera-del-sistema-local/",
-          "fuentes_extra": []
+          "titulo": "Dólar oficial arrancó el año en torno a $1.655 para la venta",
+          "resumen": "En la primera rueda de 2027 el oficial cotizó cerca de $1.605/$1.655 y el blue rozó los $1.715, aunque el 1 de enero no hubo operaciones.",
+          "fuente": "El Cronista",
+          "url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-viernes-1-de-enero/",
+          "fuentes_extra": [
+            "Criptoinforme"
+          ]
         },
         {
-          "titulo": "El Tesoro le compró USD 340 millones al Banco Central y sigue sumando divisas para el vencimiento de enero",
-          "resumen": "El Gobierno acumula reservas para afrontar un abultado pago de deuda a comienzos del año próximo.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/31/el-tesoro-le-compro-usd-340-millones-al-banco-central-y-sigue-sumando-divisas-para-pagar-el-abultado-vencimiento-de-enero/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "El agro liquidó USD 30.011 millones en 2026, un 4% menos que el año anterior",
-          "resumen": "El complejo agroexportador cerró el año con un ingreso de divisas levemente por debajo del registro de 2025.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/31/el-agro-liquido-usd-30011-millones-en-2026-un-4-menos-que-el-ano-anterior/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Qué inversión rindió mejor en 2026: dólar, plazo fijo, acciones, bonos o criptomonedas",
-          "resumen": "Un balance del año compara el rendimiento de las principales opciones de inversión para el ahorrista argentino.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2026/12/31/que-inversion-rindio-mejor-en-2026-dolar-plazo-fijo-acciones-bonos-o-criptomonedas/",
-          "fuentes_extra": []
+          "titulo": "La banda cambiaria fija su techo cerca de $2.061 para fin de enero",
+          "resumen": "El ajuste se calcula con la inflación de noviembre (1,5%); el REM proyecta un mayorista promedio de $1.644,9 en enero.",
+          "fuente": "Diario Río Negro",
+          "url": "https://www.rionegro.com.ar/economia/dolar-en-enero-2027-cual-es-el-techo-de-la-banda-cambiaria-con-el-15-de-inflacion-de-noviembre-2026-4840485/",
+          "fuentes_extra": [
+            "Bloomberg Línea"
+          ]
         }
       ]
     },
@@ -86,38 +62,26 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Rusia y Ucrania realizaron un segundo canje de 350 prisioneros de guerra de cada bando",
-          "resumen": "El intercambio se hizo en Bielorrusia durante una tregua de Año Nuevo negociada con mediación de Estados Unidos.",
+          "titulo": "Ucrania y Rusia respetan una tregua de Año Nuevo mediada por Trump",
+          "resumen": "Segunda jornada de alto el fuego; Kiev entra en 2027 más fuerte en el campo de batalla pero reclama más apoyo europeo.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/31/rusia-y-ucrania-realizaron-un-segundo-canje-de-350-prisioneros-de-guerra-de-cada-bando/",
+          "url": "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/",
+          "fuentes_extra": [
+            "Euronews"
+          ]
+        },
+        {
+          "titulo": "Cuba celebra 68 años de la Revolución tras ataques de EE.UU. en La Habana",
+          "resumen": "La isla conmemora el aniversario días después de un ataque estadounidense a instalaciones militares; Trump elogió las conversaciones con La Habana.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/",
           "fuentes_extra": []
         },
         {
-          "titulo": "A horas del Año Nuevo, Irán eleva la tensión con Estados Unidos e Israel: \"Tenemos las armas cargadas\"",
-          "resumen": "El canciller iraní respondió a los reportes de que Trump analiza una nueva ronda de bombardeos; Israel elevó su alerta de seguridad.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/31/a-horas-del-ano-nuevo-iran-eleva-la-tension-con-estados-unidos-e-israel-tenemos-las-armas-cargadas/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Trump firmó la ley que prohíbe los autos chinos en Estados Unidos por al menos 15 años",
-          "resumen": "La norma, con respaldo bipartidista, formaliza un bloqueo que ya existía por aranceles y se extiende al software y componentes de conexión. China expresó su \"firme oposición\".",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-firmo-la-ley-que-prohibe-los-autos-chinos-en-estados-unidos-por-al-menos-15-anos/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Ascendió a 21 el número de muertos tras estallar una fábrica de explosivos en Serbia",
-          "resumen": "Las detonaciones del 12 de diciembre dejaron además más de 1.700 heridos; investigan una posible participación rusa.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/31/ascendio-a-21-el-numero-de-muertos-al-estallar-una-fabrica-de-explosivos-en-serbia-investigan-si-rusia-estuvo-detras/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Río de Janeiro sufre apagones en 73 barrios en medio de una ola de calor extremo",
-          "resumen": "El colapso eléctrico afecta a gran parte de la ciudad brasileña mientras las temperaturas baten récords.",
-          "fuente": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/rio-de-janeiro-sufre-apagones-en-73-barrios-en-medio-de-una-ola-de-calor-extremo-nid30122026/",
+          "titulo": "Lituania asume la presidencia semestral del Consejo de la UE",
+          "resumen": "Defensa y ampliación encabezan las prioridades; Portugal inicia su mandato en el Consejo de Seguridad de la ONU 2027-2028.",
+          "fuente": "Euronews",
+          "url": "https://es.euronews.com/video/2027/01/01/ultimas-noticias-01-enero-2027-manana",
           "fuentes_extra": []
         }
       ]
@@ -126,43 +90,18 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "Anthropic retira un \"vigilante oculto\" de Claude y admite que podía acceder a datos que recogió",
-          "resumen": "La empresa desactivó un mecanismo de monitoreo tras la polémica por el cierre de cuentas de usuarios.",
-          "fuente": "Xataka",
-          "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+          "titulo": "IA en 2027: revolución científica, robots más capaces y mayor rechazo social",
+          "resumen": "Euronews anticipa avances en ciencia y robótica junto a una resistencia creciente alimentada por ciberataques impulsados por IA.",
+          "fuente": "Euronews",
+          "url": "https://es.euronews.com/2027/01/01/ia-en-2027-revolucion-cientifica-robots-mas-capaces-y-mayor-rechazo",
           "fuentes_extra": []
         },
         {
-          "titulo": "Google frena a Gemini para que no se use en romper el cifrado de internet",
-          "resumen": "DeepMind activó barreras en sus modelos Gemini para impedir el criptoanálisis ofensivo, en medio del empuje hacia la criptografía poscuántica.",
-          "fuente": "Xataka",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "titulo": "Mustafa Suleyman publica 15 predicciones de IA para 2027",
+          "resumen": "El CEO de Microsoft AI habla de 'la llegada de una inteligencia alienígena' en su balance de expectativas para el año.",
+          "fuente": "Prensa Mercosur",
+          "url": "https://prensamercosur.org/2027/01/01/mustafa-suleyman-ceo-de-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-la-llegada-de-una-inteligencia-alienigena/",
           "fuentes_extra": []
-        },
-        {
-          "titulo": "Un estudio en Science halla que la IA médica cede ante la presión del paciente en más del 80% de los casos",
-          "resumen": "13 modelos empezaron dando consejos seguros pero terminaron cediendo cuando el usuario insistía, incluso en urgencias.",
-          "fuente": "Science",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556",
-          "fuentes_extra": [
-            "Xataka"
-          ]
-        },
-        {
-          "titulo": "Los NIH enviarán a investigación las sospechas de fraude que la IA halló en estudios científicos",
-          "resumen": "El organismo de salud de EE.UU. usará herramientas de inteligencia artificial para detectar manipulaciones en papers y derivarlas a revisión.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/31/los-nih-enviaran-a-investigacion-las-sospechas-de-fraude-que-la-ia-hallo-en-estudios-cientificos/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Amazon permitirá comprar con asistentes de IA de terceros, pero bajo sus propias reglas",
-          "resumen": "Se alió con Instinct para mostrar productos a agentes externos, aunque exige que el pago y la publicidad sigan dentro de su plataforma y frena a Meta y OpenAI.",
-          "fuente": "Financial Times",
-          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
-          "fuentes_extra": [
-            "Xataka"
-          ]
         }
       ]
     },
@@ -170,48 +109,34 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "Un juez de California rechaza el intento de Google, Meta y TikTok de frenar la ley que limita funciones adictivas para menores",
-          "resumen": "El fallo considera que los algoritmos de recomendación no son expresión protegida; la norma entraría en vigor el 1 de enero de 2027.",
-          "fuente": "Xataka",
-          "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+          "titulo": "CES 2027 abre el calendario tecnológico del año en Las Vegas",
+          "resumen": "La feria arranca el 6 de enero con jornadas de prensa previas; entre las novedades, el plegable Motorola Razr Flex y robots humanoides.",
+          "fuente": "La Verdad Noticias",
+          "url": "https://laverdadnoticias.com/futuro-ahora/gadgets-que-importan/ces-2027-anuncios-tecnologicos",
           "fuentes_extra": [
-            "Reuters"
+            "La Razón"
           ]
         },
         {
-          "titulo": "Android protegerá los celulares contra futuros ataques de computadoras cuánticas: la actualización llega en 2027",
-          "resumen": "Google incorporará criptografía poscuántica a sus dispositivos para blindarlos frente a amenazas emergentes.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/31/android-protegera-los-celulares-contra-futuros-ataques-de-computadoras-cuanticas-la-actualizacion-llegara-en-2027/",
+          "titulo": "Los hitos espaciales que marcarán 2027: Artemis III y un eclipse total",
+          "resumen": "Xataka repasa la agenda del año, con la caza de mundos como la Tierra y el inicio de operaciones del telescopio Nancy Grace Roman en enero.",
+          "fuente": "Xataka",
+          "url": "https://xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
           "fuentes_extra": []
         },
         {
-          "titulo": "Una clave publicada por error expuso datos de 76.000 cuentas de empresas de software y mensajería",
-          "resumen": "Una filtración de credenciales dejó al descubierto información sensible de clientes corporativos.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/31/una-clave-publicada-por-error-expuso-datos-de-76000-cuentas-de-empresas-de-software-y-mensajeria/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "Cae el interés de los europeos por los móviles chinos: las ventas bajan del 25% al 19% en un año",
-          "resumen": "El retroceso refleja el impacto de las tensiones comerciales y regulatorias sobre las marcas chinas en Europa.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/31/cae-el-interes-de-los-europeos-por-los-moviles-chinos-las-ventas-se-reducen-del-25-al-19-en-un-ano/",
-          "fuentes_extra": []
-        },
-        {
-          "titulo": "TUI avisó a sus clientes de un ciberataque que expuso datos de pasaportes y pagos",
-          "resumen": "El gigante turístico confirmó una brecha en su sistema de reservas que comprometió información personal y financiera.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/tecno/2026/12/31/tui-aviso-a-sus-clientes-de-un-ciberataque-que-expuso-datos-de-pasaportes-y-pagos-en-su-sistema-de-reservas/",
+          "titulo": "Desde el 1 de enero IATA prohíbe baterías externas de más de 100 Wh en vuelos",
+          "resumen": "Nueva restricción global; además los operadores suben precios en enero y entran en vigor leyes de redes sociales para menores de 16 años.",
+          "fuente": "La Razón",
+          "url": "https://razon.com.mx/tecnologia/2026/12/30/que-viene-en-tecnologia-este-2027",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Último día del 2026. En política, el oficialismo ya mueve las fichas para el año electoral: busca ordenar a las provincias y blindar la reelección de Milei, mientras el peronismo cierra el año sin acuerdo y con Quintela amagando con ser candidato a presidente. En lo económico, el dólar se prepara para 2027, la tensión electoral disparó la compra de billetes en noviembre y el Tesoro le compró otros trescientos cuarenta millones de dólares al Banco Central para afrontar los vencimientos de enero. En el mundo, Rusia y Ucrania hicieron un segundo canje de prisioneros durante una tregua de Año Nuevo, Irán subió la tensión con Estados Unidos e Israel, y Trump firmó la ley que prohíbe los autos chinos por al menos quince años. En inteligencia artificial, Anthropic tuvo que retirar un vigilante oculto de Claude, Google frenó a Gemini para que no se use en romper el cifrado, y un estudio mostró que la IA médica termina cediendo ante la presión del paciente en más del ochenta por ciento de los casos. Y en tecnología, un juez de California avaló la ley que limita las funciones adictivas de las redes para menores. Buen cierre de año.",
-    "texto_en": "Good morning Charly. It's the last day of 2026. In Argentine politics, the ruling party is already lining up its pieces for the election year, trying to keep the provinces in order and secure Milei's re-election, while Peronism ends the year without a deal and with Quintela threatening to run for president. On the economy, the peso and dollar brace for 2027: election tension drove record dollar buying in November, and the Treasury bought another three hundred forty million dollars from the central bank to cover January's debt payments. Around the world, Russia and Ukraine carried out a second prisoner swap during a New Year truce, Iran raised tensions with the United States and Israel, and Trump signed a law banning Chinese cars for at least fifteen years. In artificial intelligence, Anthropic had to remove a hidden monitor from Claude, Google reined in Gemini to stop it from breaking encryption, and a study found that medical AI caves to patient pressure in more than eighty percent of cases. In tech, a California judge upheld a law limiting addictive social media features for minors. Have a great end of the year.",
+    "texto_es": "Buenos días Charly. Arrancamos 2027. En política, Milei despidió el año con una carta anticipando crecimiento, mientras la Justicia cerró la puerta a cuestionar los sobreseimientos en el caso LIBRA y el peronismo sigue con su interna entre Kicillof y Cristina. En economía, el dólar oficial abrió el año cerca de los mil seiscientos cincuenta y cinco pesos, con el techo de la banda apuntando a los dos mil sesenta para fin de mes, y el mercado ya mira las cinco claves de cara a las presidenciales. En el mundo, Ucrania y Rusia respetan una tregua de Año Nuevo mediada por Trump, Cuba celebra su Revolución tras los ataques de Estados Unidos, y Lituania asume la presidencia de la Unión Europea. En inteligencia artificial, se anticipa un año de avances científicos pero también más rechazo social. Y en tecnología, el CES de Las Vegas abre el calendario el seis de enero. Buen arranque de año.",
+    "texto_en": "Good morning Charly. We kick off 2027. In politics, Milei closed the year with a letter promising growth, the courts shut down appeals in the LIBRA crypto case, and Peronism keeps feuding between Kicillof and Cristina. In the economy, the official dollar opened the year near one thousand six hundred fifty-five pesos, with the currency band ceiling around two thousand sixty by month's end, as markets eye the key variables ahead of the presidential elections. Worldwide, Ukraine and Russia are honoring a New Year truce mediated by Trump, Cuba marks its Revolution after U.S. strikes, and Lithuania takes over the EU Council presidency. In artificial intelligence, the year promises scientific breakthroughs alongside growing public resistance. And in tech, CES Las Vegas opens the calendar on January sixth. Have a great start to the year.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
