@@ -1,29 +1,43 @@
 {
-  "fecha": "2027-01-01",
-  "fecha_larga": "Viernes 1 de enero de 2027",
+  "fecha": "2027-01-02",
+  "fecha_larga": "Sábado 2 de enero de 2027",
   "secciones": [
     {
       "nombre": "Política Argentina",
       "articulos": [
         {
-          "titulo": "Milei despidió 2026 con una carta y anticipó un 2027 de crecimiento",
-          "resumen": "El presidente publicó un extenso mensaje de fin de año en redes y proyectó expansión económica de cara al año electoral.",
-          "fuente": "Perfil",
-          "url": "https://noticias.perfil.com/",
+          "titulo": "Sin reelección de intendentes, se larga la carrera en el PJ para suceder a Kicillof",
+          "resumen": "Con PASO y por ahora sin reelecciones, ya empezaron los primeros movimientos rumbo a la gobernación bonaerense.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2027/01/02/con-paso-y-por-ahora-sin-reelecciones-de-intendentes-comienza-la-carrera-en-el-pj-para-suceder-a-kicillof/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Caso $LIBRA: la Cámara Federal cerró la puerta a cuestionar los sobreseimientos",
-          "resumen": "El tribunal declaró inadmisibles dos recursos presentados contra el rechazo de las apelaciones en la causa por la criptomoneda.",
-          "fuente": "Noticias de Bariloche",
-          "url": "https://noticiasdebariloche.com.ar/caso-libra-la-camara-volvio-a-cerrar-la-puerta-para-cuestionar-los-sobreseimientos",
+          "titulo": "Primeros desafíos del Gobierno en el Congreso: qué leyes buscará aprobar en febrero",
+          "resumen": "La Casa Rosada prevé convocar a extraordinarias en la primera quincena de febrero para tratar lo que quedó pendiente en diciembre.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2027/01/02/primeros-desafios-del-gobierno-en-el-congreso-que-leyes-buscara-aprobar-y-la-prueba-para-los-aliados/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Interna peronista: renuncia en Radio Provincia en medio de la disputa Kicillof-Cristina",
-          "resumen": "Un hombre cercano a Cristina Kirchner dejó abruptamente la conducción de la emisora bonaerense.",
-          "fuente": "Noticias de Bariloche",
-          "url": "https://noticiasdebariloche.com.ar/la-interna-peronista-pega-en-los-medios-se-fue-de-radio-provincia-un-hombre-cercano-a-cristina-kirchner",
+          "titulo": "Milei habló una hora en un streaming de Año Nuevo: 'Vamos a ganar sin plan platita'",
+          "resumen": "El Presidente participó del programa de 'Tronco' Figliuolo, defendió el plan económico y habló de su relación con Trump.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2027/01/01/milei-hablo-una-hora-en-un-streaming-de-ano-nuevo-elogio-a-pedro-rosenblat-y-aseguro-vamos-a-ganar-la-eleccion-sin-tener-que-hacer-plan-platita/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El acuerdo con EEUU y los tratados del Senado, en riesgo por un vicio legislativo",
+          "resumen": "Dividir el proyecto en diez expedientes dejó a los acuerdos ya aprobados expuestos a una impugnación judicial, advierte la oposición.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/30/los-tratados-internacionales-aprobados-por-el-oficialismo-en-la-cuerda-floja-por-un-vicio-de-origen-en-el-procedimiento-legislativo/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "El Niño: por la creciente del Paraná, Rosario podría entrar en situación de evacuación",
+          "resumen": "Las estimaciones oficiales indican que el río seguirá en ascenso; Nación ya destinó unos $25 mil millones para el fenómeno.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/politica/2027/01/01/el-nino-por-la-creciente-del-parana-rosario-podria-entrar-en-situacion-de-evacuacion-en-los-proximos-dias/",
           "fuentes_extra": []
         }
       ]
@@ -32,29 +46,27 @@
       "nombre": "Economía",
       "articulos": [
         {
-          "titulo": "Las cinco claves económicas que el mercado monitoreará de cara a las presidenciales",
-          "resumen": "Infobae repasa las variables que definirán el pulso financiero del año electoral 2027.",
-          "fuente": "Infobae",
-          "url": "https://www.infobae.com/economia/2027/01/01/las-cinco-claves-economicas-que-monitoreara-el-mercado-de-cara-a-las-elecciones-presidenciales/",
+          "titulo": "Un ciberataque a Prisma obligó a bloquear miles de tarjetas Visa, Mastercard y Amex",
+          "resumen": "El ataque forzó el bloqueo preventivo de miles de tarjetas de crédito en la Argentina; acá, qué deben hacer los afectados.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/un-ciberataque-a-prisma-obligo-a-bloquear-miles-de-tarjetas-de-credito-visa-mastercard-y-american-nid31122026/",
+          "fuentes_extra": [
+            "La Nación (guía para afectados)"
+          ]
+        },
+        {
+          "titulo": "Las cerealeras cerraron 2026 con US$30.011 millones, un 4% menos de dólares",
+          "resumen": "Pese a un diciembre histórico para la exportación, el ingreso de divisas del agro terminó por debajo del año anterior.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/campo/us30011-millones-pese-a-un-diciembre-historico-para-la-exportacion-las-cerealeras-cerraron-2026-con-nid31122026/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Dólar oficial arrancó el año en torno a $1.655 para la venta",
-          "resumen": "En la primera rueda de 2027 el oficial cotizó cerca de $1.605/$1.655 y el blue rozó los $1.715, aunque el 1 de enero no hubo operaciones.",
-          "fuente": "El Cronista",
-          "url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-viernes-1-de-enero/",
-          "fuentes_extra": [
-            "Criptoinforme"
-          ]
-        },
-        {
-          "titulo": "La banda cambiaria fija su techo cerca de $2.061 para fin de enero",
-          "resumen": "El ajuste se calcula con la inflación de noviembre (1,5%); el REM proyecta un mayorista promedio de $1.644,9 en enero.",
-          "fuente": "Diario Río Negro",
-          "url": "https://www.rionegro.com.ar/economia/dolar-en-enero-2027-cual-es-el-techo-de-la-banda-cambiaria-con-el-15-de-inflacion-de-noviembre-2026-4840485/",
-          "fuentes_extra": [
-            "Bloomberg Línea"
-          ]
+          "titulo": "Carne: la caída en la disponibilidad de ganado podría limitar las exportaciones",
+          "resumen": "La menor oferta de hacienda amenaza con ponerle un techo al crecimiento de los envíos al exterior.",
+          "fuente": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/campo/carne-la-disponibilidad-de-ganado-podria-limitar-el-crecimiento-de-las-exportaciones-nid31122026/",
+          "fuentes_extra": []
         }
       ]
     },
@@ -62,26 +74,40 @@
       "nombre": "Internacional",
       "articulos": [
         {
-          "titulo": "Ucrania y Rusia respetan una tregua de Año Nuevo mediada por Trump",
-          "resumen": "Segunda jornada de alto el fuego; Kiev entra en 2027 más fuerte en el campo de batalla pero reclama más apoyo europeo.",
+          "titulo": "EEUU e Israel lanzaron una ofensiva aérea masiva contra Irán que sacudió Teherán",
+          "resumen": "La operación conjunta alcanzó varias ciudades iraníes; Trump dijo que buscó una reunión de altos mandos y del líder supremo.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/",
+          "url": "https://www.infobae.com/america/mundo/2027/01/02/estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran-que-sacudio-teheran-y-otras-ciudades-del-pais/",
           "fuentes_extra": [
-            "Euronews"
+            "Infobae (Trump en Mar-a-Lago)"
           ]
         },
         {
-          "titulo": "Cuba celebra 68 años de la Revolución tras ataques de EE.UU. en La Habana",
-          "resumen": "La isla conmemora el aniversario días después de un ataque estadounidense a instalaciones militares; Trump elogió las conversaciones con La Habana.",
+          "titulo": "Irán respondió: atacó bases de EEUU en el Golfo y amenazó a los buques petroleros",
+          "resumen": "Teherán bombardeó instalaciones en Kuwait, Arabia Saudita, Qatar y Emiratos, y prohibió atracar en terminales del Golfo Pérsico.",
           "fuente": "Infobae",
-          "url": "https://www.infobae.com/america/agencias/2027/01/01/viernes-1-de-enero-de-2027-0200-gmt/",
+          "url": "https://www.infobae.com/america/mundo/2027/01/02/iran-lanzo-ataques-contra-instalaciones-militares-israelies-y-bases-de-eeuu-en-kuwait-arabia-saudita-qatar-y-emiratos-arabes/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Lituania asume la presidencia semestral del Consejo de la UE",
-          "resumen": "Defensa y ampliación encabezan las prioridades; Portugal inicia su mandato en el Consejo de Seguridad de la ONU 2027-2028.",
-          "fuente": "Euronews",
-          "url": "https://es.euronews.com/video/2027/01/01/ultimas-noticias-01-enero-2027-manana",
+          "titulo": "Los demócratas toman el Congreso e impulsan una ley para frenar la ofensiva contra Irán",
+          "resumen": "El nuevo Congreso de mayoría demócrata buscará limitar la capacidad de Trump de sostener la campaña militar.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2027/01/02/los-democratas-toman-el-control-del-congreso-e-impulsaran-una-ley-para-frenar-la-ofensiva-de-estados-unidos-contra-iran/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Terminó la tregua de Año Nuevo entre Rusia y Ucrania entre denuncias cruzadas",
+          "resumen": "Ambos países se acusan de miles de violaciones al alto el fuego pactado para las fiestas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2027/01/01/termino-la-tregua-de-ano-nuevo-entre-rusia-y-ucrania-entre-denuncias-cruzadas-de-miles-de-violaciones/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "La tormenta Éric azota Francia con vientos de 140 km/h y cubre de nieve a Gran Bretaña",
+          "resumen": "El temporal dejó cortes de energía y complicaciones en buena parte de Europa occidental.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2027/01/01/la-tormenta-eric-cubre-de-blanco-la-campina-britanica-y-azota-a-francia-con-vientos-de-140-kmh-hay-cortes-de-energia/",
           "fuentes_extra": []
         }
       ]
@@ -90,17 +116,38 @@
       "nombre": "Inteligencia Artificial",
       "articulos": [
         {
-          "titulo": "IA en 2027: revolución científica, robots más capaces y mayor rechazo social",
-          "resumen": "Euronews anticipa avances en ciencia y robótica junto a una resistencia creciente alimentada por ciberataques impulsados por IA.",
-          "fuente": "Euronews",
-          "url": "https://es.euronews.com/2027/01/01/ia-en-2027-revolucion-cientifica-robots-mas-capaces-y-mayor-rechazo",
+          "titulo": "OpenAI, Meta y Anthropic contratan auditores externos para revisar la seguridad de sus modelos",
+          "resumen": "Las grandes empresas de IA suman revisiones independientes para controlar los riesgos de sus sistemas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Mustafa Suleyman publica 15 predicciones de IA para 2027",
-          "resumen": "El CEO de Microsoft AI habla de 'la llegada de una inteligencia alienígena' en su balance de expectativas para el año.",
-          "fuente": "Prensa Mercosur",
-          "url": "https://prensamercosur.org/2027/01/01/mustafa-suleyman-ceo-de-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-la-llegada-de-una-inteligencia-alienigena/",
+          "titulo": "Google crea un agente de IA que funciona como un mayordomo al estilo Supersónicos",
+          "resumen": "El nuevo asistente promete ejecutar tareas del hogar y del día a día de forma autónoma.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2027/01/01/google-crea-un-agente-de-ia-que-funciona-como-un-mayordomo-al-estilo-supersonicos/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Demandan a Anthropic por un programa oculto en Claude Desktop que revisaba las computadoras",
+          "resumen": "Dos usuarios acusan a la empresa de escanear sus equipos mediante un componente no informado.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2027/01/01/dos-usuarios-demandaron-a-anthropic-por-un-programa-oculto-en-claude-desktop-que-revisaba-sus-computadoras/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Qué relación existe entre IA y pensamiento crítico, según un metaanálisis",
+          "resumen": "Una revisión de estudios analiza si apoyarse en la IA debilita o no la capacidad de razonar de las personas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2027/01/01/que-relacion-existe-entre-ia-y-pensamiento-critico-segun-un-metaanalisis/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "OpenAI apaga una función de Codex que enviaba código aunque el usuario la desactivara",
+          "resumen": "La compañía deshabilitó una opción de su asistente de programación tras detectar envíos no deseados.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/31/openai-apaga-una-funcion-de-su-asistente-codex-que-enviaba-codigo-aunque-el-usuario-lo-desactivara/",
           "fuentes_extra": []
         }
       ]
@@ -109,34 +156,46 @@
       "nombre": "Tecnología",
       "articulos": [
         {
-          "titulo": "CES 2027 abre el calendario tecnológico del año en Las Vegas",
-          "resumen": "La feria arranca el 6 de enero con jornadas de prensa previas; entre las novedades, el plegable Motorola Razr Flex y robots humanoides.",
-          "fuente": "La Verdad Noticias",
-          "url": "https://laverdadnoticias.com/futuro-ahora/gadgets-que-importan/ces-2027-anuncios-tecnologicos",
-          "fuentes_extra": [
-            "La Razón"
-          ]
-        },
-        {
-          "titulo": "Los hitos espaciales que marcarán 2027: Artemis III y un eclipse total",
-          "resumen": "Xataka repasa la agenda del año, con la caza de mundos como la Tierra y el inicio de operaciones del telescopio Nancy Grace Roman en enero.",
-          "fuente": "Xataka",
-          "url": "https://xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
+          "titulo": "Un ciberataque dejó sin sistemas al mayor grupo de hospitales privados del Reino Unido",
+          "resumen": "El incidente afectó la operatoria de una de las principales redes sanitarias británicas.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2027/01/01/un-ciberataque-dejo-sin-sistemas-al-mayor-grupo-de-hospitales-privados-del-reino-unido/",
           "fuentes_extra": []
         },
         {
-          "titulo": "Desde el 1 de enero IATA prohíbe baterías externas de más de 100 Wh en vuelos",
-          "resumen": "Nueva restricción global; además los operadores suben precios en enero y entran en vigor leyes de redes sociales para menores de 16 años.",
-          "fuente": "La Razón",
-          "url": "https://razon.com.mx/tecnologia/2026/12/30/que-viene-en-tecnologia-este-2027",
+          "titulo": "Hasta 350 millones de iPhone podrían estar en riesgo por dos fallas de seguridad en iOS",
+          "resumen": "Dos vulnerabilidades obligan a actualizar el sistema para evitar el acceso no autorizado a los dispositivos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2027/01/01/hasta-350-millones-de-iphone-podrian-estar-en-riesgo-por-dos-fallas-de-seguridad-en-ios/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Sobornos y un secador de pelo: así desviaban chips de Nvidia a China por USD 2.500 millones",
+          "resumen": "Una investigación revela una red de contrabando que despegaba etiquetas para evadir los controles de exportación.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/estados-unidos/2027/01/01/sobornos-en-efectivo-y-etiquetas-despegadas-con-secador-de-pelo-asi-desviaban-chips-de-nvidia-a-china-por-usd-2500-millones/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Tesla presenta el robot Optimus de tercera generación: 'Todo es autónomo, sin control remoto'",
+          "resumen": "La nueva versión del humanoide de Elon Musk muestra mayor autonomía en sus movimientos.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/31/tesla-presenta-el-robot-optimus-de-tercera-generacion-todo-lo-que-ven-es-autonomo-sin-control-remoto/",
+          "fuentes_extra": []
+        },
+        {
+          "titulo": "Más de 30.000 sitios web se quedarán sin actualizaciones de seguridad desde 2027",
+          "resumen": "El fin del soporte deja a decenas de miles de páginas expuestas a vulnerabilidades sin parches.",
+          "fuente": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/31/mas-de-30000-sitios-web-se-quedaran-sin-actualizaciones-de-seguridad-a-partir-del-1-de-enero-de-2027/",
           "fuentes_extra": []
         }
       ]
     }
   ],
   "audio": {
-    "texto_es": "Buenos días Charly. Arrancamos 2027. En política, Milei despidió el año con una carta anticipando crecimiento, mientras la Justicia cerró la puerta a cuestionar los sobreseimientos en el caso LIBRA y el peronismo sigue con su interna entre Kicillof y Cristina. En economía, el dólar oficial abrió el año cerca de los mil seiscientos cincuenta y cinco pesos, con el techo de la banda apuntando a los dos mil sesenta para fin de mes, y el mercado ya mira las cinco claves de cara a las presidenciales. En el mundo, Ucrania y Rusia respetan una tregua de Año Nuevo mediada por Trump, Cuba celebra su Revolución tras los ataques de Estados Unidos, y Lituania asume la presidencia de la Unión Europea. En inteligencia artificial, se anticipa un año de avances científicos pero también más rechazo social. Y en tecnología, el CES de Las Vegas abre el calendario el seis de enero. Buen arranque de año.",
-    "texto_en": "Good morning Charly. We kick off 2027. In politics, Milei closed the year with a letter promising growth, the courts shut down appeals in the LIBRA crypto case, and Peronism keeps feuding between Kicillof and Cristina. In the economy, the official dollar opened the year near one thousand six hundred fifty-five pesos, with the currency band ceiling around two thousand sixty by month's end, as markets eye the key variables ahead of the presidential elections. Worldwide, Ukraine and Russia are honoring a New Year truce mediated by Trump, Cuba marks its Revolution after U.S. strikes, and Lithuania takes over the EU Council presidency. In artificial intelligence, the year promises scientific breakthroughs alongside growing public resistance. And in tech, CES Las Vegas opens the calendar on January sixth. Have a great start to the year.",
+    "texto_es": "Buenos días Charly. El tema del día es internacional: Estados Unidos e Israel lanzaron una ofensiva aérea masiva contra Irán que sacudió Teherán, e Irán ya respondió atacando bases norteamericanas en el Golfo y amenazando a los buques petroleros. En paralelo, los demócratas toman el Congreso y quieren frenar la ofensiva de Trump. En el país, arranca la carrera en el peronismo para suceder a Kicillof, el Gobierno prepara extraordinarias en febrero y la creciente del Paraná pone en alerta a Rosario. En economía, un ciberataque a Prisma obligó a bloquear miles de tarjetas de crédito. Y en tecnología, OpenAI, Meta y Anthropic suman auditores externos de seguridad, mientras demandan a Anthropic por un programa oculto en Claude Desktop. Buen sábado.",
+    "texto_en": "Good morning Charly. Today's top story is international: the United States and Israel launched a massive air offensive against Iran that shook Tehran, and Iran has already retaliated, striking U.S. bases in the Gulf and threatening oil tankers. Meanwhile, Democrats are taking control of Congress and want to rein in Trump's offensive. At home, the race within Peronism to succeed Kicillof has begun, the government is preparing a special congressional session in February, and the rising Paraná river has Rosario on alert. In the economy, a cyberattack on Prisma forced the blocking of thousands of credit cards. And in tech, OpenAI, Meta and Anthropic are bringing in external safety auditors, while Anthropic faces a lawsuit over a hidden program in Claude Desktop. Have a great Saturday.",
     "es": "audio/resumen-es.mp3",
     "en": "audio/resumen-en.mp3"
   }
